@@ -1,0 +1,28 @@
+# Video files: too large for GitHub (100 MB limit); the demo is submitted as a link
+*.mp4
+*.mov
+
+# Azure quota export: contains the subscription ID
+QuotaUsage*.csv
+
+# Secrets and local settings (Phase 2 Azure Functions, API keys)
+.env
+*.env
+local.settings.json
+kaggle.json
+
+# Python and notebook artefacts
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Editors and OS files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Submission archive
+*.zip
