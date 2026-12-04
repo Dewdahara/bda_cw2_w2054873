@@ -1,0 +1,17 @@
+{
+  "run_id": "run_20261204T083314Z",
+  "data_origin": "simulated_from_kaggle_record (not an original clickstream)",
+  "seed": 6006,
+  "replay_start_utc": "2026-12-04T08:33:14Z",
+  "timestamp_rule": "event_timestamp = replay_start_utc + sequence / rate seconds",
+  "rate_per_second": 10,
+  "requested_events": 100,
+  "generated": 100,
+  "sent": 100,
+  "failed": 0,
+  "failed_events_file": null,
+  "stopped_early": false,
+  "dry_run": false,
+  "eventhub_name": "shop-events",
+  "input": "data/exports/silver_records.jsonl"
+}
