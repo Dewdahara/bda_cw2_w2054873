@@ -111,6 +111,16 @@ Low-satisfaction records (`CustomerSatisfaction <= 2`, 3,589 records) counted by
 | `gold_product_metrics.parquet` | 9,000 | Streamlit fallback |
 | `gold_category_metrics.parquet` | 5 | Streamlit fallback |
 
+## Phase 2: Streaming (Event Hubs + Stream Analytics + Azure Functions)
+
+- ODD track: simulated shopping events replayed from the Phase 1 Silver JSONL export, not an observed clickstream.
+- Producer: asynchronous Python, seed 6006, 10 events/s in recorded runs, normalised satisfaction (CustomerSatisfaction - 3) / 2, simulated latency and replay-start UTC timestamps. Run manifests distinguish dry runs from live sends.
+- Event Hubs: shop-events, Basic tier, one throughput unit, two partitions.
+- Stream Analytics: event-time 10-second tumbling windows grouped by category; COUNT, AVG and MAX; line-separated JSON in ADLS Gen2 streaming-sink, partitioned by date/hour. Historical Streaming Unit allocation could not be verified after teardown.
+- Azure Functions: Python v2, Linux Consumption, Event Grid blob trigger, structured Application Insights traces. AvgMetricValue < 0 triggers a coursework low-satisfaction alert, not an observed operational policy.
+- Recorded live producer runs: 100 + 6,000 + 6,000 successful sends, zero failed in those three runs. An earlier failed-event log is separate. Manual function test: Laptops -0.175 (alert), Tablets 0.125 (normal).
+- Limitations: deterministic event IDs repeat across runs; repeated blob notifications can reprocess windows (distinct alert IDs are used for reporting). The Azure streaming resources were deleted after testing; the Phase 1 storage was retained.
+
 ## Setup instructions
 
 ### Get the dataset
@@ -130,5 +140,14 @@ Check the file against the SHA-256 above, then inspect it with `python phase1_la
 4. Import the notebooks from `phase1_lakehouse/`, set `STORAGE_ACCOUNT` (all notebooks) and `DATE_ACCESSED` (`01_bronze_ingest`), attach them to the pool, and run them in order 01 to 05.
 5. Stop the session after each notebook, and delete the Spark pool when finished.
 
-### Phases 2-4
+### Phase 2
+1. Install the producer dependencies: `pip install -r phase2_streaming/requirements.txt`. Use the existing Silver export.
+2. Dry-run from the repository root: `python phase2_streaming/producer.py --dry-run --duration 5`.
+3. For a live run, provision Event Hubs (Basic, 1 TU, 2 partitions) and a Stream Analytics job capped at 1 SU. Configure input alias eventhub-input and output alias streaming-sink (ADLS Gen2, JSON line separated, date YYYY/MM/DD, time HH), and use phase2_streaming/asa_query.sql.
+4. From Azure Cloud Shell Bash, in phase2_streaming, review resource names in deploy_function.sh and run it to deploy the function and Event Grid subscription. Upload test_window.json to streaming-sink to validate the trigger.
+5. Set EVENTHUB_CONNECTION_STR and EVENTHUB_NAME locally using a send-only policy; never commit the connection string. Start Stream Analytics, then run `python phase2_streaming/producer.py --rate 10 --duration 600` from the repository root.
+6. Collect output and Application Insights evidence. Review teardown.sh before running it: it deletes the streaming resource group and Event Grid system topics in the data resource group. Retain Phase 1 storage and verify deletion in the portal.
+
+### Phases 3-4
 [FILL - completed after the phases are built]
+
