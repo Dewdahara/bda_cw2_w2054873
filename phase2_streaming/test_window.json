@@ -1,0 +1,2 @@
+{"window_start":"2026-12-04T10:00:00.0000000Z","window_end":"2026-12-04T10:00:10.0000000Z","category":"Laptops","EventVolume":20,"AvgMetricValue":-0.175,"MaxLatencyMs":301}
+{"window_start":"2026-12-04T10:00:00.0000000Z","window_end":"2026-12-04T10:00:10.0000000Z","category":"Tablets","EventVolume":20,"AvgMetricValue":0.125,"MaxLatencyMs":284}
