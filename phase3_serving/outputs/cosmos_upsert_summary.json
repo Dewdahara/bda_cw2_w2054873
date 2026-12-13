@@ -1,0 +1,10 @@
+{
+    "documents_attempted": 1000,
+    "successful_upserts": 1000,
+    "failed_upserts": 0,
+    "verified_container_count": 1000,
+    "reported_upsert_ru": 10290.0,
+    "successful_upserts_missing_ru": 0,
+    "elapsed_seconds": 22.15,
+    "parallel_workers": 8
+}

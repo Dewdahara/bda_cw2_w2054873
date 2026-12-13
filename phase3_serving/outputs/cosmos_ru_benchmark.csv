@@ -1,0 +1,4 @@
+operation,request_units,returned_records,elapsed_ms
+Point read,1.0,1,1084.48
+Projected single-partition query,2.82,1,497.34
+Cross-partition query,13.28,386,207.02
