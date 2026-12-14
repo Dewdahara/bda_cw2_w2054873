@@ -1,10 +1,12 @@
 import os
+import json
 from pathlib import Path
 
 import pandas as pd
 import plotly.express as px
 import streamlit as st
 from azure.cosmos import CosmosClient
+from azure.cosmos.exceptions import CosmosResourceNotFoundError
 from dotenv import load_dotenv
 
 # --------------------------------------------------
@@ -16,6 +18,10 @@ ROOT = Path(__file__).resolve().parents[1]
 load_dotenv(ROOT / "phase3_serving" / ".env")
 
 GOLD_PATH = ROOT / "data/exports/gold_product_metrics.parquet"
+
+COSMOS_SNAPSHOT_PATH = (
+    ROOT / "phase3_serving/outputs/cosmos_documents.json"
+)
 
 st.set_page_config(
     page_title="GlobalMart | Electronics Intelligence",
@@ -88,8 +94,26 @@ def load_gold():
     return pd.read_parquet(GOLD_PATH)
 
 
+@st.cache_data(ttl=60)
+def load_cosmos_snapshot():
+
+    with open(
+        COSMOS_SNAPSHOT_PATH,
+        "r",
+        encoding="utf-8"
+    ) as file:
+
+        documents = json.load(file)
+
+    return {
+        str(document["product_id"]): document
+        for document in documents
+    }
+
+
 @st.cache_resource
 def get_cosmos_container():
+
     client = CosmosClient(
         os.environ["COSMOS_ENDPOINT"],
         credential=os.environ["COSMOS_KEY"]
@@ -106,6 +130,7 @@ def get_cosmos_container():
 
 @st.cache_data(ttl=60)
 def lookup_product(product_id):
+
     container = get_cosmos_container()
 
     return container.read_item(
@@ -114,11 +139,20 @@ def lookup_product(product_id):
     )
 
 
+@st.cache_data(ttl=60)
+def lookup_local_product(product_id):
+
+    documents = load_cosmos_snapshot()
+
+    return documents.get(str(product_id))
+
+
 # --------------------------------------------------
 # Chart styling
 # --------------------------------------------------
 
 def style_chart(fig):
+
     fig.update_layout(
         template="plotly_dark",
         paper_bgcolor="#141625",
@@ -139,10 +173,29 @@ def style_chart(fig):
 # --------------------------------------------------
 
 try:
+
     df = load_gold()
+
 except Exception:
+
     st.error("Unable to load the Gold Parquet dataset.")
     st.stop()
+
+
+# --------------------------------------------------
+# Load local snapshot
+# --------------------------------------------------
+
+try:
+
+    snapshot = load_cosmos_snapshot()
+    snapshot_available = True
+
+except Exception:
+
+    snapshot = {}
+    snapshot_available = False
+
 
 # --------------------------------------------------
 # Sidebar
@@ -167,17 +220,62 @@ with st.sidebar:
 
     st.divider()
 
+    st.subheader("Product lookup mode")
+
+    lookup_mode = st.radio(
+        "Select data source",
+        [
+            "Offline local snapshot",
+            "Live Azure Cosmos DB"
+        ],
+        index=0
+    )
+
+    if lookup_mode == "Offline local snapshot":
+
+        st.caption(
+            "Uses locally preserved product documents. "
+            "No Azure connection is required."
+        )
+
+    else:
+
+        st.caption(
+            "Retrieves product documents directly "
+            "from Azure Cosmos DB."
+        )
+
+    st.divider()
+
     st.caption("DATA SOURCES")
 
     st.success("Gold Parquet • Available")
 
-    st.info("Cosmos DB • On-demand lookup")
+    if snapshot_available:
+
+        st.success(
+            f"Local snapshot • {len(snapshot):,} documents"
+        )
+
+    else:
+
+        st.warning("Local snapshot • Unavailable")
+
+    if lookup_mode == "Live Azure Cosmos DB":
+
+        st.info("Cosmos DB • On-demand lookup")
+
+    else:
+
+        st.info("Cosmos DB • Offline demonstration")
 
     if st.button(
         "Refresh cached data",
         use_container_width=True
     ):
+
         st.cache_data.clear()
+        st.cache_resource.clear()
         st.rerun()
 
     st.divider()
@@ -189,6 +287,7 @@ with st.sidebar:
     st.caption(
         "6DATA006W.1 | Big Data Analytics"
     )
+
 
 # --------------------------------------------------
 # Filter data
@@ -204,8 +303,20 @@ st.caption(
 )
 
 if filtered.empty:
+
     st.warning("Select at least one product category.")
     st.stop()
+
+
+# --------------------------------------------------
+# Consistent category colours
+# --------------------------------------------------
+
+CATEGORY_COLOURS = {
+    category: PALETTE[index % len(PALETTE)]
+    for index, category in enumerate(categories)
+}
+
 
 # --------------------------------------------------
 # KPI calculations
@@ -227,6 +338,7 @@ purchase_intent = (
     filtered["target_rate"]
     * filtered["record_count"]
 ).sum() / total_records
+
 
 # --------------------------------------------------
 # KPI cards
@@ -256,6 +368,7 @@ c4.metric(
 
 st.divider()
 
+
 # --------------------------------------------------
 # Analytical charts
 # --------------------------------------------------
@@ -273,6 +386,14 @@ with left:
         )["record_count"].sum()
     )
 
+    full_distribution = (
+        df.groupby(
+            "avg_secondary_metric"
+        )["record_count"].sum()
+    )
+
+    max_count = full_distribution.max()
+
     fig = px.bar(
         distribution,
         x="avg_secondary_metric",
@@ -285,12 +406,20 @@ with left:
         }
     )
 
-    fig.update_xaxes(dtick=1)
+    fig.update_xaxes(
+        dtick=1,
+        range=[0.5, 5.5]
+    )
+
+    fig.update_yaxes(
+        range=[0, max_count * 1.15]
+    )
 
     st.plotly_chart(
         style_chart(fig),
         use_container_width=True
     )
+
 
 with right:
 
@@ -308,13 +437,15 @@ with right:
         names="category",
         values="record_count",
         hole=0.65,
-        color_discrete_sequence=PALETTE
+        color="category",
+        color_discrete_map=CATEGORY_COLOURS
     )
 
     st.plotly_chart(
         style_chart(fig),
         use_container_width=True
     )
+
 
 # --------------------------------------------------
 # Category performance
@@ -351,6 +482,7 @@ category_summary["intent_percentage"] = (
 
 left, right = st.columns(2)
 
+
 with left:
 
     st.subheader("Average price by category")
@@ -360,7 +492,7 @@ with left:
         x="category",
         y="average_price",
         color="category",
-        color_discrete_sequence=PALETTE,
+        color_discrete_map=CATEGORY_COLOURS,
         labels={
             "category": "Category",
             "average_price": "Average product price"
@@ -373,6 +505,7 @@ with left:
         style_chart(fig),
         use_container_width=True
     )
+
 
 with right:
 
@@ -395,6 +528,7 @@ with right:
         style_chart(fig),
         use_container_width=True
     )
+
 
 # --------------------------------------------------
 # Ten lowest-rated products
@@ -444,68 +578,190 @@ st.dataframe(
     }
 )
 
+
 # --------------------------------------------------
-# Live Cosmos DB product lookup
+# Product lookup
 # --------------------------------------------------
 
 st.divider()
 
-st.subheader("Live product lookup")
+st.subheader("Operational product lookup")
 
-st.caption(
-    "Retrieve an operational product document "
-    "from Azure Cosmos DB using its partition key."
+if lookup_mode == "Live Azure Cosmos DB":
+
+    st.caption(
+        "Retrieve an operational product document "
+        "from Azure Cosmos DB using its partition key."
+    )
+
+    st.info("Current mode: Live Azure Cosmos DB")
+
+else:
+
+    st.caption(
+        "Retrieve a product from the locally preserved "
+        "document snapshot for offline demonstration."
+    )
+
+    st.info(
+        "Current mode: Offline local snapshot. "
+        "No live Azure request is performed."
+    )
+
+# --------------------------------------------------
+# Product search
+# --------------------------------------------------
+
+search_method = st.radio(
+    "Product selection method",
+    ["Search available products", "Enter product ID manually"],
+    horizontal=True
 )
 
-product_id = st.text_input(
-    "Enter product ID",
-    value="6713"
+if search_method == "Search available products":
+
+    available_ids = sorted(
+        snapshot.keys(),
+        key=lambda x: int(x) if x.isdigit() else float("inf")
+    )
+
+    st.caption(
+        f"{len(available_ids):,} product IDs available for lookup."
+    )
+
+    product_id = st.selectbox(
+        "Search or select a product",
+        options=available_ids,
+        index=None,
+        placeholder="Type a product ID or category...",
+        format_func=lambda pid: (
+            f"{pid} — {snapshot[pid]['category']}"
+        )
+    ) or ""
+
+else:
+
+    product_id = st.text_input(
+        "Enter product ID",
+        placeholder="e.g. 6713"
+    )
+
+button_label = (
+    "Search Cosmos DB"
+    if lookup_mode == "Live Azure Cosmos DB"
+    else "Search local snapshot"
 )
 
-if st.button("Search Cosmos DB"):
+if st.button(button_label):
 
-    try:
+    clean_id = product_id.strip()
 
-        with st.spinner("Retrieving product..."):
-            product = lookup_product(product_id.strip())
+    if not clean_id:
 
-        st.success("Product retrieved from Azure Cosmos DB.")
+        st.warning("Please enter a product ID.")
 
-        a, b, c = st.columns(3)
+    else:
 
-        a.metric(
-            "Product price",
-            f"{product['primary_metric']:,.2f}"
-        )
+        try:
 
-        b.metric(
-            "Customer satisfaction",
-            f"{product['secondary_metric']} / 5"
-        )
+            with st.spinner("Retrieving product..."):
 
-        c.metric(
-            "Purchase intent",
-            "Yes" if product["target_label"] == 1
-            else "No"
-        )
+                if lookup_mode == "Live Azure Cosmos DB":
 
-        st.write("Category:", product["category"])
+                    product = lookup_product(clean_id)
 
-        with st.expander("View Cosmos DB document"):
+                else:
 
-            st.json({
-                key: value
-                for key, value in product.items()
-                if not key.startswith("_")
-            })
+                    product = lookup_local_product(clean_id)
 
-    except Exception:
+            if product is None:
 
-        st.warning(
-            "Product could not be retrieved. "
-            "Check the product ID, Azure connection "
-            "and firewall settings."
-        )
+                st.warning(
+                    f"Product ID {clean_id} was not found "
+                    "in the local snapshot."
+                )
+
+            else:
+
+                if lookup_mode == "Live Azure Cosmos DB":
+
+                    st.success(
+                        "Product retrieved from Azure Cosmos DB."
+                    )
+
+                else:
+
+                    st.success(
+                        "Product retrieved from the local snapshot."
+                    )
+
+                a, b, c = st.columns(3)
+
+                a.metric(
+                    "Product price",
+                    f"{product['primary_metric']:,.2f}"
+                )
+
+                b.metric(
+                    "Customer satisfaction",
+                    f"{product['secondary_metric']:g} / 5"
+                )
+
+                c.metric(
+                    "Purchase intent",
+                    "Yes" if product["target_label"] == 1
+                    else "No"
+                )
+
+                st.write(
+                    "Category:",
+                    product["category"]
+                )
+
+                st.caption(
+                    f"Product ID: {product['product_id']}"
+                )
+
+                document_label = (
+                    "View Cosmos DB document"
+                    if lookup_mode == "Live Azure Cosmos DB"
+                    else "View local snapshot document"
+                )
+
+                with st.expander(document_label):
+
+                    st.json({
+                        key: value
+                        for key, value in product.items()
+                        if not key.startswith("_")
+                    })
+
+        except CosmosResourceNotFoundError:
+
+            st.warning(
+                f"Product ID {clean_id} was not found "
+                "in Azure Cosmos DB."
+            )
+
+        except Exception:
+
+            if lookup_mode == "Live Azure Cosmos DB":
+
+                st.warning(
+                    "Unable to retrieve the product from Azure. "
+                    "Check the connection, credentials and "
+                    "firewall settings, or switch to "
+                    "Offline local snapshot mode."
+                )
+
+            else:
+
+                st.error(
+                    "Unable to access the local product snapshot. "
+                    "Check that cosmos_documents.json exists "
+                    "in the outputs folder."
+                )
+
 
 # --------------------------------------------------
 # Footer
@@ -515,6 +771,7 @@ st.divider()
 
 st.caption(
     "GlobalMart | Consumer Electronics Analytics "
-    "• Historical Gold data and operational Cosmos DB "
+    "• Historical Gold data "
+    "• Live Cosmos DB and offline snapshot support "
     "• Cache TTL: 60 seconds"
 )
