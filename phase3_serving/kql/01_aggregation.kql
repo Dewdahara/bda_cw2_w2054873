@@ -1,0 +1,10 @@
+ElectronicsEvents
+| where isnotempty(category)
+| summarize
+    P95_ProductPrice = percentile(primary_metric, 95),
+    Mean_CustomerSatisfaction = avg(secondary_metric)
+    by category
+| project category,
+    P95_ProductPrice = round(P95_ProductPrice, 2),
+    Mean_CustomerSatisfaction = round(Mean_CustomerSatisfaction, 2)
+| order by category asc

@@ -1,0 +1,4 @@
+ElectronicsEvents
+| where summary_context has_any ("Samsung", "Apple", "Sony")
+| project product_id, category, summary_context
+| take 20

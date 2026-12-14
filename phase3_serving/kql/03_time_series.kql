@@ -1,0 +1,5 @@
+ElectronicsEvents
+| summarize DailyRecordVolume = count()
+    by bin(event_timestamp, 1d), category
+| order by event_timestamp asc
+| render timechart
