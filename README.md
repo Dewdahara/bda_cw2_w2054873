@@ -148,6 +148,29 @@ Check the file against the SHA-256 above, then inspect it with `python phase1_la
 5. Set EVENTHUB_CONNECTION_STR and EVENTHUB_NAME locally using a send-only policy; never commit the connection string. Start Stream Analytics, then run `python phase2_streaming/producer.py --rate 10 --duration 600` from the repository root.
 6. Collect output and Application Insights evidence. Review teardown.sh before running it: it deletes the streaming resource group and Event Grid system topics in the data resource group. Retain Phase 1 storage and verify deletion in the portal.
 
-### Phases 3-4
-[FILL - completed after the phases are built]
+### Phases 3
+### Streamlit Dashboard – Offline and Live Operation
+
+The Streamlit dashboard supports two operational product lookup modes:
+
+- **Live Azure Cosmos DB:** Retrieves product documents using point reads with `/product_id` as the partition key.
+- **Offline local snapshot:** Retrieves product documents from `phase3_serving/outputs/cosmos_documents.json` without requiring an Azure connection.
+
+Additional functionality includes:
+
+- Searchable dropdown containing 1,000 product IDs and their categories.
+- Manual product ID entry.
+- Invalid product ID handling.
+- Interactive category filters, KPI cards and analytical charts.
+- Cached data retrieval with a 60-second TTL.
+
+Offline mode is enabled by default to support the coursework demonstration without running paid cloud resources.
+
+### Phase 3 Resource Teardown
+
+The Azure Cosmos DB account was successfully deleted on 14 December 2026 to prevent further resource consumption. Offline dashboard functionality was successfully tested after teardown.
+
+Live Cosmos DB lookup was demonstrated and recorded before deletion. Historical analytics and offline product retrieval remain operational using locally preserved datasets.
+
+Supporting evidence is available in screenshots S95–S102.
 
