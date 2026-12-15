@@ -1,0 +1,35 @@
+{
+    "source": "consumer_electronics_sales_data.csv",
+    "native_observations": 9000,
+    "features": [
+        "ProductCategory",
+        "ProductBrand",
+        "ProductPrice",
+        "CustomerAge",
+        "CustomerGender",
+        "PurchaseFrequency",
+        "CustomerSatisfaction"
+    ],
+    "target": "PurchaseIntent",
+    "excluded_columns": [
+        "ProductID"
+    ],
+    "split_method": "Deterministic product-group random split",
+    "group_column": "ProductID",
+    "random_seed": 6006,
+    "training_rows": 7200,
+    "validation_rows": 1800,
+    "overlapping_product_ids": 0,
+    "original_class_counts": {
+        "1": 5098,
+        "0": 3902
+    },
+    "training_class_counts": {
+        "1": 4080,
+        "0": 3120
+    },
+    "validation_class_counts": {
+        "1": 1018,
+        "0": 782
+    }
+}
