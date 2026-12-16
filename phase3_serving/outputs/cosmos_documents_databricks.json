@@ -1,0 +1,8002 @@
+[
+  {
+    "id": "10839",
+    "product_id": "10839",
+    "category": "Tablets",
+    "primary_metric": 2998.316764416786,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14688",
+    "product_id": "14688",
+    "category": "Headphones",
+    "primary_metric": 2382.688823343432,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12162",
+    "product_id": "12162",
+    "category": "Headphones",
+    "primary_metric": 486.11689787671367,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7433",
+    "product_id": "7433",
+    "category": "Tablets",
+    "primary_metric": 885.0317452450254,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10682",
+    "product_id": "10682",
+    "category": "Smartphones",
+    "primary_metric": 2207.3808874531082,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12701",
+    "product_id": "12701",
+    "category": "Smartphones",
+    "primary_metric": 1604.2673842903637,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6162",
+    "product_id": "6162",
+    "category": "Headphones",
+    "primary_metric": 400.1667384346393,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13589",
+    "product_id": "13589",
+    "category": "Tablets",
+    "primary_metric": 902.6715032011492,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14575",
+    "product_id": "14575",
+    "category": "Smart Watches",
+    "primary_metric": 2445.338445221472,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12812",
+    "product_id": "12812",
+    "category": "Smartphones",
+    "primary_metric": 1940.9283962817526,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8358",
+    "product_id": "8358",
+    "category": "Smart Watches",
+    "primary_metric": 933.9877461457808,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12224",
+    "product_id": "12224",
+    "category": "Laptops",
+    "primary_metric": 2408.931142540812,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12777",
+    "product_id": "12777",
+    "category": "Smart Watches",
+    "primary_metric": 263.14033431423786,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13879",
+    "product_id": "13879",
+    "category": "Smart Watches",
+    "primary_metric": 2049.1026990890805,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9808",
+    "product_id": "9808",
+    "category": "Smart Watches",
+    "primary_metric": 1114.8821542723044,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6429",
+    "product_id": "6429",
+    "category": "Laptops",
+    "primary_metric": 827.5016642893104,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13348",
+    "product_id": "13348",
+    "category": "Smart Watches",
+    "primary_metric": 1338.764130234553,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12819",
+    "product_id": "12819",
+    "category": "Headphones",
+    "primary_metric": 2969.656851650316,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8155",
+    "product_id": "8155",
+    "category": "Tablets",
+    "primary_metric": 2599.2217418175555,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14362",
+    "product_id": "14362",
+    "category": "Laptops",
+    "primary_metric": 1175.5985688971653,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8888",
+    "product_id": "8888",
+    "category": "Smartphones",
+    "primary_metric": 2038.3340644455975,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12547",
+    "product_id": "12547",
+    "category": "Laptops",
+    "primary_metric": 1236.9078086482807,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "12753",
+    "product_id": "12753",
+    "category": "Smartphones",
+    "primary_metric": 422.1164102788004,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10083",
+    "product_id": "10083",
+    "category": "Tablets",
+    "primary_metric": 2445.17701558828,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10255",
+    "product_id": "10255",
+    "category": "Tablets",
+    "primary_metric": 2388.056921650423,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11893",
+    "product_id": "11893",
+    "category": "Smartphones",
+    "primary_metric": 867.3202087666474,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7098",
+    "product_id": "7098",
+    "category": "Smartphones",
+    "primary_metric": 1400.417898312766,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11854",
+    "product_id": "11854",
+    "category": "Tablets",
+    "primary_metric": 2695.99287613536,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8290",
+    "product_id": "8290",
+    "category": "Smart Watches",
+    "primary_metric": 2967.85982526005,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6269",
+    "product_id": "6269",
+    "category": "Laptops",
+    "primary_metric": 680.6557390451895,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7942",
+    "product_id": "7942",
+    "category": "Tablets",
+    "primary_metric": 1391.4221629197796,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14394",
+    "product_id": "14394",
+    "category": "Tablets",
+    "primary_metric": 1943.502853174908,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "11201",
+    "product_id": "11201",
+    "category": "Headphones",
+    "primary_metric": 189.76804958716787,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "5878",
+    "product_id": "5878",
+    "category": "Tablets",
+    "primary_metric": 1798.9558746776083,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9896",
+    "product_id": "9896",
+    "category": "Headphones",
+    "primary_metric": 184.3002680143907,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14275",
+    "product_id": "14275",
+    "category": "Headphones",
+    "primary_metric": 2311.735614772653,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14676",
+    "product_id": "14676",
+    "category": "Smart Watches",
+    "primary_metric": 789.5779467635801,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12661",
+    "product_id": "12661",
+    "category": "Tablets",
+    "primary_metric": 2914.750835602157,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6983",
+    "product_id": "6983",
+    "category": "Laptops",
+    "primary_metric": 2925.777378931509,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11313",
+    "product_id": "11313",
+    "category": "Smartphones",
+    "primary_metric": 2272.935197383312,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13993",
+    "product_id": "13993",
+    "category": "Headphones",
+    "primary_metric": 1797.0525068819275,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9285",
+    "product_id": "9285",
+    "category": "Laptops",
+    "primary_metric": 2344.4332315512734,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6812",
+    "product_id": "6812",
+    "category": "Tablets",
+    "primary_metric": 1581.0178904573086,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8124",
+    "product_id": "8124",
+    "category": "Tablets",
+    "primary_metric": 1628.4461936020407,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6481",
+    "product_id": "6481",
+    "category": "Laptops",
+    "primary_metric": 1590.982087737582,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11654",
+    "product_id": "11654",
+    "category": "Smartphones",
+    "primary_metric": 2937.479912803066,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8638",
+    "product_id": "8638",
+    "category": "Laptops",
+    "primary_metric": 2822.1347200895248,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11468",
+    "product_id": "11468",
+    "category": "Headphones",
+    "primary_metric": 132.14717808218148,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11934",
+    "product_id": "11934",
+    "category": "Headphones",
+    "primary_metric": 1274.829935805329,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8918",
+    "product_id": "8918",
+    "category": "Headphones",
+    "primary_metric": 1075.3029961800562,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13586",
+    "product_id": "13586",
+    "category": "Laptops",
+    "primary_metric": 2671.742312492471,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13405",
+    "product_id": "13405",
+    "category": "Tablets",
+    "primary_metric": 1250.7464462341577,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13403",
+    "product_id": "13403",
+    "category": "Headphones",
+    "primary_metric": 268.05938589764366,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9546",
+    "product_id": "9546",
+    "category": "Headphones",
+    "primary_metric": 1316.1989320007297,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "5991",
+    "product_id": "5991",
+    "category": "Smart Watches",
+    "primary_metric": 2765.7383053925237,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6293",
+    "product_id": "6293",
+    "category": "Smart Watches",
+    "primary_metric": 2258.672539626075,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6029",
+    "product_id": "6029",
+    "category": "Laptops",
+    "primary_metric": 1752.1573382093582,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "13111",
+    "product_id": "13111",
+    "category": "Smartphones",
+    "primary_metric": 2171.828022191121,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "5998",
+    "product_id": "5998",
+    "category": "Laptops",
+    "primary_metric": 1984.015783673458,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9203",
+    "product_id": "9203",
+    "category": "Tablets",
+    "primary_metric": 1741.854756390553,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9474",
+    "product_id": "9474",
+    "category": "Smartphones",
+    "primary_metric": 920.3651457131898,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12415",
+    "product_id": "12415",
+    "category": "Tablets",
+    "primary_metric": 403.4066270587141,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12676",
+    "product_id": "12676",
+    "category": "Tablets",
+    "primary_metric": 2880.3260500693605,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14395",
+    "product_id": "14395",
+    "category": "Laptops",
+    "primary_metric": 1675.8834894098209,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14356",
+    "product_id": "14356",
+    "category": "Tablets",
+    "primary_metric": 1661.46589450184,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14854",
+    "product_id": "14854",
+    "category": "Smartphones",
+    "primary_metric": 2623.20281637826,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14023",
+    "product_id": "14023",
+    "category": "Smart Watches",
+    "primary_metric": 2258.131846960104,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13316",
+    "product_id": "13316",
+    "category": "Tablets",
+    "primary_metric": 2096.2865243234983,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "6401",
+    "product_id": "6401",
+    "category": "Tablets",
+    "primary_metric": 2775.916897947536,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13053",
+    "product_id": "13053",
+    "category": "Smartphones",
+    "primary_metric": 433.8604295029653,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8882",
+    "product_id": "8882",
+    "category": "Smart Watches",
+    "primary_metric": 1810.497987649112,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7388",
+    "product_id": "7388",
+    "category": "Tablets",
+    "primary_metric": 2289.99680985433,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6355",
+    "product_id": "6355",
+    "category": "Smart Watches",
+    "primary_metric": 2086.2852888145926,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7550",
+    "product_id": "7550",
+    "category": "Laptops",
+    "primary_metric": 850.5882306662492,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8720",
+    "product_id": "8720",
+    "category": "Laptops",
+    "primary_metric": 1144.2051525290317,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7109",
+    "product_id": "7109",
+    "category": "Smartphones",
+    "primary_metric": 727.6887373733746,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13423",
+    "product_id": "13423",
+    "category": "Smartphones",
+    "primary_metric": 1944.6451954221816,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13422",
+    "product_id": "13422",
+    "category": "Headphones",
+    "primary_metric": 584.4760504049666,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9722",
+    "product_id": "9722",
+    "category": "Smart Watches",
+    "primary_metric": 1160.7921869413292,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7198",
+    "product_id": "7198",
+    "category": "Smart Watches",
+    "primary_metric": 2538.8590803218776,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10656",
+    "product_id": "10656",
+    "category": "Smartphones",
+    "primary_metric": 981.4218414867164,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7431",
+    "product_id": "7431",
+    "category": "Smart Watches",
+    "primary_metric": 581.3449746269299,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "12009",
+    "product_id": "12009",
+    "category": "Tablets",
+    "primary_metric": 778.5782572339949,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12923",
+    "product_id": "12923",
+    "category": "Smart Watches",
+    "primary_metric": 1761.3050857561902,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "7634",
+    "product_id": "7634",
+    "category": "Smart Watches",
+    "primary_metric": 2375.782773974655,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14731",
+    "product_id": "14731",
+    "category": "Tablets",
+    "primary_metric": 2563.230972885066,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6829",
+    "product_id": "6829",
+    "category": "Tablets",
+    "primary_metric": 658.7986782573997,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12634",
+    "product_id": "12634",
+    "category": "Smart Watches",
+    "primary_metric": 300.9346484777834,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "9326",
+    "product_id": "9326",
+    "category": "Headphones",
+    "primary_metric": 2333.5600740649716,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13049",
+    "product_id": "13049",
+    "category": "Laptops",
+    "primary_metric": 2978.165780619679,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12816",
+    "product_id": "12816",
+    "category": "Laptops",
+    "primary_metric": 2736.501034556937,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9593",
+    "product_id": "9593",
+    "category": "Smartphones",
+    "primary_metric": 818.6150450090197,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14665",
+    "product_id": "14665",
+    "category": "Smart Watches",
+    "primary_metric": 422.4800524523968,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10317",
+    "product_id": "10317",
+    "category": "Smartphones",
+    "primary_metric": 182.80105920601517,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13365",
+    "product_id": "13365",
+    "category": "Tablets",
+    "primary_metric": 2212.114261237814,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "5905",
+    "product_id": "5905",
+    "category": "Tablets",
+    "primary_metric": 1342.5833893635875,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11700",
+    "product_id": "11700",
+    "category": "Laptops",
+    "primary_metric": 2710.929447543494,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10889",
+    "product_id": "10889",
+    "category": "Tablets",
+    "primary_metric": 2689.114535647533,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6137",
+    "product_id": "6137",
+    "category": "Headphones",
+    "primary_metric": 894.964152034135,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11360",
+    "product_id": "11360",
+    "category": "Tablets",
+    "primary_metric": 1453.9962995120866,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11585",
+    "product_id": "11585",
+    "category": "Smartphones",
+    "primary_metric": 2667.5889969473324,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8814",
+    "product_id": "8814",
+    "category": "Tablets",
+    "primary_metric": 2835.3431319404076,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "5990",
+    "product_id": "5990",
+    "category": "Laptops",
+    "primary_metric": 1950.151112343442,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6894",
+    "product_id": "6894",
+    "category": "Laptops",
+    "primary_metric": 1376.967017436559,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8042",
+    "product_id": "8042",
+    "category": "Headphones",
+    "primary_metric": 554.3794129097288,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14206",
+    "product_id": "14206",
+    "category": "Headphones",
+    "primary_metric": 1849.2178504809958,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6291",
+    "product_id": "6291",
+    "category": "Laptops",
+    "primary_metric": 1605.2963565778798,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8989",
+    "product_id": "8989",
+    "category": "Smartphones",
+    "primary_metric": 2386.4512940774143,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13797",
+    "product_id": "13797",
+    "category": "Tablets",
+    "primary_metric": 1974.6155998883828,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11203",
+    "product_id": "11203",
+    "category": "Smartphones",
+    "primary_metric": 1123.9823568126624,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6133",
+    "product_id": "6133",
+    "category": "Laptops",
+    "primary_metric": 2190.2000996737465,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9305",
+    "product_id": "9305",
+    "category": "Smart Watches",
+    "primary_metric": 451.03615579921996,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8583",
+    "product_id": "8583",
+    "category": "Headphones",
+    "primary_metric": 1742.280482951664,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10583",
+    "product_id": "10583",
+    "category": "Smartphones",
+    "primary_metric": 2244.691411484036,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13383",
+    "product_id": "13383",
+    "category": "Smart Watches",
+    "primary_metric": 983.6265022566688,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10382",
+    "product_id": "10382",
+    "category": "Tablets",
+    "primary_metric": 1493.5192707980254,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12755",
+    "product_id": "12755",
+    "category": "Smart Watches",
+    "primary_metric": 709.4442471456999,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13441",
+    "product_id": "13441",
+    "category": "Tablets",
+    "primary_metric": 2106.402255412164,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13907",
+    "product_id": "13907",
+    "category": "Laptops",
+    "primary_metric": 975.6098004684362,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8767",
+    "product_id": "8767",
+    "category": "Laptops",
+    "primary_metric": 2693.050217439396,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6642",
+    "product_id": "6642",
+    "category": "Headphones",
+    "primary_metric": 981.6404001065183,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13248",
+    "product_id": "13248",
+    "category": "Laptops",
+    "primary_metric": 728.4317283046222,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10925",
+    "product_id": "10925",
+    "category": "Tablets",
+    "primary_metric": 2647.628110172545,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6466",
+    "product_id": "6466",
+    "category": "Tablets",
+    "primary_metric": 1763.5771140812894,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8158",
+    "product_id": "8158",
+    "category": "Laptops",
+    "primary_metric": 2303.281663668615,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11408",
+    "product_id": "11408",
+    "category": "Laptops",
+    "primary_metric": 2405.1922711299135,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6504",
+    "product_id": "6504",
+    "category": "Smartphones",
+    "primary_metric": 317.9471094400876,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7536",
+    "product_id": "7536",
+    "category": "Smartphones",
+    "primary_metric": 415.2153897241804,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8610",
+    "product_id": "8610",
+    "category": "Tablets",
+    "primary_metric": 1155.709577527565,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8169",
+    "product_id": "8169",
+    "category": "Smart Watches",
+    "primary_metric": 1618.3996479154735,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10160",
+    "product_id": "10160",
+    "category": "Laptops",
+    "primary_metric": 2434.0167289320852,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14647",
+    "product_id": "14647",
+    "category": "Tablets",
+    "primary_metric": 2492.188686207393,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7038",
+    "product_id": "7038",
+    "category": "Smartphones",
+    "primary_metric": 1523.7148194020456,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11784",
+    "product_id": "11784",
+    "category": "Tablets",
+    "primary_metric": 568.7923399984146,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8377",
+    "product_id": "8377",
+    "category": "Headphones",
+    "primary_metric": 2767.56236407003,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11050",
+    "product_id": "11050",
+    "category": "Smartphones",
+    "primary_metric": 258.84039828462994,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12893",
+    "product_id": "12893",
+    "category": "Smartphones",
+    "primary_metric": 691.7735367158183,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11968",
+    "product_id": "11968",
+    "category": "Tablets",
+    "primary_metric": 2768.7068141173663,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7361",
+    "product_id": "7361",
+    "category": "Headphones",
+    "primary_metric": 2949.6902707491863,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11165",
+    "product_id": "11165",
+    "category": "Smart Watches",
+    "primary_metric": 765.5926975221612,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8920",
+    "product_id": "8920",
+    "category": "Headphones",
+    "primary_metric": 557.4018440102263,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10484",
+    "product_id": "10484",
+    "category": "Laptops",
+    "primary_metric": 593.6987743480283,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11637",
+    "product_id": "11637",
+    "category": "Smartphones",
+    "primary_metric": 1703.9840329477875,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8994",
+    "product_id": "8994",
+    "category": "Smart Watches",
+    "primary_metric": 1628.9489067627896,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9377",
+    "product_id": "9377",
+    "category": "Headphones",
+    "primary_metric": 1942.1748614657185,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10849",
+    "product_id": "10849",
+    "category": "Laptops",
+    "primary_metric": 2965.1806962406326,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10419",
+    "product_id": "10419",
+    "category": "Tablets",
+    "primary_metric": 1752.4853658531938,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8399",
+    "product_id": "8399",
+    "category": "Smart Watches",
+    "primary_metric": 2499.9893952625466,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11034",
+    "product_id": "11034",
+    "category": "Smart Watches",
+    "primary_metric": 2891.971210183233,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7078",
+    "product_id": "7078",
+    "category": "Tablets",
+    "primary_metric": 1180.8006480275117,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10778",
+    "product_id": "10778",
+    "category": "Smartphones",
+    "primary_metric": 2377.663098266359,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11289",
+    "product_id": "11289",
+    "category": "Smartphones",
+    "primary_metric": 1693.2197645227416,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7191",
+    "product_id": "7191",
+    "category": "Laptops",
+    "primary_metric": 1403.4847043952893,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "12377",
+    "product_id": "12377",
+    "category": "Headphones",
+    "primary_metric": 1114.2661674484552,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7216",
+    "product_id": "7216",
+    "category": "Tablets",
+    "primary_metric": 1501.8382122491084,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12215",
+    "product_id": "12215",
+    "category": "Laptops",
+    "primary_metric": 467.84910660715093,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11782",
+    "product_id": "11782",
+    "category": "Smartphones",
+    "primary_metric": 1664.8593743465822,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12030",
+    "product_id": "12030",
+    "category": "Smart Watches",
+    "primary_metric": 2951.590256948282,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9362",
+    "product_id": "9362",
+    "category": "Tablets",
+    "primary_metric": 1189.6005368279543,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13320",
+    "product_id": "13320",
+    "category": "Smart Watches",
+    "primary_metric": 239.21568770404525,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14763",
+    "product_id": "14763",
+    "category": "Smartphones",
+    "primary_metric": 226.64361287932547,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "5950",
+    "product_id": "5950",
+    "category": "Tablets",
+    "primary_metric": 262.1532767012959,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9139",
+    "product_id": "9139",
+    "category": "Laptops",
+    "primary_metric": 616.7831347224345,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6034",
+    "product_id": "6034",
+    "category": "Tablets",
+    "primary_metric": 345.794948671479,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8981",
+    "product_id": "8981",
+    "category": "Smart Watches",
+    "primary_metric": 519.9911578883148,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6354",
+    "product_id": "6354",
+    "category": "Headphones",
+    "primary_metric": 440.7240407933784,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7628",
+    "product_id": "7628",
+    "category": "Smartphones",
+    "primary_metric": 1061.0852779613838,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "5915",
+    "product_id": "5915",
+    "category": "Smart Watches",
+    "primary_metric": 2265.9182058536057,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7450",
+    "product_id": "7450",
+    "category": "Smartphones",
+    "primary_metric": 1091.162165699839,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10009",
+    "product_id": "10009",
+    "category": "Headphones",
+    "primary_metric": 2471.964182105459,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6908",
+    "product_id": "6908",
+    "category": "Headphones",
+    "primary_metric": 2891.017288307805,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11935",
+    "product_id": "11935",
+    "category": "Smart Watches",
+    "primary_metric": 1844.765094771808,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9867",
+    "product_id": "9867",
+    "category": "Laptops",
+    "primary_metric": 828.1089328563601,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13106",
+    "product_id": "13106",
+    "category": "Headphones",
+    "primary_metric": 576.1024039173185,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11494",
+    "product_id": "11494",
+    "category": "Headphones",
+    "primary_metric": 2513.775254501605,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8123",
+    "product_id": "8123",
+    "category": "Headphones",
+    "primary_metric": 902.1489092167733,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12703",
+    "product_id": "12703",
+    "category": "Smart Watches",
+    "primary_metric": 2447.5970942102335,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13598",
+    "product_id": "13598",
+    "category": "Smartphones",
+    "primary_metric": 885.8987987880619,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7214",
+    "product_id": "7214",
+    "category": "Headphones",
+    "primary_metric": 328.0311644012753,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11840",
+    "product_id": "11840",
+    "category": "Headphones",
+    "primary_metric": 1791.0706230884264,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8718",
+    "product_id": "8718",
+    "category": "Smart Watches",
+    "primary_metric": 421.89856739853434,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12019",
+    "product_id": "12019",
+    "category": "Smartphones",
+    "primary_metric": 2990.554240337627,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9766",
+    "product_id": "9766",
+    "category": "Tablets",
+    "primary_metric": 827.9348375801715,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11042",
+    "product_id": "11042",
+    "category": "Smartphones",
+    "primary_metric": 1167.0669226448942,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7623",
+    "product_id": "7623",
+    "category": "Laptops",
+    "primary_metric": 1625.6630169400519,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9477",
+    "product_id": "9477",
+    "category": "Headphones",
+    "primary_metric": 914.0923382767644,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14782",
+    "product_id": "14782",
+    "category": "Smart Watches",
+    "primary_metric": 940.4671102950235,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "9579",
+    "product_id": "9579",
+    "category": "Laptops",
+    "primary_metric": 873.9779338077296,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12694",
+    "product_id": "12694",
+    "category": "Headphones",
+    "primary_metric": 1077.7423154339424,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6612",
+    "product_id": "6612",
+    "category": "Smartphones",
+    "primary_metric": 1669.7491991570168,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6810",
+    "product_id": "6810",
+    "category": "Laptops",
+    "primary_metric": 673.5499330594075,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10908",
+    "product_id": "10908",
+    "category": "Smartphones",
+    "primary_metric": 1202.4804087041773,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8913",
+    "product_id": "8913",
+    "category": "Tablets",
+    "primary_metric": 2917.1843510874637,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7555",
+    "product_id": "7555",
+    "category": "Smart Watches",
+    "primary_metric": 2782.1165012547826,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11453",
+    "product_id": "11453",
+    "category": "Headphones",
+    "primary_metric": 279.6134425399347,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8024",
+    "product_id": "8024",
+    "category": "Smart Watches",
+    "primary_metric": 2451.676706112773,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12873",
+    "product_id": "12873",
+    "category": "Laptops",
+    "primary_metric": 1948.0833092706312,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8213",
+    "product_id": "8213",
+    "category": "Laptops",
+    "primary_metric": 2481.798460756642,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10153",
+    "product_id": "10153",
+    "category": "Headphones",
+    "primary_metric": 1215.5481472169397,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10498",
+    "product_id": "10498",
+    "category": "Smartphones",
+    "primary_metric": 2664.986427275884,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9814",
+    "product_id": "9814",
+    "category": "Tablets",
+    "primary_metric": 2789.8103210494733,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7015",
+    "product_id": "7015",
+    "category": "Headphones",
+    "primary_metric": 1172.3024106250866,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9183",
+    "product_id": "9183",
+    "category": "Headphones",
+    "primary_metric": 1098.8299173324394,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14845",
+    "product_id": "14845",
+    "category": "Laptops",
+    "primary_metric": 933.7159653206295,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9691",
+    "product_id": "9691",
+    "category": "Smartphones",
+    "primary_metric": 1783.301667666809,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11959",
+    "product_id": "11959",
+    "category": "Smart Watches",
+    "primary_metric": 2558.797779236526,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6759",
+    "product_id": "6759",
+    "category": "Smart Watches",
+    "primary_metric": 396.018245001765,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14465",
+    "product_id": "14465",
+    "category": "Tablets",
+    "primary_metric": 1275.4305041876682,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7953",
+    "product_id": "7953",
+    "category": "Smart Watches",
+    "primary_metric": 2011.1183371096743,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11498",
+    "product_id": "11498",
+    "category": "Smart Watches",
+    "primary_metric": 1477.297715999753,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10878",
+    "product_id": "10878",
+    "category": "Tablets",
+    "primary_metric": 759.350798214965,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6445",
+    "product_id": "6445",
+    "category": "Smart Watches",
+    "primary_metric": 432.23116036065716,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6110",
+    "product_id": "6110",
+    "category": "Smartphones",
+    "primary_metric": 2460.0253275789883,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9681",
+    "product_id": "9681",
+    "category": "Laptops",
+    "primary_metric": 614.8735770390334,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8277",
+    "product_id": "8277",
+    "category": "Headphones",
+    "primary_metric": 1713.509688324073,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9566",
+    "product_id": "9566",
+    "category": "Smartphones",
+    "primary_metric": 763.8604031548414,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8051",
+    "product_id": "8051",
+    "category": "Headphones",
+    "primary_metric": 495.9091866947243,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7871",
+    "product_id": "7871",
+    "category": "Laptops",
+    "primary_metric": 2682.9674184446585,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7011",
+    "product_id": "7011",
+    "category": "Smartphones",
+    "primary_metric": 479.3742293792301,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11098",
+    "product_id": "11098",
+    "category": "Headphones",
+    "primary_metric": 1941.50239725617,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9390",
+    "product_id": "9390",
+    "category": "Headphones",
+    "primary_metric": 811.8553355131255,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8121",
+    "product_id": "8121",
+    "category": "Laptops",
+    "primary_metric": 1818.7794392886117,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9902",
+    "product_id": "9902",
+    "category": "Laptops",
+    "primary_metric": 2236.3212761480286,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14640",
+    "product_id": "14640",
+    "category": "Laptops",
+    "primary_metric": 1003.2586110359633,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9312",
+    "product_id": "9312",
+    "category": "Smartphones",
+    "primary_metric": 1037.6278528291377,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13302",
+    "product_id": "13302",
+    "category": "Tablets",
+    "primary_metric": 2917.077578396779,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13214",
+    "product_id": "13214",
+    "category": "Smart Watches",
+    "primary_metric": 2755.6396318759826,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9210",
+    "product_id": "9210",
+    "category": "Tablets",
+    "primary_metric": 2724.9331734614952,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9150",
+    "product_id": "9150",
+    "category": "Smartphones",
+    "primary_metric": 640.1796810906092,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8240",
+    "product_id": "8240",
+    "category": "Headphones",
+    "primary_metric": 1648.8308887941844,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13308",
+    "product_id": "13308",
+    "category": "Smart Watches",
+    "primary_metric": 2829.5015705476935,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6757",
+    "product_id": "6757",
+    "category": "Smartphones",
+    "primary_metric": 182.98789795860438,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13475",
+    "product_id": "13475",
+    "category": "Headphones",
+    "primary_metric": 1674.759998864463,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9261",
+    "product_id": "9261",
+    "category": "Laptops",
+    "primary_metric": 958.2092549291456,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11027",
+    "product_id": "11027",
+    "category": "Smart Watches",
+    "primary_metric": 715.2399366365727,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9061",
+    "product_id": "9061",
+    "category": "Laptops",
+    "primary_metric": 210.54372673922973,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7516",
+    "product_id": "7516",
+    "category": "Headphones",
+    "primary_metric": 886.4183619178035,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6648",
+    "product_id": "6648",
+    "category": "Tablets",
+    "primary_metric": 2193.326496775498,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12769",
+    "product_id": "12769",
+    "category": "Headphones",
+    "primary_metric": 148.1820351102914,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10792",
+    "product_id": "10792",
+    "category": "Smartphones",
+    "primary_metric": 480.13836878265835,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7192",
+    "product_id": "7192",
+    "category": "Laptops",
+    "primary_metric": 1833.7968502284991,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8395",
+    "product_id": "8395",
+    "category": "Laptops",
+    "primary_metric": 2837.612605714635,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6996",
+    "product_id": "6996",
+    "category": "Smartphones",
+    "primary_metric": 793.2696737706272,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10040",
+    "product_id": "10040",
+    "category": "Laptops",
+    "primary_metric": 222.4414325228468,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13375",
+    "product_id": "13375",
+    "category": "Tablets",
+    "primary_metric": 1429.655597182024,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12626",
+    "product_id": "12626",
+    "category": "Laptops",
+    "primary_metric": 418.66569897042655,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10706",
+    "product_id": "10706",
+    "category": "Smartphones",
+    "primary_metric": 2841.2417654559954,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13559",
+    "product_id": "13559",
+    "category": "Smartphones",
+    "primary_metric": 2207.36781882353,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10507",
+    "product_id": "10507",
+    "category": "Smart Watches",
+    "primary_metric": 2465.5963998959037,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10522",
+    "product_id": "10522",
+    "category": "Laptops",
+    "primary_metric": 1441.3989678106948,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14331",
+    "product_id": "14331",
+    "category": "Smart Watches",
+    "primary_metric": 2843.1126396285786,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7245",
+    "product_id": "7245",
+    "category": "Tablets",
+    "primary_metric": 537.4032659357063,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "11902",
+    "product_id": "11902",
+    "category": "Smart Watches",
+    "primary_metric": 2554.9127135929807,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13486",
+    "product_id": "13486",
+    "category": "Tablets",
+    "primary_metric": 1395.0466389472022,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7640",
+    "product_id": "7640",
+    "category": "Tablets",
+    "primary_metric": 244.78962863347385,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9129",
+    "product_id": "9129",
+    "category": "Laptops",
+    "primary_metric": 1688.6479751293793,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8266",
+    "product_id": "8266",
+    "category": "Smartphones",
+    "primary_metric": 1537.39573743584,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7667",
+    "product_id": "7667",
+    "category": "Laptops",
+    "primary_metric": 1503.3843103455783,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9500",
+    "product_id": "9500",
+    "category": "Headphones",
+    "primary_metric": 2657.0177109938622,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7512",
+    "product_id": "7512",
+    "category": "Smartphones",
+    "primary_metric": 1443.8321813139082,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10108",
+    "product_id": "10108",
+    "category": "Laptops",
+    "primary_metric": 2730.0036245217193,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7005",
+    "product_id": "7005",
+    "category": "Smartphones",
+    "primary_metric": 799.9108873593781,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10508",
+    "product_id": "10508",
+    "category": "Laptops",
+    "primary_metric": 1542.9558240682031,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8073",
+    "product_id": "8073",
+    "category": "Smart Watches",
+    "primary_metric": 505.10872517299765,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12673",
+    "product_id": "12673",
+    "category": "Tablets",
+    "primary_metric": 113.08595579976142,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14574",
+    "product_id": "14574",
+    "category": "Smartphones",
+    "primary_metric": 1854.1423469294164,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8840",
+    "product_id": "8840",
+    "category": "Smart Watches",
+    "primary_metric": 1541.716937141039,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7424",
+    "product_id": "7424",
+    "category": "Smart Watches",
+    "primary_metric": 1585.7173993146314,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12936",
+    "product_id": "12936",
+    "category": "Smart Watches",
+    "primary_metric": 1370.1983841971155,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "7864",
+    "product_id": "7864",
+    "category": "Smartphones",
+    "primary_metric": 1975.3079661449,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8402",
+    "product_id": "8402",
+    "category": "Laptops",
+    "primary_metric": 2502.4130109293774,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6857",
+    "product_id": "6857",
+    "category": "Tablets",
+    "primary_metric": 2217.123895596283,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7856",
+    "product_id": "7856",
+    "category": "Tablets",
+    "primary_metric": 1482.3260990448719,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14342",
+    "product_id": "14342",
+    "category": "Tablets",
+    "primary_metric": 879.9290479471324,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13239",
+    "product_id": "13239",
+    "category": "Laptops",
+    "primary_metric": 2252.218674217692,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11168",
+    "product_id": "11168",
+    "category": "Laptops",
+    "primary_metric": 516.7107960982698,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8430",
+    "product_id": "8430",
+    "category": "Headphones",
+    "primary_metric": 2226.152311496052,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14715",
+    "product_id": "14715",
+    "category": "Smart Watches",
+    "primary_metric": 847.0978893382796,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14137",
+    "product_id": "14137",
+    "category": "Smart Watches",
+    "primary_metric": 1586.7647931183853,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11975",
+    "product_id": "11975",
+    "category": "Smartphones",
+    "primary_metric": 1840.8261216508533,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7443",
+    "product_id": "7443",
+    "category": "Smart Watches",
+    "primary_metric": 316.6954788999202,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "9186",
+    "product_id": "9186",
+    "category": "Smartphones",
+    "primary_metric": 2720.303842828717,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11409",
+    "product_id": "11409",
+    "category": "Tablets",
+    "primary_metric": 754.1463892477481,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7262",
+    "product_id": "7262",
+    "category": "Smartphones",
+    "primary_metric": 333.7249645433893,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8336",
+    "product_id": "8336",
+    "category": "Headphones",
+    "primary_metric": 2651.6461757471343,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11767",
+    "product_id": "11767",
+    "category": "Tablets",
+    "primary_metric": 2195.458104905422,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14072",
+    "product_id": "14072",
+    "category": "Smart Watches",
+    "primary_metric": 1206.1106759299514,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7552",
+    "product_id": "7552",
+    "category": "Smart Watches",
+    "primary_metric": 1030.9932559922045,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7412",
+    "product_id": "7412",
+    "category": "Smartphones",
+    "primary_metric": 2765.063601778661,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8822",
+    "product_id": "8822",
+    "category": "Laptops",
+    "primary_metric": 395.62298435583256,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6144",
+    "product_id": "6144",
+    "category": "Smart Watches",
+    "primary_metric": 1946.4266803740854,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10659",
+    "product_id": "10659",
+    "category": "Smartphones",
+    "primary_metric": 2976.4294588344787,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8513",
+    "product_id": "8513",
+    "category": "Smart Watches",
+    "primary_metric": 2943.6397000691177,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7660",
+    "product_id": "7660",
+    "category": "Headphones",
+    "primary_metric": 1478.0452054905,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6526",
+    "product_id": "6526",
+    "category": "Smart Watches",
+    "primary_metric": 1789.3751077647719,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13597",
+    "product_id": "13597",
+    "category": "Smartphones",
+    "primary_metric": 1505.997094501324,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7837",
+    "product_id": "7837",
+    "category": "Laptops",
+    "primary_metric": 1295.7333256764393,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "13229",
+    "product_id": "13229",
+    "category": "Smartphones",
+    "primary_metric": 2180.260410056777,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12975",
+    "product_id": "12975",
+    "category": "Smart Watches",
+    "primary_metric": 149.15599288415137,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6881",
+    "product_id": "6881",
+    "category": "Smartphones",
+    "primary_metric": 1920.5547638044782,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7682",
+    "product_id": "7682",
+    "category": "Tablets",
+    "primary_metric": 2684.2768349049866,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7811",
+    "product_id": "7811",
+    "category": "Headphones",
+    "primary_metric": 1736.803304810335,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10637",
+    "product_id": "10637",
+    "category": "Smartphones",
+    "primary_metric": 667.6136968262864,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6668",
+    "product_id": "6668",
+    "category": "Smart Watches",
+    "primary_metric": 1352.1409609185469,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6022",
+    "product_id": "6022",
+    "category": "Smart Watches",
+    "primary_metric": 233.2655319086016,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11503",
+    "product_id": "11503",
+    "category": "Smart Watches",
+    "primary_metric": 432.6913942470562,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6066",
+    "product_id": "6066",
+    "category": "Smart Watches",
+    "primary_metric": 2150.786710238623,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12727",
+    "product_id": "12727",
+    "category": "Laptops",
+    "primary_metric": 1037.678316353286,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6949",
+    "product_id": "6949",
+    "category": "Laptops",
+    "primary_metric": 2488.090594575833,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12439",
+    "product_id": "12439",
+    "category": "Headphones",
+    "primary_metric": 941.950397098552,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12232",
+    "product_id": "12232",
+    "category": "Smart Watches",
+    "primary_metric": 1275.6888444185186,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11036",
+    "product_id": "11036",
+    "category": "Smart Watches",
+    "primary_metric": 654.1952898884693,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14663",
+    "product_id": "14663",
+    "category": "Smart Watches",
+    "primary_metric": 923.02629891978,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10862",
+    "product_id": "10862",
+    "category": "Smart Watches",
+    "primary_metric": 435.1639656056456,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9021",
+    "product_id": "9021",
+    "category": "Tablets",
+    "primary_metric": 2361.785023071265,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11443",
+    "product_id": "11443",
+    "category": "Headphones",
+    "primary_metric": 722.0135231541985,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "11869",
+    "product_id": "11869",
+    "category": "Laptops",
+    "primary_metric": 259.4107559239794,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14285",
+    "product_id": "14285",
+    "category": "Smartphones",
+    "primary_metric": 1781.2313267889044,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14413",
+    "product_id": "14413",
+    "category": "Laptops",
+    "primary_metric": 776.931567831849,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10029",
+    "product_id": "10029",
+    "category": "Tablets",
+    "primary_metric": 2061.9578471165714,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13803",
+    "product_id": "13803",
+    "category": "Laptops",
+    "primary_metric": 108.35283135712413,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8559",
+    "product_id": "8559",
+    "category": "Smartphones",
+    "primary_metric": 210.95308243329697,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14418",
+    "product_id": "14418",
+    "category": "Tablets",
+    "primary_metric": 938.0057258569524,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10960",
+    "product_id": "10960",
+    "category": "Tablets",
+    "primary_metric": 2212.745105942601,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6733",
+    "product_id": "6733",
+    "category": "Laptops",
+    "primary_metric": 263.8814782820175,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9077",
+    "product_id": "9077",
+    "category": "Laptops",
+    "primary_metric": 2212.4978539627646,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11039",
+    "product_id": "11039",
+    "category": "Smartphones",
+    "primary_metric": 1525.4141876091296,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7042",
+    "product_id": "7042",
+    "category": "Tablets",
+    "primary_metric": 2371.049858568546,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6968",
+    "product_id": "6968",
+    "category": "Smart Watches",
+    "primary_metric": 2936.696199055407,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14503",
+    "product_id": "14503",
+    "category": "Laptops",
+    "primary_metric": 969.477889381506,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7317",
+    "product_id": "7317",
+    "category": "Laptops",
+    "primary_metric": 260.20489043446224,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7416",
+    "product_id": "7416",
+    "category": "Tablets",
+    "primary_metric": 2066.4625779582534,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9603",
+    "product_id": "9603",
+    "category": "Smart Watches",
+    "primary_metric": 1704.1791434252075,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12329",
+    "product_id": "12329",
+    "category": "Laptops",
+    "primary_metric": 215.71941191016305,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10752",
+    "product_id": "10752",
+    "category": "Tablets",
+    "primary_metric": 2544.425765606229,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11234",
+    "product_id": "11234",
+    "category": "Headphones",
+    "primary_metric": 385.96994148815224,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14454",
+    "product_id": "14454",
+    "category": "Tablets",
+    "primary_metric": 1628.466189137813,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8477",
+    "product_id": "8477",
+    "category": "Smartphones",
+    "primary_metric": 2882.151059949867,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13164",
+    "product_id": "13164",
+    "category": "Headphones",
+    "primary_metric": 697.212104088806,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12237",
+    "product_id": "12237",
+    "category": "Headphones",
+    "primary_metric": 1843.6406134218569,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10075",
+    "product_id": "10075",
+    "category": "Laptops",
+    "primary_metric": 1049.0584065608625,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9523",
+    "product_id": "9523",
+    "category": "Smartphones",
+    "primary_metric": 839.199506156019,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12587",
+    "product_id": "12587",
+    "category": "Smartphones",
+    "primary_metric": 2020.0101709111252,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7219",
+    "product_id": "7219",
+    "category": "Headphones",
+    "primary_metric": 2197.6286824462495,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12140",
+    "product_id": "12140",
+    "category": "Laptops",
+    "primary_metric": 1148.2362878979418,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7903",
+    "product_id": "7903",
+    "category": "Laptops",
+    "primary_metric": 2620.664800595862,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7436",
+    "product_id": "7436",
+    "category": "Headphones",
+    "primary_metric": 2671.292012837217,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8731",
+    "product_id": "8731",
+    "category": "Headphones",
+    "primary_metric": 2959.9133371129674,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7411",
+    "product_id": "7411",
+    "category": "Tablets",
+    "primary_metric": 2878.0780830610497,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7418",
+    "product_id": "7418",
+    "category": "Headphones",
+    "primary_metric": 616.0587254270531,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12902",
+    "product_id": "12902",
+    "category": "Laptops",
+    "primary_metric": 2142.924205077461,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14457",
+    "product_id": "14457",
+    "category": "Smart Watches",
+    "primary_metric": 461.2643214583874,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9252",
+    "product_id": "9252",
+    "category": "Headphones",
+    "primary_metric": 1099.0380651735231,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7463",
+    "product_id": "7463",
+    "category": "Smartphones",
+    "primary_metric": 1968.874857415977,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "13745",
+    "product_id": "13745",
+    "category": "Headphones",
+    "primary_metric": 1243.7970460855397,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6347",
+    "product_id": "6347",
+    "category": "Headphones",
+    "primary_metric": 1773.7318907796084,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7790",
+    "product_id": "7790",
+    "category": "Headphones",
+    "primary_metric": 733.8069600847341,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8745",
+    "product_id": "8745",
+    "category": "Tablets",
+    "primary_metric": 2198.4403817467473,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6106",
+    "product_id": "6106",
+    "category": "Smart Watches",
+    "primary_metric": 1315.8592891095043,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7593",
+    "product_id": "7593",
+    "category": "Tablets",
+    "primary_metric": 2625.2943464526893,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9768",
+    "product_id": "9768",
+    "category": "Laptops",
+    "primary_metric": 2271.8176642557914,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6274",
+    "product_id": "6274",
+    "category": "Headphones",
+    "primary_metric": 1097.9058937626733,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7467",
+    "product_id": "7467",
+    "category": "Smartphones",
+    "primary_metric": 700.9743208956645,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11135",
+    "product_id": "11135",
+    "category": "Headphones",
+    "primary_metric": 464.1286746922057,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10112",
+    "product_id": "10112",
+    "category": "Smart Watches",
+    "primary_metric": 372.16493838692816,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6078",
+    "product_id": "6078",
+    "category": "Headphones",
+    "primary_metric": 1289.6172730143346,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6887",
+    "product_id": "6887",
+    "category": "Tablets",
+    "primary_metric": 1373.8269690220945,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10805",
+    "product_id": "10805",
+    "category": "Smartphones",
+    "primary_metric": 1240.1401725703374,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14446",
+    "product_id": "14446",
+    "category": "Tablets",
+    "primary_metric": 972.2245977838897,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9219",
+    "product_id": "9219",
+    "category": "Laptops",
+    "primary_metric": 1705.3713747018592,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8536",
+    "product_id": "8536",
+    "category": "Smartphones",
+    "primary_metric": 1601.679309044967,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8327",
+    "product_id": "8327",
+    "category": "Laptops",
+    "primary_metric": 2423.59628406078,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13245",
+    "product_id": "13245",
+    "category": "Headphones",
+    "primary_metric": 2079.8458469360744,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "7185",
+    "product_id": "7185",
+    "category": "Laptops",
+    "primary_metric": 430.2145262132291,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8465",
+    "product_id": "8465",
+    "category": "Smart Watches",
+    "primary_metric": 2125.1548172065254,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8425",
+    "product_id": "8425",
+    "category": "Laptops",
+    "primary_metric": 1075.0978768974132,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8908",
+    "product_id": "8908",
+    "category": "Headphones",
+    "primary_metric": 2758.493929171594,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7830",
+    "product_id": "7830",
+    "category": "Tablets",
+    "primary_metric": 1404.1629594318758,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8819",
+    "product_id": "8819",
+    "category": "Smart Watches",
+    "primary_metric": 2603.463942053316,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14429",
+    "product_id": "14429",
+    "category": "Smartphones",
+    "primary_metric": 2610.3922128991767,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8003",
+    "product_id": "8003",
+    "category": "Smartphones",
+    "primary_metric": 2033.3110337494363,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9770",
+    "product_id": "9770",
+    "category": "Smart Watches",
+    "primary_metric": 1164.4382667219672,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11048",
+    "product_id": "11048",
+    "category": "Smartphones",
+    "primary_metric": 2565.8345199382406,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14559",
+    "product_id": "14559",
+    "category": "Smart Watches",
+    "primary_metric": 2397.7392703597106,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "9514",
+    "product_id": "9514",
+    "category": "Headphones",
+    "primary_metric": 420.4298153161697,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8435",
+    "product_id": "8435",
+    "category": "Smart Watches",
+    "primary_metric": 1789.9792176365065,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14515",
+    "product_id": "14515",
+    "category": "Laptops",
+    "primary_metric": 1923.5427187872604,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7336",
+    "product_id": "7336",
+    "category": "Laptops",
+    "primary_metric": 1184.9903915002499,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7688",
+    "product_id": "7688",
+    "category": "Smartphones",
+    "primary_metric": 334.1333336887011,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14777",
+    "product_id": "14777",
+    "category": "Smartphones",
+    "primary_metric": 407.32249648698314,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "12398",
+    "product_id": "12398",
+    "category": "Tablets",
+    "primary_metric": 2489.0843086153595,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12525",
+    "product_id": "12525",
+    "category": "Tablets",
+    "primary_metric": 418.86717321759323,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14157",
+    "product_id": "14157",
+    "category": "Laptops",
+    "primary_metric": 1828.0105539079627,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9739",
+    "product_id": "9739",
+    "category": "Smartphones",
+    "primary_metric": 1023.4964875155575,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6651",
+    "product_id": "6651",
+    "category": "Laptops",
+    "primary_metric": 572.8638446479192,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14336",
+    "product_id": "14336",
+    "category": "Smartphones",
+    "primary_metric": 2159.027625451406,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10018",
+    "product_id": "10018",
+    "category": "Smartphones",
+    "primary_metric": 202.26804396481455,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8623",
+    "product_id": "8623",
+    "category": "Smart Watches",
+    "primary_metric": 1399.6878287357674,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13852",
+    "product_id": "13852",
+    "category": "Smartphones",
+    "primary_metric": 682.3800379296332,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7820",
+    "product_id": "7820",
+    "category": "Tablets",
+    "primary_metric": 797.4873951815101,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14607",
+    "product_id": "14607",
+    "category": "Smart Watches",
+    "primary_metric": 2781.1651946522816,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13929",
+    "product_id": "13929",
+    "category": "Tablets",
+    "primary_metric": 765.5775257362111,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9015",
+    "product_id": "9015",
+    "category": "Tablets",
+    "primary_metric": 1649.6802988040365,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11924",
+    "product_id": "11924",
+    "category": "Smartphones",
+    "primary_metric": 626.6788552701017,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10479",
+    "product_id": "10479",
+    "category": "Smart Watches",
+    "primary_metric": 2149.7022776718127,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10478",
+    "product_id": "10478",
+    "category": "Headphones",
+    "primary_metric": 2011.6104043839073,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12465",
+    "product_id": "12465",
+    "category": "Tablets",
+    "primary_metric": 1436.3637263907153,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6897",
+    "product_id": "6897",
+    "category": "Smart Watches",
+    "primary_metric": 561.546763651409,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9628",
+    "product_id": "9628",
+    "category": "Tablets",
+    "primary_metric": 1806.2695130830823,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7048",
+    "product_id": "7048",
+    "category": "Smartphones",
+    "primary_metric": 1916.0853419088585,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12992",
+    "product_id": "12992",
+    "category": "Tablets",
+    "primary_metric": 844.8075531414353,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14401",
+    "product_id": "14401",
+    "category": "Tablets",
+    "primary_metric": 729.6237132035801,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7494",
+    "product_id": "7494",
+    "category": "Laptops",
+    "primary_metric": 323.4016146371095,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13839",
+    "product_id": "13839",
+    "category": "Laptops",
+    "primary_metric": 2886.6737022477487,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10010",
+    "product_id": "10010",
+    "category": "Smartphones",
+    "primary_metric": 2334.214074765122,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11031",
+    "product_id": "11031",
+    "category": "Smartphones",
+    "primary_metric": 2641.91106083522,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7960",
+    "product_id": "7960",
+    "category": "Laptops",
+    "primary_metric": 2187.1067177631267,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8629",
+    "product_id": "8629",
+    "category": "Headphones",
+    "primary_metric": 2061.359548824941,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7194",
+    "product_id": "7194",
+    "category": "Laptops",
+    "primary_metric": 915.3789375947541,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13964",
+    "product_id": "13964",
+    "category": "Laptops",
+    "primary_metric": 766.4954090576576,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "13980",
+    "product_id": "13980",
+    "category": "Laptops",
+    "primary_metric": 542.4646283358198,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13311",
+    "product_id": "13311",
+    "category": "Smartphones",
+    "primary_metric": 1412.4689366815494,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6001",
+    "product_id": "6001",
+    "category": "Tablets",
+    "primary_metric": 2446.9218997818625,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6052",
+    "product_id": "6052",
+    "category": "Headphones",
+    "primary_metric": 2994.1742125666256,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14863",
+    "product_id": "14863",
+    "category": "Smart Watches",
+    "primary_metric": 223.09073027612328,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8874",
+    "product_id": "8874",
+    "category": "Headphones",
+    "primary_metric": 1760.8124229963564,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12499",
+    "product_id": "12499",
+    "category": "Tablets",
+    "primary_metric": 2824.8206205075185,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "13717",
+    "product_id": "13717",
+    "category": "Smartphones",
+    "primary_metric": 1548.7068897793577,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6979",
+    "product_id": "6979",
+    "category": "Tablets",
+    "primary_metric": 1035.9943363646528,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7271",
+    "product_id": "7271",
+    "category": "Smartphones",
+    "primary_metric": 716.5771803721206,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11183",
+    "product_id": "11183",
+    "category": "Laptops",
+    "primary_metric": 732.7912592503915,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "5917",
+    "product_id": "5917",
+    "category": "Headphones",
+    "primary_metric": 2303.116596130776,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10601",
+    "product_id": "10601",
+    "category": "Tablets",
+    "primary_metric": 1186.9832193118477,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9680",
+    "product_id": "9680",
+    "category": "Tablets",
+    "primary_metric": 135.50752367588956,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6247",
+    "product_id": "6247",
+    "category": "Headphones",
+    "primary_metric": 1827.5656430504491,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10015",
+    "product_id": "10015",
+    "category": "Smart Watches",
+    "primary_metric": 527.4193963991399,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11771",
+    "product_id": "11771",
+    "category": "Tablets",
+    "primary_metric": 464.933102028592,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14679",
+    "product_id": "14679",
+    "category": "Smart Watches",
+    "primary_metric": 697.2725205992513,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13306",
+    "product_id": "13306",
+    "category": "Headphones",
+    "primary_metric": 1930.8592519878969,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8993",
+    "product_id": "8993",
+    "category": "Smart Watches",
+    "primary_metric": 1273.2453636748405,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13961",
+    "product_id": "13961",
+    "category": "Tablets",
+    "primary_metric": 2417.6826774550905,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11571",
+    "product_id": "11571",
+    "category": "Smart Watches",
+    "primary_metric": 1580.944926829276,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11273",
+    "product_id": "11273",
+    "category": "Smart Watches",
+    "primary_metric": 924.6760369706793,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13868",
+    "product_id": "13868",
+    "category": "Headphones",
+    "primary_metric": 2922.4982232086136,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7176",
+    "product_id": "7176",
+    "category": "Laptops",
+    "primary_metric": 1910.683743566504,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12129",
+    "product_id": "12129",
+    "category": "Smart Watches",
+    "primary_metric": 234.37926392776293,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7329",
+    "product_id": "7329",
+    "category": "Smartphones",
+    "primary_metric": 371.6505247666811,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10919",
+    "product_id": "10919",
+    "category": "Smart Watches",
+    "primary_metric": 2896.7976510817675,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10233",
+    "product_id": "10233",
+    "category": "Smartphones",
+    "primary_metric": 1002.6876823048874,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11907",
+    "product_id": "11907",
+    "category": "Smart Watches",
+    "primary_metric": 384.44638853904127,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7821",
+    "product_id": "7821",
+    "category": "Smartphones",
+    "primary_metric": 1020.7254041848117,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9226",
+    "product_id": "9226",
+    "category": "Smart Watches",
+    "primary_metric": 1067.4697354481214,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10741",
+    "product_id": "10741",
+    "category": "Laptops",
+    "primary_metric": 1257.0489733962402,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14747",
+    "product_id": "14747",
+    "category": "Laptops",
+    "primary_metric": 883.5770881758936,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10469",
+    "product_id": "10469",
+    "category": "Smartphones",
+    "primary_metric": 164.76081814951078,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10292",
+    "product_id": "10292",
+    "category": "Headphones",
+    "primary_metric": 2294.275792425658,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13637",
+    "product_id": "13637",
+    "category": "Laptops",
+    "primary_metric": 1749.6073590475169,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9880",
+    "product_id": "9880",
+    "category": "Headphones",
+    "primary_metric": 2428.757415867482,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7755",
+    "product_id": "7755",
+    "category": "Smart Watches",
+    "primary_metric": 1170.328330843927,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6706",
+    "product_id": "6706",
+    "category": "Smartphones",
+    "primary_metric": 1666.727618167595,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9817",
+    "product_id": "9817",
+    "category": "Smart Watches",
+    "primary_metric": 715.9718306766006,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7873",
+    "product_id": "7873",
+    "category": "Smartphones",
+    "primary_metric": 466.88285834347244,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "11487",
+    "product_id": "11487",
+    "category": "Headphones",
+    "primary_metric": 322.3187980582724,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11253",
+    "product_id": "11253",
+    "category": "Smart Watches",
+    "primary_metric": 1243.937202566208,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6746",
+    "product_id": "6746",
+    "category": "Laptops",
+    "primary_metric": 1500.9745091049572,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12939",
+    "product_id": "12939",
+    "category": "Smartphones",
+    "primary_metric": 2505.184043061399,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "9042",
+    "product_id": "9042",
+    "category": "Smartphones",
+    "primary_metric": 801.8158859149169,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7347",
+    "product_id": "7347",
+    "category": "Laptops",
+    "primary_metric": 1817.7809406303263,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14294",
+    "product_id": "14294",
+    "category": "Laptops",
+    "primary_metric": 974.0243708090535,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14403",
+    "product_id": "14403",
+    "category": "Smart Watches",
+    "primary_metric": 2132.688479709375,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11308",
+    "product_id": "11308",
+    "category": "Tablets",
+    "primary_metric": 364.98610138879474,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13195",
+    "product_id": "13195",
+    "category": "Smartphones",
+    "primary_metric": 2212.463578547321,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6988",
+    "product_id": "6988",
+    "category": "Tablets",
+    "primary_metric": 799.0148969731713,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6658",
+    "product_id": "6658",
+    "category": "Tablets",
+    "primary_metric": 2193.8467260902967,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8806",
+    "product_id": "8806",
+    "category": "Smart Watches",
+    "primary_metric": 185.5820776222946,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6920",
+    "product_id": "6920",
+    "category": "Tablets",
+    "primary_metric": 588.0872098745449,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9714",
+    "product_id": "9714",
+    "category": "Laptops",
+    "primary_metric": 2938.9565805320826,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6921",
+    "product_id": "6921",
+    "category": "Laptops",
+    "primary_metric": 1997.3005212603985,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6024",
+    "product_id": "6024",
+    "category": "Laptops",
+    "primary_metric": 1468.9669599162746,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10027",
+    "product_id": "10027",
+    "category": "Laptops",
+    "primary_metric": 1768.7022596295178,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7135",
+    "product_id": "7135",
+    "category": "Laptops",
+    "primary_metric": 895.2629234786374,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8684",
+    "product_id": "8684",
+    "category": "Smartphones",
+    "primary_metric": 1863.4325849580102,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7815",
+    "product_id": "7815",
+    "category": "Laptops",
+    "primary_metric": 1094.5365051026838,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10116",
+    "product_id": "10116",
+    "category": "Smart Watches",
+    "primary_metric": 1176.7500269535485,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6494",
+    "product_id": "6494",
+    "category": "Smartphones",
+    "primary_metric": 2112.418694448786,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13454",
+    "product_id": "13454",
+    "category": "Laptops",
+    "primary_metric": 640.2572334763144,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12597",
+    "product_id": "12597",
+    "category": "Tablets",
+    "primary_metric": 2581.9912569006233,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6491",
+    "product_id": "6491",
+    "category": "Laptops",
+    "primary_metric": 1773.2619306111856,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14230",
+    "product_id": "14230",
+    "category": "Smart Watches",
+    "primary_metric": 2823.3423486422867,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "10740",
+    "product_id": "10740",
+    "category": "Smart Watches",
+    "primary_metric": 2999.520561728619,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6673",
+    "product_id": "6673",
+    "category": "Smartphones",
+    "primary_metric": 2973.7268598852684,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9567",
+    "product_id": "9567",
+    "category": "Smart Watches",
+    "primary_metric": 2046.7077714468332,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9221",
+    "product_id": "9221",
+    "category": "Smart Watches",
+    "primary_metric": 2473.956804691715,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7992",
+    "product_id": "7992",
+    "category": "Laptops",
+    "primary_metric": 874.3829884237855,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11309",
+    "product_id": "11309",
+    "category": "Laptops",
+    "primary_metric": 1452.5126534023605,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7978",
+    "product_id": "7978",
+    "category": "Laptops",
+    "primary_metric": 2749.0608344432744,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10439",
+    "product_id": "10439",
+    "category": "Smart Watches",
+    "primary_metric": 284.2448929922178,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13401",
+    "product_id": "13401",
+    "category": "Smartphones",
+    "primary_metric": 855.3052623275917,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "5894",
+    "product_id": "5894",
+    "category": "Smartphones",
+    "primary_metric": 1073.0660159873928,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8434",
+    "product_id": "8434",
+    "category": "Headphones",
+    "primary_metric": 2421.3461667193824,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9564",
+    "product_id": "9564",
+    "category": "Smartphones",
+    "primary_metric": 1634.9545362421175,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13384",
+    "product_id": "13384",
+    "category": "Headphones",
+    "primary_metric": 1831.485519774263,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13196",
+    "product_id": "13196",
+    "category": "Smart Watches",
+    "primary_metric": 459.0089851309035,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8264",
+    "product_id": "8264",
+    "category": "Smart Watches",
+    "primary_metric": 1405.2585167397738,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12883",
+    "product_id": "12883",
+    "category": "Smartphones",
+    "primary_metric": 1425.7247380185975,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9236",
+    "product_id": "9236",
+    "category": "Smart Watches",
+    "primary_metric": 2419.0758853978655,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7825",
+    "product_id": "7825",
+    "category": "Headphones",
+    "primary_metric": 2925.4238291383303,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6697",
+    "product_id": "6697",
+    "category": "Tablets",
+    "primary_metric": 2082.2676195429913,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9011",
+    "product_id": "9011",
+    "category": "Tablets",
+    "primary_metric": 1273.1125289672239,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6671",
+    "product_id": "6671",
+    "category": "Laptops",
+    "primary_metric": 1096.811741198789,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11966",
+    "product_id": "11966",
+    "category": "Tablets",
+    "primary_metric": 1279.7333086648878,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11221",
+    "product_id": "11221",
+    "category": "Tablets",
+    "primary_metric": 576.7043090351272,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9436",
+    "product_id": "9436",
+    "category": "Smartphones",
+    "primary_metric": 546.2438510325384,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7254",
+    "product_id": "7254",
+    "category": "Laptops",
+    "primary_metric": 2107.256724056766,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11897",
+    "product_id": "11897",
+    "category": "Tablets",
+    "primary_metric": 2628.4584029113066,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7954",
+    "product_id": "7954",
+    "category": "Smart Watches",
+    "primary_metric": 260.5094216794838,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7201",
+    "product_id": "7201",
+    "category": "Smartphones",
+    "primary_metric": 2086.6351670858994,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14529",
+    "product_id": "14529",
+    "category": "Smart Watches",
+    "primary_metric": 2908.920748230366,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14318",
+    "product_id": "14318",
+    "category": "Smart Watches",
+    "primary_metric": 1908.91452393065,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9170",
+    "product_id": "9170",
+    "category": "Laptops",
+    "primary_metric": 1313.4819853676292,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7851",
+    "product_id": "7851",
+    "category": "Smartphones",
+    "primary_metric": 683.9038107925371,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7651",
+    "product_id": "7651",
+    "category": "Tablets",
+    "primary_metric": 1738.8773221438812,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7184",
+    "product_id": "7184",
+    "category": "Tablets",
+    "primary_metric": 664.004247089122,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10989",
+    "product_id": "10989",
+    "category": "Smartphones",
+    "primary_metric": 2225.538861177259,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14696",
+    "product_id": "14696",
+    "category": "Smart Watches",
+    "primary_metric": 1266.215967619152,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14856",
+    "product_id": "14856",
+    "category": "Headphones",
+    "primary_metric": 2103.849997953518,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8167",
+    "product_id": "8167",
+    "category": "Smart Watches",
+    "primary_metric": 1629.1220316542508,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14181",
+    "product_id": "14181",
+    "category": "Tablets",
+    "primary_metric": 168.0879458777344,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8697",
+    "product_id": "8697",
+    "category": "Smartphones",
+    "primary_metric": 1896.4810941411533,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10322",
+    "product_id": "10322",
+    "category": "Tablets",
+    "primary_metric": 2392.4758478962326,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11249",
+    "product_id": "11249",
+    "category": "Smart Watches",
+    "primary_metric": 137.85580803531175,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6037",
+    "product_id": "6037",
+    "category": "Laptops",
+    "primary_metric": 330.12003630302024,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8625",
+    "product_id": "8625",
+    "category": "Smartphones",
+    "primary_metric": 600.0356357552873,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14192",
+    "product_id": "14192",
+    "category": "Smartphones",
+    "primary_metric": 1832.8232211314537,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8398",
+    "product_id": "8398",
+    "category": "Headphones",
+    "primary_metric": 528.5390436362154,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8111",
+    "product_id": "8111",
+    "category": "Smartphones",
+    "primary_metric": 1403.6666708236673,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7122",
+    "product_id": "7122",
+    "category": "Headphones",
+    "primary_metric": 1525.9892383483618,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10095",
+    "product_id": "10095",
+    "category": "Laptops",
+    "primary_metric": 1044.2293998221635,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10269",
+    "product_id": "10269",
+    "category": "Smartphones",
+    "primary_metric": 1170.0655073902535,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14257",
+    "product_id": "14257",
+    "category": "Smart Watches",
+    "primary_metric": 2795.4623171761646,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13682",
+    "product_id": "13682",
+    "category": "Smart Watches",
+    "primary_metric": 2937.7363230619358,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11129",
+    "product_id": "11129",
+    "category": "Headphones",
+    "primary_metric": 900.1907984766314,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11175",
+    "product_id": "11175",
+    "category": "Smart Watches",
+    "primary_metric": 2044.8008580005917,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10017",
+    "product_id": "10017",
+    "category": "Headphones",
+    "primary_metric": 891.6055332530925,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13991",
+    "product_id": "13991",
+    "category": "Smart Watches",
+    "primary_metric": 1884.3584770273196,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11399",
+    "product_id": "11399",
+    "category": "Laptops",
+    "primary_metric": 482.52112461547324,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11874",
+    "product_id": "11874",
+    "category": "Tablets",
+    "primary_metric": 384.78586375853047,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12374",
+    "product_id": "12374",
+    "category": "Tablets",
+    "primary_metric": 1069.4130970001588,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8547",
+    "product_id": "8547",
+    "category": "Smartphones",
+    "primary_metric": 2461.993330201829,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9017",
+    "product_id": "9017",
+    "category": "Smart Watches",
+    "primary_metric": 2267.1407244856423,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6164",
+    "product_id": "6164",
+    "category": "Headphones",
+    "primary_metric": 141.50328849198087,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8345",
+    "product_id": "8345",
+    "category": "Laptops",
+    "primary_metric": 2861.416812041751,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14062",
+    "product_id": "14062",
+    "category": "Headphones",
+    "primary_metric": 2697.2169700996865,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "9417",
+    "product_id": "9417",
+    "category": "Smart Watches",
+    "primary_metric": 1660.3329241343865,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10485",
+    "product_id": "10485",
+    "category": "Tablets",
+    "primary_metric": 2803.946172768644,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12261",
+    "product_id": "12261",
+    "category": "Smart Watches",
+    "primary_metric": 606.9581204722898,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10877",
+    "product_id": "10877",
+    "category": "Tablets",
+    "primary_metric": 1997.7698043809967,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12188",
+    "product_id": "12188",
+    "category": "Laptops",
+    "primary_metric": 249.06030905475,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8573",
+    "product_id": "8573",
+    "category": "Laptops",
+    "primary_metric": 2275.966367752938,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6353",
+    "product_id": "6353",
+    "category": "Smartphones",
+    "primary_metric": 2876.3355737897264,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6856",
+    "product_id": "6856",
+    "category": "Tablets",
+    "primary_metric": 406.9191003302724,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "10813",
+    "product_id": "10813",
+    "category": "Laptops",
+    "primary_metric": 2122.3471864088983,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8392",
+    "product_id": "8392",
+    "category": "Smartphones",
+    "primary_metric": 231.42307445346026,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13841",
+    "product_id": "13841",
+    "category": "Tablets",
+    "primary_metric": 158.38663152940643,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10481",
+    "product_id": "10481",
+    "category": "Laptops",
+    "primary_metric": 2772.9884978186437,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12767",
+    "product_id": "12767",
+    "category": "Tablets",
+    "primary_metric": 256.0748748424229,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11937",
+    "product_id": "11937",
+    "category": "Tablets",
+    "primary_metric": 2143.4045401518024,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8523",
+    "product_id": "8523",
+    "category": "Smartphones",
+    "primary_metric": 2871.650396738517,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11085",
+    "product_id": "11085",
+    "category": "Smart Watches",
+    "primary_metric": 2408.9807149907383,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6172",
+    "product_id": "6172",
+    "category": "Tablets",
+    "primary_metric": 2719.2368895306504,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6186",
+    "product_id": "6186",
+    "category": "Laptops",
+    "primary_metric": 502.40240602816715,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14705",
+    "product_id": "14705",
+    "category": "Tablets",
+    "primary_metric": 1719.2356212342345,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8131",
+    "product_id": "8131",
+    "category": "Tablets",
+    "primary_metric": 1763.149497251699,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11788",
+    "product_id": "11788",
+    "category": "Laptops",
+    "primary_metric": 2543.1433476316906,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13697",
+    "product_id": "13697",
+    "category": "Headphones",
+    "primary_metric": 2066.2584568908273,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14762",
+    "product_id": "14762",
+    "category": "Smart Watches",
+    "primary_metric": 2255.3733243984457,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13694",
+    "product_id": "13694",
+    "category": "Smart Watches",
+    "primary_metric": 1273.0982165163107,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "11379",
+    "product_id": "11379",
+    "category": "Tablets",
+    "primary_metric": 1479.1965315936775,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9280",
+    "product_id": "9280",
+    "category": "Laptops",
+    "primary_metric": 1820.7340263587046,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11551",
+    "product_id": "11551",
+    "category": "Smart Watches",
+    "primary_metric": 879.815092019015,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12548",
+    "product_id": "12548",
+    "category": "Laptops",
+    "primary_metric": 2012.506222340631,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7380",
+    "product_id": "7380",
+    "category": "Smart Watches",
+    "primary_metric": 2103.4518875910608,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6452",
+    "product_id": "6452",
+    "category": "Smartphones",
+    "primary_metric": 2576.653540881001,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6474",
+    "product_id": "6474",
+    "category": "Laptops",
+    "primary_metric": 2238.488005982101,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14234",
+    "product_id": "14234",
+    "category": "Headphones",
+    "primary_metric": 2923.8289274096005,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7912",
+    "product_id": "7912",
+    "category": "Smartphones",
+    "primary_metric": 1517.3883217303814,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9684",
+    "product_id": "9684",
+    "category": "Smart Watches",
+    "primary_metric": 1600.317454867909,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12867",
+    "product_id": "12867",
+    "category": "Laptops",
+    "primary_metric": 357.8635036728786,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "5973",
+    "product_id": "5973",
+    "category": "Headphones",
+    "primary_metric": 1505.999434916964,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6871",
+    "product_id": "6871",
+    "category": "Smartphones",
+    "primary_metric": 2369.0001667418715,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9064",
+    "product_id": "9064",
+    "category": "Tablets",
+    "primary_metric": 1234.1285383702434,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6639",
+    "product_id": "6639",
+    "category": "Tablets",
+    "primary_metric": 1551.8322373077292,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11375",
+    "product_id": "11375",
+    "category": "Laptops",
+    "primary_metric": 2552.5199239975977,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6098",
+    "product_id": "6098",
+    "category": "Smart Watches",
+    "primary_metric": 2950.631473718646,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8511",
+    "product_id": "8511",
+    "category": "Smartphones",
+    "primary_metric": 1161.6317828023286,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9461",
+    "product_id": "9461",
+    "category": "Headphones",
+    "primary_metric": 1258.6205013233862,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14513",
+    "product_id": "14513",
+    "category": "Smart Watches",
+    "primary_metric": 2422.8053805805775,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12136",
+    "product_id": "12136",
+    "category": "Laptops",
+    "primary_metric": 320.49603315784003,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8041",
+    "product_id": "8041",
+    "category": "Headphones",
+    "primary_metric": 2725.7986654787796,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12495",
+    "product_id": "12495",
+    "category": "Smartphones",
+    "primary_metric": 1387.408927648862,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8372",
+    "product_id": "8372",
+    "category": "Headphones",
+    "primary_metric": 863.1599789644708,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9507",
+    "product_id": "9507",
+    "category": "Laptops",
+    "primary_metric": 787.7482181863235,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9551",
+    "product_id": "9551",
+    "category": "Smart Watches",
+    "primary_metric": 2689.554455440888,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6977",
+    "product_id": "6977",
+    "category": "Smartphones",
+    "primary_metric": 972.9139267398597,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13849",
+    "product_id": "13849",
+    "category": "Headphones",
+    "primary_metric": 997.6212392992348,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13731",
+    "product_id": "13731",
+    "category": "Headphones",
+    "primary_metric": 724.9544661511402,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13122",
+    "product_id": "13122",
+    "category": "Smartphones",
+    "primary_metric": 1145.748602839758,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12175",
+    "product_id": "12175",
+    "category": "Smartphones",
+    "primary_metric": 1065.0873305501464,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13135",
+    "product_id": "13135",
+    "category": "Tablets",
+    "primary_metric": 2636.336554956532,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9456",
+    "product_id": "9456",
+    "category": "Tablets",
+    "primary_metric": 2096.0535674079897,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12932",
+    "product_id": "12932",
+    "category": "Tablets",
+    "primary_metric": 1761.9485983029188,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11480",
+    "product_id": "11480",
+    "category": "Smart Watches",
+    "primary_metric": 835.4638070548385,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12831",
+    "product_id": "12831",
+    "category": "Smartphones",
+    "primary_metric": 2560.3475573612386,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13793",
+    "product_id": "13793",
+    "category": "Smartphones",
+    "primary_metric": 2808.1463462466036,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8646",
+    "product_id": "8646",
+    "category": "Laptops",
+    "primary_metric": 1475.006187913505,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10106",
+    "product_id": "10106",
+    "category": "Tablets",
+    "primary_metric": 619.6268000835199,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8164",
+    "product_id": "8164",
+    "category": "Smartphones",
+    "primary_metric": 708.4235413879522,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6699",
+    "product_id": "6699",
+    "category": "Headphones",
+    "primary_metric": 2899.557670114243,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13645",
+    "product_id": "13645",
+    "category": "Tablets",
+    "primary_metric": 2212.0132274328953,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8690",
+    "product_id": "8690",
+    "category": "Smart Watches",
+    "primary_metric": 1965.7643098295257,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11761",
+    "product_id": "11761",
+    "category": "Tablets",
+    "primary_metric": 1669.8823545242583,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8696",
+    "product_id": "8696",
+    "category": "Tablets",
+    "primary_metric": 493.81513105000334,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7506",
+    "product_id": "7506",
+    "category": "Smart Watches",
+    "primary_metric": 1182.6597931357394,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12092",
+    "product_id": "12092",
+    "category": "Laptops",
+    "primary_metric": 1659.0337475917447,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "12933",
+    "product_id": "12933",
+    "category": "Laptops",
+    "primary_metric": 422.9177509064286,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12712",
+    "product_id": "12712",
+    "category": "Laptops",
+    "primary_metric": 671.7569853512429,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13566",
+    "product_id": "13566",
+    "category": "Laptops",
+    "primary_metric": 1208.6634271299074,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6145",
+    "product_id": "6145",
+    "category": "Headphones",
+    "primary_metric": 2127.800927299534,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12820",
+    "product_id": "12820",
+    "category": "Tablets",
+    "primary_metric": 261.7108028339767,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11557",
+    "product_id": "11557",
+    "category": "Smart Watches",
+    "primary_metric": 504.99071458325085,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8501",
+    "product_id": "8501",
+    "category": "Smartphones",
+    "primary_metric": 1817.58941511623,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7315",
+    "product_id": "7315",
+    "category": "Tablets",
+    "primary_metric": 145.46326295493338,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13949",
+    "product_id": "13949",
+    "category": "Laptops",
+    "primary_metric": 2298.481064274889,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13058",
+    "product_id": "13058",
+    "category": "Smart Watches",
+    "primary_metric": 2464.4755206655495,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9067",
+    "product_id": "9067",
+    "category": "Smartphones",
+    "primary_metric": 1517.7570218730802,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7870",
+    "product_id": "7870",
+    "category": "Laptops",
+    "primary_metric": 2862.362635299917,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7630",
+    "product_id": "7630",
+    "category": "Smart Watches",
+    "primary_metric": 2315.205105037207,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7373",
+    "product_id": "7373",
+    "category": "Tablets",
+    "primary_metric": 1453.8779937058266,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8916",
+    "product_id": "8916",
+    "category": "Laptops",
+    "primary_metric": 2532.5047564543825,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6802",
+    "product_id": "6802",
+    "category": "Headphones",
+    "primary_metric": 2548.988311513206,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9906",
+    "product_id": "9906",
+    "category": "Tablets",
+    "primary_metric": 968.661857640184,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8497",
+    "product_id": "8497",
+    "category": "Headphones",
+    "primary_metric": 988.8858820594221,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6958",
+    "product_id": "6958",
+    "category": "Laptops",
+    "primary_metric": 877.2483398684517,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12517",
+    "product_id": "12517",
+    "category": "Smart Watches",
+    "primary_metric": 940.954212598433,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6593",
+    "product_id": "6593",
+    "category": "Laptops",
+    "primary_metric": 1159.0257226784242,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12300",
+    "product_id": "12300",
+    "category": "Smart Watches",
+    "primary_metric": 2665.8489830199787,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11411",
+    "product_id": "11411",
+    "category": "Smartphones",
+    "primary_metric": 2546.1720402946653,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10564",
+    "product_id": "10564",
+    "category": "Headphones",
+    "primary_metric": 968.756118354532,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9662",
+    "product_id": "9662",
+    "category": "Smart Watches",
+    "primary_metric": 2055.4327521038263,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6841",
+    "product_id": "6841",
+    "category": "Tablets",
+    "primary_metric": 2956.4078204004613,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12798",
+    "product_id": "12798",
+    "category": "Laptops",
+    "primary_metric": 2332.7058185351134,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "5909",
+    "product_id": "5909",
+    "category": "Smartphones",
+    "primary_metric": 1678.2869837094277,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9804",
+    "product_id": "9804",
+    "category": "Headphones",
+    "primary_metric": 2971.3090959800825,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "9232",
+    "product_id": "9232",
+    "category": "Headphones",
+    "primary_metric": 572.1263788908543,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14075",
+    "product_id": "14075",
+    "category": "Smart Watches",
+    "primary_metric": 2956.555443960805,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7246",
+    "product_id": "7246",
+    "category": "Laptops",
+    "primary_metric": 476.5278984823774,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14760",
+    "product_id": "14760",
+    "category": "Laptops",
+    "primary_metric": 2874.8416195458867,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6677",
+    "product_id": "6677",
+    "category": "Smart Watches",
+    "primary_metric": 134.01468489800644,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10034",
+    "product_id": "10034",
+    "category": "Smartphones",
+    "primary_metric": 2685.4264502785472,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8664",
+    "product_id": "8664",
+    "category": "Laptops",
+    "primary_metric": 1582.588382704492,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8113",
+    "product_id": "8113",
+    "category": "Headphones",
+    "primary_metric": 1438.2019197062577,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12959",
+    "product_id": "12959",
+    "category": "Smartphones",
+    "primary_metric": 1220.0315382185388,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13523",
+    "product_id": "13523",
+    "category": "Smart Watches",
+    "primary_metric": 625.6196901007459,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11543",
+    "product_id": "11543",
+    "category": "Smart Watches",
+    "primary_metric": 1007.0285547398413,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9650",
+    "product_id": "9650",
+    "category": "Headphones",
+    "primary_metric": 822.5667515735905,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12255",
+    "product_id": "12255",
+    "category": "Laptops",
+    "primary_metric": 2390.0869891749953,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8633",
+    "product_id": "8633",
+    "category": "Smart Watches",
+    "primary_metric": 2870.9764834594744,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8660",
+    "product_id": "8660",
+    "category": "Laptops",
+    "primary_metric": 2654.349949903841,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13700",
+    "product_id": "13700",
+    "category": "Tablets",
+    "primary_metric": 932.5683489397281,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11300",
+    "product_id": "11300",
+    "category": "Laptops",
+    "primary_metric": 2953.2661671411884,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11781",
+    "product_id": "11781",
+    "category": "Headphones",
+    "primary_metric": 903.2032861303322,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14280",
+    "product_id": "14280",
+    "category": "Headphones",
+    "primary_metric": 2606.7937725327065,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7725",
+    "product_id": "7725",
+    "category": "Headphones",
+    "primary_metric": 2439.261213829241,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14133",
+    "product_id": "14133",
+    "category": "Smartphones",
+    "primary_metric": 2167.3180798144585,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10848",
+    "product_id": "10848",
+    "category": "Headphones",
+    "primary_metric": 1041.1019289862838,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11896",
+    "product_id": "11896",
+    "category": "Laptops",
+    "primary_metric": 1361.934331007176,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14151",
+    "product_id": "14151",
+    "category": "Smart Watches",
+    "primary_metric": 1801.1948392495863,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "7354",
+    "product_id": "7354",
+    "category": "Tablets",
+    "primary_metric": 1294.0272258019545,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9723",
+    "product_id": "9723",
+    "category": "Smartphones",
+    "primary_metric": 793.0249975457351,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8346",
+    "product_id": "8346",
+    "category": "Laptops",
+    "primary_metric": 2899.491528903847,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13601",
+    "product_id": "13601",
+    "category": "Smart Watches",
+    "primary_metric": 1146.3189931060115,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11711",
+    "product_id": "11711",
+    "category": "Smart Watches",
+    "primary_metric": 2273.8871730910782,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8304",
+    "product_id": "8304",
+    "category": "Smartphones",
+    "primary_metric": 307.1541254795675,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9780",
+    "product_id": "9780",
+    "category": "Tablets",
+    "primary_metric": 1933.4652081119966,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10600",
+    "product_id": "10600",
+    "category": "Laptops",
+    "primary_metric": 1853.1917194075259,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6622",
+    "product_id": "6622",
+    "category": "Laptops",
+    "primary_metric": 174.0961201430231,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10226",
+    "product_id": "10226",
+    "category": "Laptops",
+    "primary_metric": 229.749754286718,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10904",
+    "product_id": "10904",
+    "category": "Headphones",
+    "primary_metric": 1486.9804432980118,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11095",
+    "product_id": "11095",
+    "category": "Smart Watches",
+    "primary_metric": 2402.4471181427025,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14154",
+    "product_id": "14154",
+    "category": "Headphones",
+    "primary_metric": 2008.1355531871357,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7260",
+    "product_id": "7260",
+    "category": "Tablets",
+    "primary_metric": 2825.20294921673,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11194",
+    "product_id": "11194",
+    "category": "Tablets",
+    "primary_metric": 2500.792802439649,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10290",
+    "product_id": "10290",
+    "category": "Laptops",
+    "primary_metric": 300.1300414207095,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10038",
+    "product_id": "10038",
+    "category": "Headphones",
+    "primary_metric": 580.1398309493056,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6577",
+    "product_id": "6577",
+    "category": "Tablets",
+    "primary_metric": 625.2136013677627,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7540",
+    "product_id": "7540",
+    "category": "Headphones",
+    "primary_metric": 2256.6927107858905,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "7976",
+    "product_id": "7976",
+    "category": "Headphones",
+    "primary_metric": 1450.8281060693994,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6870",
+    "product_id": "6870",
+    "category": "Headphones",
+    "primary_metric": 2405.3687581308336,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11120",
+    "product_id": "11120",
+    "category": "Smart Watches",
+    "primary_metric": 776.456704163021,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12674",
+    "product_id": "12674",
+    "category": "Smartphones",
+    "primary_metric": 958.2203943005442,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10307",
+    "product_id": "10307",
+    "category": "Tablets",
+    "primary_metric": 1025.9025436964328,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11119",
+    "product_id": "11119",
+    "category": "Smart Watches",
+    "primary_metric": 1165.621058484357,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6069",
+    "product_id": "6069",
+    "category": "Smartphones",
+    "primary_metric": 1745.2160111116443,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9733",
+    "product_id": "9733",
+    "category": "Tablets",
+    "primary_metric": 1554.519206423501,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12794",
+    "product_id": "12794",
+    "category": "Smart Watches",
+    "primary_metric": 2532.7177524205113,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10576",
+    "product_id": "10576",
+    "category": "Smartphones",
+    "primary_metric": 1554.6515259711255,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12762",
+    "product_id": "12762",
+    "category": "Laptops",
+    "primary_metric": 858.4002149939955,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6249",
+    "product_id": "6249",
+    "category": "Smart Watches",
+    "primary_metric": 737.4244211040563,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9019",
+    "product_id": "9019",
+    "category": "Laptops",
+    "primary_metric": 1796.0626211260458,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8279",
+    "product_id": "8279",
+    "category": "Tablets",
+    "primary_metric": 2765.5716012471244,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12302",
+    "product_id": "12302",
+    "category": "Smartphones",
+    "primary_metric": 1343.2210840106416,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9124",
+    "product_id": "9124",
+    "category": "Laptops",
+    "primary_metric": 2644.744666135664,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14400",
+    "product_id": "14400",
+    "category": "Tablets",
+    "primary_metric": 2713.5224200992093,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6478",
+    "product_id": "6478",
+    "category": "Headphones",
+    "primary_metric": 2666.1913047502967,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7645",
+    "product_id": "7645",
+    "category": "Smartphones",
+    "primary_metric": 2044.4415256312348,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11816",
+    "product_id": "11816",
+    "category": "Smart Watches",
+    "primary_metric": 1997.5945544185238,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6564",
+    "product_id": "6564",
+    "category": "Smart Watches",
+    "primary_metric": 1447.1953604153766,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10214",
+    "product_id": "10214",
+    "category": "Headphones",
+    "primary_metric": 389.51231286391743,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7183",
+    "product_id": "7183",
+    "category": "Laptops",
+    "primary_metric": 1492.3850036655897,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8796",
+    "product_id": "8796",
+    "category": "Smart Watches",
+    "primary_metric": 2831.0686495222985,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9247",
+    "product_id": "9247",
+    "category": "Tablets",
+    "primary_metric": 1998.392448319119,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6825",
+    "product_id": "6825",
+    "category": "Smartphones",
+    "primary_metric": 2108.682440831656,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9661",
+    "product_id": "9661",
+    "category": "Smartphones",
+    "primary_metric": 323.1212241789723,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7764",
+    "product_id": "7764",
+    "category": "Smart Watches",
+    "primary_metric": 2933.940939131546,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6135",
+    "product_id": "6135",
+    "category": "Smartphones",
+    "primary_metric": 1606.6135032748168,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13656",
+    "product_id": "13656",
+    "category": "Smart Watches",
+    "primary_metric": 1558.308689629057,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13246",
+    "product_id": "13246",
+    "category": "Smart Watches",
+    "primary_metric": 2777.692177975142,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13896",
+    "product_id": "13896",
+    "category": "Smart Watches",
+    "primary_metric": 2245.609030843956,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9652",
+    "product_id": "9652",
+    "category": "Headphones",
+    "primary_metric": 1827.7983919223102,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "10766",
+    "product_id": "10766",
+    "category": "Smartphones",
+    "primary_metric": 2949.5092266901906,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13851",
+    "product_id": "13851",
+    "category": "Smart Watches",
+    "primary_metric": 1789.7684374851585,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11692",
+    "product_id": "11692",
+    "category": "Headphones",
+    "primary_metric": 662.5232003425335,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12945",
+    "product_id": "12945",
+    "category": "Smartphones",
+    "primary_metric": 1967.0821915919385,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8215",
+    "product_id": "8215",
+    "category": "Smartphones",
+    "primary_metric": 1503.782045294022,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7006",
+    "product_id": "7006",
+    "category": "Laptops",
+    "primary_metric": 2164.128329463572,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12859",
+    "product_id": "12859",
+    "category": "Smartphones",
+    "primary_metric": 2030.6359611210987,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9596",
+    "product_id": "9596",
+    "category": "Headphones",
+    "primary_metric": 2818.6585819366655,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7802",
+    "product_id": "7802",
+    "category": "Laptops",
+    "primary_metric": 1127.5707205054398,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "14203",
+    "product_id": "14203",
+    "category": "Tablets",
+    "primary_metric": 1781.2675847576381,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11598",
+    "product_id": "11598",
+    "category": "Tablets",
+    "primary_metric": 1946.7201887985066,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6286",
+    "product_id": "6286",
+    "category": "Smart Watches",
+    "primary_metric": 1375.64105681125,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8211",
+    "product_id": "8211",
+    "category": "Smartphones",
+    "primary_metric": 1570.7914313501678,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8869",
+    "product_id": "8869",
+    "category": "Smart Watches",
+    "primary_metric": 518.3482463483736,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6375",
+    "product_id": "6375",
+    "category": "Headphones",
+    "primary_metric": 556.4310034844261,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13903",
+    "product_id": "13903",
+    "category": "Tablets",
+    "primary_metric": 518.6771164938017,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "8953",
+    "product_id": "8953",
+    "category": "Tablets",
+    "primary_metric": 1903.4248929911435,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14034",
+    "product_id": "14034",
+    "category": "Headphones",
+    "primary_metric": 1055.8565043056,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13010",
+    "product_id": "13010",
+    "category": "Smart Watches",
+    "primary_metric": 1218.4371076861005,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "6963",
+    "product_id": "6963",
+    "category": "Smart Watches",
+    "primary_metric": 1519.100815622424,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12379",
+    "product_id": "12379",
+    "category": "Smart Watches",
+    "primary_metric": 219.15220200671556,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11609",
+    "product_id": "11609",
+    "category": "Smart Watches",
+    "primary_metric": 1436.0156766052044,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12606",
+    "product_id": "12606",
+    "category": "Headphones",
+    "primary_metric": 1309.6392522371968,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "10987",
+    "product_id": "10987",
+    "category": "Tablets",
+    "primary_metric": 1077.0095279275465,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10225",
+    "product_id": "10225",
+    "category": "Smart Watches",
+    "primary_metric": 365.9315513408727,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12799",
+    "product_id": "12799",
+    "category": "Smartphones",
+    "primary_metric": 1344.6549703973067,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6842",
+    "product_id": "6842",
+    "category": "Smartphones",
+    "primary_metric": 2047.978621518866,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12249",
+    "product_id": "12249",
+    "category": "Headphones",
+    "primary_metric": 148.44573984395777,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10697",
+    "product_id": "10697",
+    "category": "Laptops",
+    "primary_metric": 1607.3681842834053,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6265",
+    "product_id": "6265",
+    "category": "Tablets",
+    "primary_metric": 1458.531815514107,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6116",
+    "product_id": "6116",
+    "category": "Smartphones",
+    "primary_metric": 1727.687007782515,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9692",
+    "product_id": "9692",
+    "category": "Headphones",
+    "primary_metric": 308.67843846575624,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8170",
+    "product_id": "8170",
+    "category": "Smartphones",
+    "primary_metric": 1318.0983210663699,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7060",
+    "product_id": "7060",
+    "category": "Headphones",
+    "primary_metric": 2821.4071258305717,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6804",
+    "product_id": "6804",
+    "category": "Tablets",
+    "primary_metric": 994.9794343294784,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14724",
+    "product_id": "14724",
+    "category": "Headphones",
+    "primary_metric": 432.7855471907541,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13584",
+    "product_id": "13584",
+    "category": "Tablets",
+    "primary_metric": 2272.554207304181,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13198",
+    "product_id": "13198",
+    "category": "Smart Watches",
+    "primary_metric": 953.1796813832301,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9152",
+    "product_id": "9152",
+    "category": "Smart Watches",
+    "primary_metric": 643.5633589846597,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9517",
+    "product_id": "9517",
+    "category": "Tablets",
+    "primary_metric": 1341.8878094554877,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10150",
+    "product_id": "10150",
+    "category": "Tablets",
+    "primary_metric": 1790.5557065858131,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9080",
+    "product_id": "9080",
+    "category": "Headphones",
+    "primary_metric": 2726.0325958655258,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13646",
+    "product_id": "13646",
+    "category": "Smart Watches",
+    "primary_metric": 399.5919141643879,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7285",
+    "product_id": "7285",
+    "category": "Smartphones",
+    "primary_metric": 711.5877008685213,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8127",
+    "product_id": "8127",
+    "category": "Smartphones",
+    "primary_metric": 1056.9051013656085,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14272",
+    "product_id": "14272",
+    "category": "Smart Watches",
+    "primary_metric": 2731.8121706597926,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13887",
+    "product_id": "13887",
+    "category": "Tablets",
+    "primary_metric": 2102.603776860943,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6846",
+    "product_id": "6846",
+    "category": "Smart Watches",
+    "primary_metric": 977.1680823381685,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "7636",
+    "product_id": "7636",
+    "category": "Smartphones",
+    "primary_metric": 2884.9847402930977,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9978",
+    "product_id": "9978",
+    "category": "Laptops",
+    "primary_metric": 2148.233766107104,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7751",
+    "product_id": "7751",
+    "category": "Smartphones",
+    "primary_metric": 2643.2761157909536,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13499",
+    "product_id": "13499",
+    "category": "Smartphones",
+    "primary_metric": 1672.4363276596655,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7232",
+    "product_id": "7232",
+    "category": "Tablets",
+    "primary_metric": 773.9797350482376,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8587",
+    "product_id": "8587",
+    "category": "Headphones",
+    "primary_metric": 609.3183811467901,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12304",
+    "product_id": "12304",
+    "category": "Smart Watches",
+    "primary_metric": 611.8385396129527,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8665",
+    "product_id": "8665",
+    "category": "Smartphones",
+    "primary_metric": 540.557772123896,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "12581",
+    "product_id": "12581",
+    "category": "Headphones",
+    "primary_metric": 2597.459782387692,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9728",
+    "product_id": "9728",
+    "category": "Smartphones",
+    "primary_metric": 2681.631534091565,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9751",
+    "product_id": "9751",
+    "category": "Headphones",
+    "primary_metric": 654.4639799571316,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "12151",
+    "product_id": "12151",
+    "category": "Headphones",
+    "primary_metric": 1789.939880610096,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7458",
+    "product_id": "7458",
+    "category": "Tablets",
+    "primary_metric": 2740.956940218505,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "13941",
+    "product_id": "13941",
+    "category": "Laptops",
+    "primary_metric": 2943.931545679734,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8159",
+    "product_id": "8159",
+    "category": "Smartphones",
+    "primary_metric": 1512.7394358281356,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "8181",
+    "product_id": "8181",
+    "category": "Smart Watches",
+    "primary_metric": 2625.678461740334,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11197",
+    "product_id": "11197",
+    "category": "Headphones",
+    "primary_metric": 2962.0061600155127,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13393",
+    "product_id": "13393",
+    "category": "Laptops",
+    "primary_metric": 457.99096576529064,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12315",
+    "product_id": "12315",
+    "category": "Headphones",
+    "primary_metric": 448.6666975916362,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6744",
+    "product_id": "6744",
+    "category": "Laptops",
+    "primary_metric": 1377.3222980254925,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12297",
+    "product_id": "12297",
+    "category": "Tablets",
+    "primary_metric": 798.8238969306661,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10886",
+    "product_id": "10886",
+    "category": "Headphones",
+    "primary_metric": 2287.410548139161,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "10393",
+    "product_id": "10393",
+    "category": "Smart Watches",
+    "primary_metric": 259.97789696958114,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6809",
+    "product_id": "6809",
+    "category": "Headphones",
+    "primary_metric": 1408.725559358786,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11024",
+    "product_id": "11024",
+    "category": "Smartphones",
+    "primary_metric": 2473.01381456094,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11911",
+    "product_id": "11911",
+    "category": "Laptops",
+    "primary_metric": 2302.340799585198,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11955",
+    "product_id": "11955",
+    "category": "Tablets",
+    "primary_metric": 2425.7672844640315,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8383",
+    "product_id": "8383",
+    "category": "Tablets",
+    "primary_metric": 2008.9357609105316,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13503",
+    "product_id": "13503",
+    "category": "Smartphones",
+    "primary_metric": 1613.9554205450213,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8859",
+    "product_id": "8859",
+    "category": "Laptops",
+    "primary_metric": 806.0126285859344,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "13894",
+    "product_id": "13894",
+    "category": "Headphones",
+    "primary_metric": 203.5868080629288,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12280",
+    "product_id": "12280",
+    "category": "Smartphones",
+    "primary_metric": 1188.4475885627724,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9786",
+    "product_id": "9786",
+    "category": "Smart Watches",
+    "primary_metric": 106.09988284786812,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10019",
+    "product_id": "10019",
+    "category": "Smartphones",
+    "primary_metric": 971.6026793981272,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "13462",
+    "product_id": "13462",
+    "category": "Headphones",
+    "primary_metric": 907.3690650639901,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8494",
+    "product_id": "8494",
+    "category": "Laptops",
+    "primary_metric": 1250.1939743737569,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11938",
+    "product_id": "11938",
+    "category": "Laptops",
+    "primary_metric": 1056.170428376088,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9279",
+    "product_id": "9279",
+    "category": "Smart Watches",
+    "primary_metric": 2381.848491227922,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13934",
+    "product_id": "13934",
+    "category": "Headphones",
+    "primary_metric": 2108.850265345339,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10146",
+    "product_id": "10146",
+    "category": "Smartphones",
+    "primary_metric": 711.310445982697,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8385",
+    "product_id": "8385",
+    "category": "Smartphones",
+    "primary_metric": 744.448282626431,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9524",
+    "product_id": "9524",
+    "category": "Headphones",
+    "primary_metric": 2324.6833266899384,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "13791",
+    "product_id": "13791",
+    "category": "Tablets",
+    "primary_metric": 2826.2820469737353,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9189",
+    "product_id": "9189",
+    "category": "Headphones",
+    "primary_metric": 870.4060593586423,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11348",
+    "product_id": "11348",
+    "category": "Laptops",
+    "primary_metric": 2687.7170524740877,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12218",
+    "product_id": "12218",
+    "category": "Smartphones",
+    "primary_metric": 1506.6337281970582,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11460",
+    "product_id": "11460",
+    "category": "Laptops",
+    "primary_metric": 1014.7250885926138,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12056",
+    "product_id": "12056",
+    "category": "Laptops",
+    "primary_metric": 981.7462296017043,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6425",
+    "product_id": "6425",
+    "category": "Smart Watches",
+    "primary_metric": 929.4303730420954,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11352",
+    "product_id": "11352",
+    "category": "Tablets",
+    "primary_metric": 865.4139982737154,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9045",
+    "product_id": "9045",
+    "category": "Tablets",
+    "primary_metric": 1532.8634144190833,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13209",
+    "product_id": "13209",
+    "category": "Laptops",
+    "primary_metric": 820.0558589749725,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13358",
+    "product_id": "13358",
+    "category": "Tablets",
+    "primary_metric": 610.6129845912974,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9034",
+    "product_id": "9034",
+    "category": "Smartphones",
+    "primary_metric": 228.59207853574273,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "7008",
+    "product_id": "7008",
+    "category": "Smart Watches",
+    "primary_metric": 1086.0163875927751,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12101",
+    "product_id": "12101",
+    "category": "Tablets",
+    "primary_metric": 1442.4848197196923,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8053",
+    "product_id": "8053",
+    "category": "Smart Watches",
+    "primary_metric": 699.4812075200846,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6231",
+    "product_id": "6231",
+    "category": "Laptops",
+    "primary_metric": 2425.492177716275,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12914",
+    "product_id": "12914",
+    "category": "Smartphones",
+    "primary_metric": 396.3058003576995,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6177",
+    "product_id": "6177",
+    "category": "Headphones",
+    "primary_metric": 287.073233047602,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "8595",
+    "product_id": "8595",
+    "category": "Smartphones",
+    "primary_metric": 825.3061059891396,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "9987",
+    "product_id": "9987",
+    "category": "Smartphones",
+    "primary_metric": 1552.4010747212667,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "14313",
+    "product_id": "14313",
+    "category": "Tablets",
+    "primary_metric": 2335.760587626373,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9545",
+    "product_id": "9545",
+    "category": "Smartphones",
+    "primary_metric": 2143.711377920608,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12282",
+    "product_id": "12282",
+    "category": "Tablets",
+    "primary_metric": 277.29767367459135,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7807",
+    "product_id": "7807",
+    "category": "Smartphones",
+    "primary_metric": 437.08699216626087,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7906",
+    "product_id": "7906",
+    "category": "Tablets",
+    "primary_metric": 556.901297722497,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "9798",
+    "product_id": "9798",
+    "category": "Smart Watches",
+    "primary_metric": 2144.039308489192,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10296",
+    "product_id": "10296",
+    "category": "Headphones",
+    "primary_metric": 332.51129972220195,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12168",
+    "product_id": "12168",
+    "category": "Laptops",
+    "primary_metric": 387.9288177083822,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13607",
+    "product_id": "13607",
+    "category": "Headphones",
+    "primary_metric": 1125.512232723723,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13710",
+    "product_id": "13710",
+    "category": "Smart Watches",
+    "primary_metric": 393.32057251422344,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8722",
+    "product_id": "8722",
+    "category": "Tablets",
+    "primary_metric": 808.2240318067754,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6519",
+    "product_id": "6519",
+    "category": "Laptops",
+    "primary_metric": 1615.2632473788478,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13623",
+    "product_id": "13623",
+    "category": "Tablets",
+    "primary_metric": 1805.789198788607,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7197",
+    "product_id": "7197",
+    "category": "Headphones",
+    "primary_metric": 2159.832637506876,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "12307",
+    "product_id": "12307",
+    "category": "Headphones",
+    "primary_metric": 2193.6348435349914,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "6529",
+    "product_id": "6529",
+    "category": "Headphones",
+    "primary_metric": 622.2172548516365,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "13155",
+    "product_id": "13155",
+    "category": "Smart Watches",
+    "primary_metric": 772.6721043854163,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "7923",
+    "product_id": "7923",
+    "category": "Laptops",
+    "primary_metric": 2044.3219631878324,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6160",
+    "product_id": "6160",
+    "category": "Smart Watches",
+    "primary_metric": 1909.1553791368242,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11807",
+    "product_id": "11807",
+    "category": "Smart Watches",
+    "primary_metric": 2154.6693041268313,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7665",
+    "product_id": "7665",
+    "category": "Laptops",
+    "primary_metric": 1048.2234001907864,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12877",
+    "product_id": "12877",
+    "category": "Smart Watches",
+    "primary_metric": 488.8940106419883,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "13762",
+    "product_id": "13762",
+    "category": "Tablets",
+    "primary_metric": 1568.4765093783828,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14510",
+    "product_id": "14510",
+    "category": "Smart Watches",
+    "primary_metric": 171.61334988410522,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "14622",
+    "product_id": "14622",
+    "category": "Smartphones",
+    "primary_metric": 2265.5786041800584,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "9682",
+    "product_id": "9682",
+    "category": "Smart Watches",
+    "primary_metric": 1261.237522004208,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9511",
+    "product_id": "9511",
+    "category": "Headphones",
+    "primary_metric": 907.6251651521331,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12061",
+    "product_id": "12061",
+    "category": "Tablets",
+    "primary_metric": 2431.478800018722,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14201",
+    "product_id": "14201",
+    "category": "Headphones",
+    "primary_metric": 2020.9483949868925,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9877",
+    "product_id": "9877",
+    "category": "Smartphones",
+    "primary_metric": 2688.139095248251,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7313",
+    "product_id": "7313",
+    "category": "Headphones",
+    "primary_metric": 236.149493197007,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8685",
+    "product_id": "8685",
+    "category": "Laptops",
+    "primary_metric": 1075.6232649774533,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "6840",
+    "product_id": "6840",
+    "category": "Headphones",
+    "primary_metric": 2328.1462883623544,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13938",
+    "product_id": "13938",
+    "category": "Headphones",
+    "primary_metric": 2703.8726658414384,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9313",
+    "product_id": "9313",
+    "category": "Smart Watches",
+    "primary_metric": 695.022430558054,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "10602",
+    "product_id": "10602",
+    "category": "Headphones",
+    "primary_metric": 786.3090606934542,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8628",
+    "product_id": "8628",
+    "category": "Smartphones",
+    "primary_metric": 1540.2891190115806,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6608",
+    "product_id": "6608",
+    "category": "Smart Watches",
+    "primary_metric": 1893.3324844438448,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "5880",
+    "product_id": "5880",
+    "category": "Smartphones",
+    "primary_metric": 2330.036775244811,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9197",
+    "product_id": "9197",
+    "category": "Laptops",
+    "primary_metric": 1801.8915491815367,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "12754",
+    "product_id": "12754",
+    "category": "Tablets",
+    "primary_metric": 300.5075382091251,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12430",
+    "product_id": "12430",
+    "category": "Tablets",
+    "primary_metric": 1354.3371719456352,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7691",
+    "product_id": "7691",
+    "category": "Laptops",
+    "primary_metric": 558.1941195995589,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11471",
+    "product_id": "11471",
+    "category": "Smart Watches",
+    "primary_metric": 663.6918622178642,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11231",
+    "product_id": "11231",
+    "category": "Headphones",
+    "primary_metric": 1347.876512349682,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12332",
+    "product_id": "12332",
+    "category": "Tablets",
+    "primary_metric": 168.6001641564451,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6997",
+    "product_id": "6997",
+    "category": "Smartphones",
+    "primary_metric": 1500.7897610394077,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13210",
+    "product_id": "13210",
+    "category": "Smartphones",
+    "primary_metric": 2289.0466203167225,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8484",
+    "product_id": "8484",
+    "category": "Smartphones",
+    "primary_metric": 1693.858443738244,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10189",
+    "product_id": "10189",
+    "category": "Smartphones",
+    "primary_metric": 898.0313452861568,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13391",
+    "product_id": "13391",
+    "category": "Headphones",
+    "primary_metric": 1646.7933791016917,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "11621",
+    "product_id": "11621",
+    "category": "Headphones",
+    "primary_metric": 591.084811908856,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "5902",
+    "product_id": "5902",
+    "category": "Smart Watches",
+    "primary_metric": 2096.8888459460813,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "13005",
+    "product_id": "13005",
+    "category": "Tablets",
+    "primary_metric": 2486.6819957111798,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "13972",
+    "product_id": "13972",
+    "category": "Smart Watches",
+    "primary_metric": 2524.520754523185,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7728",
+    "product_id": "7728",
+    "category": "Laptops",
+    "primary_metric": 482.80175151904234,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14114",
+    "product_id": "14114",
+    "category": "Laptops",
+    "primary_metric": 811.8877709935396,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14476",
+    "product_id": "14476",
+    "category": "Tablets",
+    "primary_metric": 2842.5244507224575,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "7583",
+    "product_id": "7583",
+    "category": "Headphones",
+    "primary_metric": 2255.7734447787643,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "11675",
+    "product_id": "11675",
+    "category": "Smart Watches",
+    "primary_metric": 2638.6096486507104,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "9550",
+    "product_id": "9550",
+    "category": "Tablets",
+    "primary_metric": 879.8768769750537,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8632",
+    "product_id": "8632",
+    "category": "Tablets",
+    "primary_metric": 1921.2431814197519,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "6561",
+    "product_id": "6561",
+    "category": "Headphones",
+    "primary_metric": 1175.0254109068212,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13126",
+    "product_id": "13126",
+    "category": "Tablets",
+    "primary_metric": 728.4241790607311,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "9742",
+    "product_id": "9742",
+    "category": "Smart Watches",
+    "primary_metric": 1040.7793164636837,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13380",
+    "product_id": "13380",
+    "category": "Smartphones",
+    "primary_metric": 2101.333218436148,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6931",
+    "product_id": "6931",
+    "category": "Smartphones",
+    "primary_metric": 1947.3816095746488,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8965",
+    "product_id": "8965",
+    "category": "Headphones",
+    "primary_metric": 2485.568350928693,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9196",
+    "product_id": "9196",
+    "category": "Tablets",
+    "primary_metric": 981.1724890570129,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8727",
+    "product_id": "8727",
+    "category": "Laptops",
+    "primary_metric": 513.919915097014,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14421",
+    "product_id": "14421",
+    "category": "Tablets",
+    "primary_metric": 1218.9897184346733,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "12214",
+    "product_id": "12214",
+    "category": "Smart Watches",
+    "primary_metric": 709.5001140402206,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "9494",
+    "product_id": "9494",
+    "category": "Tablets",
+    "primary_metric": 945.3519858569301,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13966",
+    "product_id": "13966",
+    "category": "Tablets",
+    "primary_metric": 944.7466599707079,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "6847",
+    "product_id": "6847",
+    "category": "Tablets",
+    "primary_metric": 655.9131780832163,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "14074",
+    "product_id": "14074",
+    "category": "Smartphones",
+    "primary_metric": 2608.9621231233355,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "8457",
+    "product_id": "8457",
+    "category": "Headphones",
+    "primary_metric": 1843.6976925358515,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14387",
+    "product_id": "14387",
+    "category": "Smartphones",
+    "primary_metric": 2602.579012034861,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "12278",
+    "product_id": "12278",
+    "category": "Smart Watches",
+    "primary_metric": 202.6203656476564,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8998",
+    "product_id": "8998",
+    "category": "Laptops",
+    "primary_metric": 2268.657351367985,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6497",
+    "product_id": "6497",
+    "category": "Tablets",
+    "primary_metric": 1023.1735476640721,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9527",
+    "product_id": "9527",
+    "category": "Tablets",
+    "primary_metric": 172.45356342531045,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7895",
+    "product_id": "7895",
+    "category": "Smart Watches",
+    "primary_metric": 980.2040113470948,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "13292",
+    "product_id": "13292",
+    "category": "Smart Watches",
+    "primary_metric": 2138.625496855456,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10402",
+    "product_id": "10402",
+    "category": "Smart Watches",
+    "primary_metric": 2755.3158401916294,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "8906",
+    "product_id": "8906",
+    "category": "Headphones",
+    "primary_metric": 2125.640911669174,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "6312",
+    "product_id": "6312",
+    "category": "Tablets",
+    "primary_metric": 623.6623058913146,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6202",
+    "product_id": "6202",
+    "category": "Smartphones",
+    "primary_metric": 729.0774490097754,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13540",
+    "product_id": "13540",
+    "category": "Headphones",
+    "primary_metric": 574.9297586483851,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11370",
+    "product_id": "11370",
+    "category": "Smart Watches",
+    "primary_metric": 2821.4585346982158,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8337",
+    "product_id": "8337",
+    "category": "Laptops",
+    "primary_metric": 1181.353799035071,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6225",
+    "product_id": "6225",
+    "category": "Smartphones",
+    "primary_metric": 493.2402862131297,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7778",
+    "product_id": "7778",
+    "category": "Tablets",
+    "primary_metric": 579.4546464243028,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6119",
+    "product_id": "6119",
+    "category": "Tablets",
+    "primary_metric": 2067.063196913815,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "9127",
+    "product_id": "9127",
+    "category": "Smartphones",
+    "primary_metric": 2934.8714490129305,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10799",
+    "product_id": "10799",
+    "category": "Laptops",
+    "primary_metric": 1639.204654816419,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14567",
+    "product_id": "14567",
+    "category": "Laptops",
+    "primary_metric": 860.1523268711491,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7465",
+    "product_id": "7465",
+    "category": "Laptops",
+    "primary_metric": 199.0080926398079,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11813",
+    "product_id": "11813",
+    "category": "Headphones",
+    "primary_metric": 526.6391411494138,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10474",
+    "product_id": "10474",
+    "category": "Headphones",
+    "primary_metric": 2884.787099182079,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12197",
+    "product_id": "12197",
+    "category": "Smartphones",
+    "primary_metric": 1540.740124877942,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6873",
+    "product_id": "6873",
+    "category": "Headphones",
+    "primary_metric": 1022.7176832979759,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "7398",
+    "product_id": "7398",
+    "category": "Tablets",
+    "primary_metric": 2594.645327172124,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7119",
+    "product_id": "7119",
+    "category": "Headphones",
+    "primary_metric": 817.1219632354207,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "6953",
+    "product_id": "6953",
+    "category": "Laptops",
+    "primary_metric": 969.1369524982292,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8708",
+    "product_id": "8708",
+    "category": "Laptops",
+    "primary_metric": 1786.5174383743995,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "7929",
+    "product_id": "7929",
+    "category": "Smartphones",
+    "primary_metric": 1414.7892861352316,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13037",
+    "product_id": "13037",
+    "category": "Laptops",
+    "primary_metric": 2954.0567557698723,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "10372",
+    "product_id": "10372",
+    "category": "Laptops",
+    "primary_metric": 1120.9183122634195,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "11441",
+    "product_id": "11441",
+    "category": "Laptops",
+    "primary_metric": 784.3901812977131,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8663",
+    "product_id": "8663",
+    "category": "Tablets",
+    "primary_metric": 1347.4692914893092,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6966",
+    "product_id": "6966",
+    "category": "Smart Watches",
+    "primary_metric": 1917.0429336181421,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10906",
+    "product_id": "10906",
+    "category": "Laptops",
+    "primary_metric": 684.9457979047612,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "14758",
+    "product_id": "14758",
+    "category": "Smart Watches",
+    "primary_metric": 2964.101898923129,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7205",
+    "product_id": "7205",
+    "category": "Smartphones",
+    "primary_metric": 679.1617193807189,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7809",
+    "product_id": "7809",
+    "category": "Tablets",
+    "primary_metric": 1091.439452809592,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "12980",
+    "product_id": "12980",
+    "category": "Smart Watches",
+    "primary_metric": 2156.3537568325937,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12521",
+    "product_id": "12521",
+    "category": "Laptops",
+    "primary_metric": 766.3035093624461,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11295",
+    "product_id": "11295",
+    "category": "Smart Watches",
+    "primary_metric": 592.6944707960898,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "10936",
+    "product_id": "10936",
+    "category": "Smart Watches",
+    "primary_metric": 2440.5980525512805,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10102",
+    "product_id": "10102",
+    "category": "Headphones",
+    "primary_metric": 807.8210649073018,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "8868",
+    "product_id": "8868",
+    "category": "Laptops",
+    "primary_metric": 2876.6567450016405,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "9113",
+    "product_id": "9113",
+    "category": "Headphones",
+    "primary_metric": 833.7603839653614,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7622",
+    "product_id": "7622",
+    "category": "Headphones",
+    "primary_metric": 2591.055088122812,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "6889",
+    "product_id": "6889",
+    "category": "Smartphones",
+    "primary_metric": 790.23715008648,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "14552",
+    "product_id": "14552",
+    "category": "Smart Watches",
+    "primary_metric": 1374.7666401827607,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14734",
+    "product_id": "14734",
+    "category": "Tablets",
+    "primary_metric": 813.0245885089896,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "11841",
+    "product_id": "11841",
+    "category": "Headphones",
+    "primary_metric": 1154.7909019287213,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13733",
+    "product_id": "13733",
+    "category": "Laptops",
+    "primary_metric": 2941.2221225580115,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "11274",
+    "product_id": "11274",
+    "category": "Smartphones",
+    "primary_metric": 1301.4569206727838,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "14471",
+    "product_id": "14471",
+    "category": "Smart Watches",
+    "primary_metric": 2303.0880939781314,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "8253",
+    "product_id": "8253",
+    "category": "Laptops",
+    "primary_metric": 310.05983651269366,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11315",
+    "product_id": "11315",
+    "category": "Tablets",
+    "primary_metric": 1220.4745357413938,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "14541",
+    "product_id": "14541",
+    "category": "Laptops",
+    "primary_metric": 2907.2813271401574,
+    "secondary_metric": 5.0,
+    "target_label": 0
+  },
+  {
+    "id": "10734",
+    "product_id": "10734",
+    "category": "Smart Watches",
+    "primary_metric": 2853.4608315691207,
+    "secondary_metric": 4.0,
+    "target_label": 0
+  },
+  {
+    "id": "8028",
+    "product_id": "8028",
+    "category": "Headphones",
+    "primary_metric": 1153.4002420653123,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "6021",
+    "product_id": "6021",
+    "category": "Smartphones",
+    "primary_metric": 1481.546199983753,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "7984",
+    "product_id": "7984",
+    "category": "Tablets",
+    "primary_metric": 1310.2036695338472,
+    "secondary_metric": 3.0,
+    "target_label": 1
+  },
+  {
+    "id": "13168",
+    "product_id": "13168",
+    "category": "Tablets",
+    "primary_metric": 2299.5930781647917,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "13539",
+    "product_id": "13539",
+    "category": "Laptops",
+    "primary_metric": 1159.2380724355905,
+    "secondary_metric": 3.0,
+    "target_label": 0
+  },
+  {
+    "id": "14274",
+    "product_id": "14274",
+    "category": "Smart Watches",
+    "primary_metric": 1852.2707433463852,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13832",
+    "product_id": "13832",
+    "category": "Laptops",
+    "primary_metric": 965.465577006835,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9675",
+    "product_id": "9675",
+    "category": "Smart Watches",
+    "primary_metric": 1930.1503538373227,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "12388",
+    "product_id": "12388",
+    "category": "Headphones",
+    "primary_metric": 829.6663187109592,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "8480",
+    "product_id": "8480",
+    "category": "Headphones",
+    "primary_metric": 1396.407525997832,
+    "secondary_metric": 2.0,
+    "target_label": 0
+  },
+  {
+    "id": "7251",
+    "product_id": "7251",
+    "category": "Tablets",
+    "primary_metric": 2019.571883480206,
+    "secondary_metric": 2.0,
+    "target_label": 1
+  },
+  {
+    "id": "8565",
+    "product_id": "8565",
+    "category": "Smartphones",
+    "primary_metric": 883.3703934170327,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "13734",
+    "product_id": "13734",
+    "category": "Smart Watches",
+    "primary_metric": 1466.463279470991,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "8758",
+    "product_id": "8758",
+    "category": "Smartphones",
+    "primary_metric": 569.4545332276786,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "10085",
+    "product_id": "10085",
+    "category": "Tablets",
+    "primary_metric": 363.38153574535585,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "11726",
+    "product_id": "11726",
+    "category": "Smartphones",
+    "primary_metric": 222.41148014005995,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "11636",
+    "product_id": "11636",
+    "category": "Smartphones",
+    "primary_metric": 814.056462372703,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "9297",
+    "product_id": "9297",
+    "category": "Smart Watches",
+    "primary_metric": 142.86426127100836,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12485",
+    "product_id": "12485",
+    "category": "Laptops",
+    "primary_metric": 1250.3707502830232,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "12454",
+    "product_id": "12454",
+    "category": "Laptops",
+    "primary_metric": 2871.7434746694357,
+    "secondary_metric": 1.0,
+    "target_label": 0
+  },
+  {
+    "id": "10527",
+    "product_id": "10527",
+    "category": "Smartphones",
+    "primary_metric": 1878.1716808806368,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "13232",
+    "product_id": "13232",
+    "category": "Tablets",
+    "primary_metric": 1909.5389535103586,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "10512",
+    "product_id": "10512",
+    "category": "Laptops",
+    "primary_metric": 776.3851432012927,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  },
+  {
+    "id": "9573",
+    "product_id": "9573",
+    "category": "Smartphones",
+    "primary_metric": 871.8801992143051,
+    "secondary_metric": 5.0,
+    "target_label": 1
+  },
+  {
+    "id": "12112",
+    "product_id": "12112",
+    "category": "Laptops",
+    "primary_metric": 472.24961817272094,
+    "secondary_metric": 1.0,
+    "target_label": 1
+  },
+  {
+    "id": "7739",
+    "product_id": "7739",
+    "category": "Tablets",
+    "primary_metric": 1455.2628088454687,
+    "secondary_metric": 4.0,
+    "target_label": 1
+  }
+]

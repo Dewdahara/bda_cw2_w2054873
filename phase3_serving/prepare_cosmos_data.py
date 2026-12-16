@@ -1,18 +1,31 @@
-
 from pathlib import Path
 import pandas as pd
+import json
 
 # Project paths
 ROOT = Path(__file__).resolve().parents[1]
-SILVER = ROOT / "data" / "exports" / "silver_records.parquet"
 
-# Load cleaned Phase 1 data
+SILVER = (
+    ROOT / "data" / "databricks_exports"
+    / "silver_records.parquet"
+)
+
+OUTPUT = ROOT / "phase3_serving" / "outputs"
+OUTPUT.mkdir(parents=True, exist_ok=True)
+
+# Validate source file
+if not SILVER.exists():
+    raise FileNotFoundError(f"Source file not found: {SILVER}")
+
+# Load cleaned Databricks Phase 1 data
 df = pd.read_parquet(SILVER)
 
 print("=" * 65)
 print("PHASE 3.1 - COSMOS DB DATA PROFILING")
 print("=" * 65)
 
+print(f"Source file: {SILVER}")
+print("Source platform: Azure Databricks Silver")
 print(f"Total Silver records: {len(df):,}")
 
 required = [
@@ -24,15 +37,25 @@ required = [
 ]
 
 print("\nRequired field validation:")
+
 for col in required:
     print(f"{col}: {'PASS' if col in df.columns else 'MISSING'}")
 
 missing = set(required) - set(df.columns)
+
 if missing:
     raise ValueError(f"Missing columns: {missing}")
 
 print("\nMissing values:")
 print(df[required].isna().sum().to_string())
+
+# Validate source records
+assert len(df) == 9000
+assert df["product_id"].is_unique
+assert df["category"].nunique() == 5
+assert not df[required].isna().any().any()
+
+print("\nSource validation: All checks passed")
 
 print("\nPARTITION KEY COMPARISON")
 
@@ -51,12 +74,10 @@ for key in ["product_id", "category"]:
 
 print("\nDATA PROFILING COMPLETED")
 
+# Ensure deterministic ordering before sampling
+df = df.sort_values("product_id").reset_index(drop=True)
+
 # Prepare reproducible Cosmos DB document sample
-import json
-
-OUTPUT = ROOT / "phase3_serving" / "outputs"
-OUTPUT.mkdir(parents=True, exist_ok=True)
-
 sample = df.sample(
     n=1000,
     random_state=6006
@@ -86,8 +107,8 @@ assert not documents.isna().any().any()
 
 records = documents.to_dict(orient="records")
 
-# Export JSON for Cosmos DB
-output_file = OUTPUT / "cosmos_documents.json"
+# Export Databricks-compatible JSON for Cosmos DB
+output_file = OUTPUT / "cosmos_documents_databricks.json"
 
 with open(output_file, "w", encoding="utf-8") as f:
     json.dump(records, f, indent=2, allow_nan=False)
@@ -111,8 +132,10 @@ for key in ["product_id", "category"]:
 
 profile_df = pd.DataFrame(profile)
 
+profile_file = OUTPUT / "partition_key_analysis_databricks.csv"
+
 profile_df.to_csv(
-    OUTPUT / "partition_key_analysis.csv",
+    profile_file,
     index=False
 )
 
@@ -120,6 +143,8 @@ print("\n" + "=" * 65)
 print("COSMOS DB DOCUMENT PREPARATION")
 print("=" * 65)
 
+print("Source platform: Azure Databricks Silver")
+print(f"Source file: {SILVER}")
 print(f"Source records: {len(df):,}")
 print(f"Selected documents: {len(documents):,}")
 print("Random seed: 6006")
@@ -137,6 +162,7 @@ print(json.dumps(records[0], indent=2))
 
 print("\nGenerated files:")
 print(output_file)
-print(OUTPUT / "partition_key_analysis.csv")
+print(profile_file)
 
-print("\nDOCUMENT PREPARATION SUCCESSFUL")
+print("\nValidation: All checks passed")
+print("DOCUMENT PREPARATION SUCCESSFUL")

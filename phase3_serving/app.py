@@ -17,10 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 load_dotenv(ROOT / "phase3_serving" / ".env")
 
-GOLD_PATH = ROOT / "data/exports/gold_product_metrics.parquet"
+GOLD_PATH = ROOT / "data/databricks_exports/gold_product_metrics.parquet"
 
 COSMOS_SNAPSHOT_PATH = (
-    ROOT / "phase3_serving/outputs/cosmos_documents.json"
+    ROOT / "phase3_serving/outputs/cosmos_documents_databricks.json"
 )
 
 st.set_page_config(
@@ -91,7 +91,27 @@ div[data-testid="stPlotlyChart"] {
 
 @st.cache_data(ttl=60)
 def load_gold():
-    return pd.read_parquet(GOLD_PATH)
+    df = pd.read_parquet(GOLD_PATH)
+
+    # Accept the count alias if the Databricks export uses it.
+    if "record_count" not in df.columns and "records" in df.columns:
+        df = df.rename(columns={"records": "record_count"})
+
+    required = {
+        "product_id",
+        "category",
+        "record_count",
+        "avg_primary_metric",
+        "avg_secondary_metric",
+        "positive_target_rate"
+    }
+
+    missing = required - set(df.columns)
+
+    if missing:
+        raise ValueError(f"Missing Gold columns: {sorted(missing)}")
+
+    return df
 
 
 @st.cache_data(ttl=60)
@@ -176,9 +196,12 @@ try:
 
     df = load_gold()
 
-except Exception:
+except Exception as exc:
 
-    st.error("Unable to load the Gold Parquet dataset.")
+    st.error(
+        f"Unable to load the Databricks Gold Parquet dataset: {exc}"
+    )
+
     st.stop()
 
 
@@ -242,19 +265,20 @@ with st.sidebar:
 
         st.caption(
             "Retrieves product documents directly "
-            "from Azure Cosmos DB."
+            "from Azure Cosmos DB. "
+            "The live container may contain an earlier sample."
         )
 
     st.divider()
 
     st.caption("DATA SOURCES")
 
-    st.success("Gold Parquet • Available")
+    st.success("Databricks Gold Parquet • Available")
 
     if snapshot_available:
 
         st.success(
-            f"Local snapshot • {len(snapshot):,} documents"
+            f"Databricks local snapshot • {len(snapshot):,} documents"
         )
 
     else:
@@ -335,7 +359,7 @@ average_satisfaction = (
 ).sum() / total_records
 
 purchase_intent = (
-    filtered["target_rate"]
+    filtered["positive_target_rate"]
     * filtered["record_count"]
 ).sum() / total_records
 
@@ -458,7 +482,7 @@ category_summary = (
             * filtered["record_count"]
         ),
         weighted_intent=(
-            filtered["target_rate"]
+            filtered["positive_target_rate"]
             * filtered["record_count"]
         )
     )
@@ -608,6 +632,7 @@ else:
         "No live Azure request is performed."
     )
 
+
 # --------------------------------------------------
 # Product search
 # --------------------------------------------------
@@ -643,7 +668,7 @@ else:
 
     product_id = st.text_input(
         "Enter product ID",
-        placeholder="e.g. 6713"
+        placeholder="e.g. 10839"
     )
 
 button_label = (
@@ -758,7 +783,7 @@ if st.button(button_label):
 
                 st.error(
                     "Unable to access the local product snapshot. "
-                    "Check that cosmos_documents.json exists "
+                    "Check that cosmos_documents_databricks.json exists "
                     "in the outputs folder."
                 )
 
@@ -771,7 +796,7 @@ st.divider()
 
 st.caption(
     "GlobalMart | Consumer Electronics Analytics "
-    "• Historical Gold data "
+    "• Databricks Gold data "
     "• Live Cosmos DB and offline snapshot support "
     "• Cache TTL: 60 seconds"
 )

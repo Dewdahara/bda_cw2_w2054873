@@ -1,4 +1,4 @@
-"""Phase 2.1 asynchronous event producer (Track ODD).
+﻿"""Phase 2.1 asynchronous event producer (Track ODD).
 
 Simulates view / cart / purchase shopping events from the cleaned Kaggle
 electronics records (Phase 1 Silver export) and sends them to Azure Event Hubs.
@@ -11,7 +11,7 @@ event_type, metric_value, latency_ms, event_timestamp.
 
 Generation rules (deterministic from SEED, so a rerun with the same seed and the
 same replay start produces identical events):
-  * Records are replayed in source order (source_row_number), cycling if needed.
+  * Records are replayed in deterministic record_id order, cycling if needed.
   * metric_value = (CustomerSatisfaction - 3) / 2, range [-1, 1] (brief rule).
   * event_type: seeded choice. PurchaseIntent = 1 -> view 50%, cart 30%,
     purchase 20%; PurchaseIntent = 0 -> view 80%, cart 20%, purchase 0%.
@@ -52,14 +52,14 @@ WEIGHTS = {1: (["view", "cart", "purchase"], [0.5, 0.3, 0.2]),
 MAX_SEND_ATTEMPTS = 3
 
 HERE = Path(__file__).resolve().parent
-DEFAULT_INPUT = HERE.parent / "data" / "exports" / "silver_records.jsonl"
+DEFAULT_INPUT = HERE.parent / "data" / "databricks_exports" / "silver_records.jsonl"
 RUNS_DIR = HERE / "runs"
 
 log = logging.getLogger("producer")
 
 
 def load_records(path):
-    """Read Silver records and keep the fields the simulation needs, in source order."""
+    """Read Silver records in deterministic record_id order."""
     records = []
     with open(path, encoding="utf-8") as f:
         for line in f:
@@ -72,9 +72,8 @@ def load_records(path):
                 "category": r["category"],
                 "satisfaction": int(r["CustomerSatisfaction"]),
                 "intent": int(r["PurchaseIntent"]),
-                "row": int(r["source_row_number"]),
             })
-    records.sort(key=lambda r: r["row"])
+    records.sort(key=lambda r: r["record_id"])
     if not records:
         raise ValueError(f"No records in {path}")
     return records
@@ -261,3 +260,4 @@ def main(argv=None):
 
 if __name__ == "__main__":
     sys.exit(main())
+

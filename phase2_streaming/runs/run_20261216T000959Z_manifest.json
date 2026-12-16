@@ -1,0 +1,17 @@
+{
+  "run_id": "run_20261216T000959Z",
+  "data_origin": "simulated_from_kaggle_record (not an original clickstream)",
+  "seed": 6006,
+  "replay_start_utc": "2026-12-16T00:09:59Z",
+  "timestamp_rule": "event_timestamp = replay_start_utc + sequence / rate seconds",
+  "rate_per_second": 10,
+  "requested_events": 50,
+  "generated": 50,
+  "sent": 50,
+  "failed": 0,
+  "failed_events_file": null,
+  "stopped_early": false,
+  "dry_run": true,
+  "eventhub_name": null,
+  "input": "C:\\Users\\Sandamuthu\\bda_cw2\\data\\databricks_exports\\silver_records.jsonl"
+}
