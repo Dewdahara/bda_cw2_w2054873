@@ -1,0 +1,100 @@
+== Physical Plan ==
+AdaptiveSparkPlan (16)
++- == Final Plan ==
+   TakeOrderedAndProject (9)
+   +- * HashAggregate (8)
+      +- AQEShuffleRead (7)
+         +- ShuffleQueryStage (6), Statistics(sizeInBytes=1360.0 B, rowCount=25)
+            +- Exchange (5)
+               +- * HashAggregate (4)
+                  +- * Project (3)
+                     +- * Filter (2)
+                        +- Scan csv  (1)
++- == Initial Plan ==
+   TakeOrderedAndProject (15)
+   +- HashAggregate (14)
+      +- Exchange (13)
+         +- HashAggregate (12)
+            +- Project (11)
+               +- Filter (10)
+                  +- Scan csv  (1)
+
+
+(1) Scan csv 
+Output [3]: [ProductCategory#1, ProductBrand#2, CustomerSatisfaction#7]
+Batched: false
+Location: InMemoryFileIndex [abfss://bronze@stbdacw2dahara.dfs.core.windows.net/source/consumer_electronics_sales_data.csv]
+PushedFilters: [IsNotNull(CustomerSatisfaction), LessThanOrEqual(CustomerSatisfaction,2)]
+ReadSchema: struct<ProductCategory:string,ProductBrand:string,CustomerSatisfaction:int>
+
+(2) Filter [codegen id : 1]
+Input [3]: [ProductCategory#1, ProductBrand#2, CustomerSatisfaction#7]
+Condition : (isnotnull(CustomerSatisfaction#7) AND (CustomerSatisfaction#7 <= 2))
+
+(3) Project [codegen id : 1]
+Output [2]: [ProductCategory#1, ProductBrand#2]
+Input [3]: [ProductCategory#1, ProductBrand#2, CustomerSatisfaction#7]
+
+(4) HashAggregate [codegen id : 1]
+Input [2]: [ProductCategory#1, ProductBrand#2]
+Keys [2]: [ProductCategory#1, ProductBrand#2]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#34L]
+Results [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+
+(5) Exchange
+Input [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Arguments: hashpartitioning(ProductCategory#1, ProductBrand#2, 200), ENSURE_REQUIREMENTS, [plan_id=93]
+
+(6) ShuffleQueryStage
+Output [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Arguments: 0
+
+(7) AQEShuffleRead
+Input [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Arguments: coalesced
+
+(8) HashAggregate [codegen id : 2]
+Input [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Keys [2]: [ProductCategory#1, ProductBrand#2]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#28L]
+Results [3]: [ProductCategory#1, ProductBrand#2, count(1)#28L AS count#29L]
+
+(9) TakeOrderedAndProject
+Input [3]: [ProductCategory#1, ProductBrand#2, count#29L]
+Arguments: 26, [ProductCategory#1 ASC NULLS FIRST, ProductBrand#2 ASC NULLS FIRST], [toprettystring(ProductCategory#1, Some(UTC)) AS toprettystring(ProductCategory)#42, toprettystring(ProductBrand#2, Some(UTC)) AS toprettystring(ProductBrand)#43, toprettystring(count#29L, Some(UTC)) AS toprettystring(count)#44]
+
+(10) Filter
+Input [3]: [ProductCategory#1, ProductBrand#2, CustomerSatisfaction#7]
+Condition : (isnotnull(CustomerSatisfaction#7) AND (CustomerSatisfaction#7 <= 2))
+
+(11) Project
+Output [2]: [ProductCategory#1, ProductBrand#2]
+Input [3]: [ProductCategory#1, ProductBrand#2, CustomerSatisfaction#7]
+
+(12) HashAggregate
+Input [2]: [ProductCategory#1, ProductBrand#2]
+Keys [2]: [ProductCategory#1, ProductBrand#2]
+Functions [1]: [partial_count(1)]
+Aggregate Attributes [1]: [count#34L]
+Results [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+
+(13) Exchange
+Input [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Arguments: hashpartitioning(ProductCategory#1, ProductBrand#2, 200), ENSURE_REQUIREMENTS, [plan_id=76]
+
+(14) HashAggregate
+Input [3]: [ProductCategory#1, ProductBrand#2, count#35L]
+Keys [2]: [ProductCategory#1, ProductBrand#2]
+Functions [1]: [count(1)]
+Aggregate Attributes [1]: [count(1)#28L]
+Results [3]: [ProductCategory#1, ProductBrand#2, count(1)#28L AS count#29L]
+
+(15) TakeOrderedAndProject
+Input [3]: [ProductCategory#1, ProductBrand#2, count#29L]
+Arguments: 26, [ProductCategory#1 ASC NULLS FIRST, ProductBrand#2 ASC NULLS FIRST], [toprettystring(ProductCategory#1, Some(UTC)) AS toprettystring(ProductCategory)#42, toprettystring(ProductBrand#2, Some(UTC)) AS toprettystring(ProductBrand)#43, toprettystring(count#29L, Some(UTC)) AS toprettystring(count)#44]
+
+(16) AdaptiveSparkPlan
+Output [3]: [toprettystring(ProductCategory)#42, toprettystring(ProductBrand)#43, toprettystring(count)#44]
+Arguments: isFinalPlan=true
