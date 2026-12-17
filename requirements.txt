@@ -1,0 +1,32 @@
+
+# GlobalMart Big Data Analytics Portfolio
+# Student ID: w2054873
+# D0: 3 - ODD Consumer Electronics Track
+
+# Data preparation and analytical processing
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.10.0
+
+# Phase 2 - Streaming and serverless processing
+azure-eventhub>=5.12,<6
+azure-functions>=1.20,<2
+
+# Phase 3 - Data serving and dashboard
+azure-cosmos==4.17.1
+azure-identity==1.27.1
+azure-kusto-data==6.0.6
+azure-kusto-ingest==6.0.6
+azure-storage-blob==12.26.0
+python-dotenv==1.2.4
+streamlit==1.68.0
+plotly==7.2.0
+
+# Phase 4 - Foundation model inference
+requests==2.34.2
+jsonschema==4.26.0
+
+# Automated testing and code quality
+pytest==9.2.0
+ruff==0.17.7

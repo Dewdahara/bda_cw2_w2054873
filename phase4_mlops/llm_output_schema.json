@@ -1,0 +1,84 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GlobalMart Evidence-Grounded Product Summary",
+  "description": "Structured foundation model output for source-derived consumer electronics analysis.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "key_findings",
+    "evidence_fields",
+    "recommended_action"
+  ],
+  "properties": {
+    "key_findings": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "finding",
+          "evidence_refs"
+        ],
+        "properties": {
+          "finding": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 500
+          },
+          "evidence_refs": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        }
+      }
+    },
+    "evidence_fields": {
+      "type": "object",
+      "minProperties": 5,
+      "additionalProperties": {
+        "type": [
+          "string",
+          "number"
+        ]
+      }
+    },
+    "recommended_action": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "action",
+        "rationale",
+        "evidence_refs"
+      ],
+      "properties": {
+        "action": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 500
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 500
+        },
+        "evidence_refs": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  }
+}
