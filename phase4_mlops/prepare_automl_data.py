@@ -1,8 +1,9 @@
+
 from pathlib import Path
 import json
+import random
 
 import pandas as pd
-import random
 
 
 # 1. Configure paths
@@ -51,46 +52,76 @@ print("\nORIGINAL CLASS BALANCE")
 print(df[TARGET].value_counts())
 print(df[TARGET].value_counts(normalize=True) * 100)
 
-# 4. Group-aware training and validation split
+
+# 4. Group-aware training, validation and test split
 product_ids = sorted(df["ProductID"].unique().tolist())
 
 rng = random.Random(SEED)
 rng.shuffle(product_ids)
 
-validation_count = int(len(product_ids) * 0.20)
+test_count = int(len(product_ids) * 0.15)
+validation_count = int(len(product_ids) * 0.15)
 
-validation_ids = set(product_ids[:validation_count])
-training_ids = set(product_ids[validation_count:])
+test_ids = set(product_ids[:test_count])
+
+validation_ids = set(
+    product_ids[test_count:test_count + validation_count]
+)
+
+training_ids = set(
+    product_ids[test_count + validation_count:]
+)
 
 train = df[df["ProductID"].isin(training_ids)].copy()
+validation = df[df["ProductID"].isin(validation_ids)].copy()
+test = df[df["ProductID"].isin(test_ids)].copy()
 
-validation = df[
-    df["ProductID"].isin(validation_ids)
-].copy()
 
-# 5. Verify that product groups do not overlap
-overlap = set(train["ProductID"]) & set(validation["ProductID"])
+# 5. Verify group separation and completeness
+train_validation_overlap = training_ids & validation_ids
+train_test_overlap = training_ids & test_ids
+validation_test_overlap = validation_ids & test_ids
 
-assert len(overlap) == 0, "Product ID leakage detected"
-assert len(train) + len(validation) == len(df)
+assert not train_validation_overlap, "Training-validation leakage"
+assert not train_test_overlap, "Training-test leakage"
+assert not validation_test_overlap, "Validation-test leakage"
+
+assert len(train) + len(validation) + len(test) == len(df)
+
+splits = {
+    "train": train,
+    "validation": validation,
+    "test": test,
+}
 
 print("\nGROUP-AWARE SPLIT")
 print("Random seed:", SEED)
 print("Training observations:", len(train))
 print("Validation observations:", len(validation))
-print("Overlapping product IDs:", len(overlap))
+print("Testing observations:", len(test))
 
-print("\nTRAINING CLASS BALANCE (%)")
-print(train[TARGET].value_counts(normalize=True) * 100)
+print("\nPRODUCT ID OVERLAP CHECKS")
+print("Training vs validation:", len(train_validation_overlap))
+print("Training vs testing:", len(train_test_overlap))
+print("Validation vs testing:", len(validation_test_overlap))
 
-print("\nVALIDATION CLASS BALANCE (%)")
-print(validation[TARGET].value_counts(normalize=True) * 100)
+print("GROUP SEPARATION: PASSED")
+
+for name, subset in splits.items():
+    assert set(subset[TARGET].unique()) == {0, 1}
+
+    print(f"\n{name.upper()} CLASS BALANCE")
+    print(subset[TARGET].value_counts())
+    print(
+        (subset[TARGET].value_counts(normalize=True) * 100)
+        .round(2)
+    )
 
 
-# 6. Save split membership for reproducibility
+# 6. Save split membership
 membership = pd.concat([
-    train[["ProductID"]].assign(split="train"),
-    validation[["ProductID"]].assign(split="validation"),
+    subset[["ProductID"]].assign(split=name)
+    for name, subset in splits.items()
 ])
 
 membership.to_csv(
@@ -99,19 +130,14 @@ membership.to_csv(
 )
 
 
-# 7. Exclude identifiers from model inputs
-train_ml = train[FEATURES + [TARGET]]
-validation_ml = validation[FEATURES + [TARGET]]
+# 7. Save model-ready datasets without identifiers
+for name, subset in splits.items():
+    model_data = subset[FEATURES + [TARGET]]
 
-train_ml.to_csv(
-    OUTPUT / "automl_train.csv",
-    index=False,
-)
-
-validation_ml.to_csv(
-    OUTPUT / "automl_validation.csv",
-    index=False,
-)
+    model_data.to_csv(
+        OUTPUT / f"automl_{name}.csv",
+        index=False,
+    )
 
 
 # 8. Save preparation metadata
@@ -126,10 +152,22 @@ metadata = {
     "random_seed": SEED,
     "training_rows": len(train),
     "validation_rows": len(validation),
-    "overlapping_product_ids": len(overlap),
+    "test_rows": len(test),
+    "split_ratios": {
+        "train": 0.70,
+        "validation": 0.15,
+        "test": 0.15,
+    },
+    "product_id_overlap": {
+        "train_validation": len(train_validation_overlap),
+        "train_test": len(train_test_overlap),
+        "validation_test": len(validation_test_overlap),
+    },
     "original_class_counts": df[TARGET].value_counts().to_dict(),
     "training_class_counts": train[TARGET].value_counts().to_dict(),
     "validation_class_counts": validation[TARGET].value_counts().to_dict(),
+    "test_class_counts": test[TARGET].value_counts().to_dict(),
+    "test_usage": "Final evaluation after champion selection",
 }
 
 with open(
@@ -140,11 +178,12 @@ with open(
     json.dump(metadata, file, indent=4)
 
 print("\nMODEL INPUT COLUMNS")
-print(train_ml.columns.tolist())
+print(FEATURES + [TARGET])
 
 print("\nOUTPUT FILES")
 print("automl_train.csv")
 print("automl_validation.csv")
+print("automl_test.csv")
 print("automl_split_membership.csv")
 print("automl_preparation_summary.json")
 

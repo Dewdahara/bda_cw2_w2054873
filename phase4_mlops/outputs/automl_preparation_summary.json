@@ -17,19 +17,34 @@
     "split_method": "Deterministic product-group random split",
     "group_column": "ProductID",
     "random_seed": 6006,
-    "training_rows": 7200,
-    "validation_rows": 1800,
-    "overlapping_product_ids": 0,
+    "training_rows": 6300,
+    "validation_rows": 1350,
+    "test_rows": 1350,
+    "split_ratios": {
+        "train": 0.7,
+        "validation": 0.15,
+        "test": 0.15
+    },
+    "product_id_overlap": {
+        "train_validation": 0,
+        "train_test": 0,
+        "validation_test": 0
+    },
     "original_class_counts": {
         "1": 5098,
         "0": 3902
     },
     "training_class_counts": {
-        "1": 4080,
-        "0": 3120
+        "1": 3560,
+        "0": 2740
     },
     "validation_class_counts": {
-        "1": 1018,
-        "0": 782
-    }
+        "1": 782,
+        "0": 568
+    },
+    "test_class_counts": {
+        "1": 756,
+        "0": 594
+    },
+    "test_usage": "Final evaluation after champion selection"
 }
