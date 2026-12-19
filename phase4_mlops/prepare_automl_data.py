@@ -177,8 +177,14 @@ with open(
 ) as file:
     json.dump(metadata, file, indent=4)
 
-print("\nMODEL INPUT COLUMNS")
-print(FEATURES + [TARGET])
+print("\nPREDICTIVE FEATURES")
+print(FEATURES)
+
+print("\nTARGET VARIABLE")
+print(TARGET)
+
+print("\nEXCLUDED IDENTIFIER")
+print("ProductID")
 
 print("\nOUTPUT FILES")
 print("automl_train.csv")
