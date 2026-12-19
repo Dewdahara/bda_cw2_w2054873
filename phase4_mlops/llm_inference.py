@@ -273,6 +273,7 @@ def call_model(messages):
     print(f"HTTP status: {response.status_code}")
 
     if response.status_code != 200:
+        print("Azure error details:", response.text)
         raise RuntimeError(
             f"Model request failed: HTTP {response.status_code}"
         )

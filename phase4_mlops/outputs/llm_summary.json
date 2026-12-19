@@ -1,0 +1,76 @@
+{
+  "key_findings": [
+    {
+      "finding": "The selected product 10040 is priced at 222.44, which is slightly above the peer average price of 215.77 in the same category and brand.",
+      "evidence_refs": [
+        "focal_price",
+        "mean_price",
+        "selected_product_id",
+        "category",
+        "brand"
+      ]
+    },
+    {
+      "finding": "Product 10040 has a low satisfaction score of 1 out of 5, which is below the peer average satisfaction of 2.89, indicating relatively poor customer satisfaction.",
+      "evidence_refs": [
+        "focal_satisfaction",
+        "mean_satisfaction",
+        "selected_product_id"
+      ]
+    },
+    {
+      "finding": "The purchase intention for product 10040 is 0, meaning no positive purchase intention was recorded, whereas 66.67% of peers have positive purchase intention, suggesting weaker consumer interest.",
+      "evidence_refs": [
+        "focal_purchase_intention",
+        "positive_purchase_intention_rate_pct",
+        "selected_product_id"
+      ]
+    },
+    {
+      "finding": "Among peers, products with higher satisfaction scores (5/5) such as 7073, 11978, 6092, and 9903 tend to have higher purchase intentions, contrasting with the focal product's low satisfaction and zero purchase intention.",
+      "evidence_refs": [
+        "peer_7073_satisfaction",
+        "peer_7073_purchase_intention",
+        "peer_11978_satisfaction",
+        "peer_11978_purchase_intention",
+        "peer_6092_satisfaction",
+        "peer_6092_purchase_intention",
+        "peer_9903_satisfaction",
+        "peer_9903_purchase_intention",
+        "focal_satisfaction",
+        "focal_purchase_intention"
+      ]
+    }
+  ],
+  "evidence_fields": {
+    "selected_product_id": "10040",
+    "category": "Laptops",
+    "brand": "Samsung",
+    "focal_price": 222.44,
+    "mean_price": 215.77,
+    "focal_satisfaction": 1,
+    "mean_satisfaction": 2.89,
+    "focal_purchase_intention": 0,
+    "positive_purchase_intention_rate_pct": 66.67,
+    "peer_7073_satisfaction": 5,
+    "peer_7073_purchase_intention": 0,
+    "peer_11978_satisfaction": 5,
+    "peer_11978_purchase_intention": 1,
+    "peer_6092_satisfaction": 5,
+    "peer_6092_purchase_intention": 1,
+    "peer_9903_satisfaction": 5,
+    "peer_9903_purchase_intention": 1
+  },
+  "recommended_action": {
+    "action": "Conduct a detailed investigation into the factors contributing to the low satisfaction and zero purchase intention of product 10040 compared to its peers, including product features, quality, and customer feedback.",
+    "rationale": "The focal product is priced slightly above average but has significantly lower satisfaction and purchase intention than most peers, indicating potential issues that need to be identified and addressed to improve market performance.",
+    "evidence_refs": [
+      "focal_price",
+      "mean_price",
+      "focal_satisfaction",
+      "mean_satisfaction",
+      "focal_purchase_intention",
+      "positive_purchase_intention_rate_pct"
+    ]
+  }
+}
