@@ -848,3 +848,8 @@ Before submission, verify that no unnecessary compute instances, model endpoints
 - GitHub Actions workflow and passing CI evidence.
 - Final demonstration video link.
 - Final resource teardown verification.
+
+
+### Authorship Clarification
+
+Both GitHub contributor accounts (`Dewdahara` and `DaharaD`) belong to the same student, Dewdahara De Silva (w2054873). The two contributor identities resulted from different Git configurations associated with personal and university email addresses. All contributions to this repository were completed independently by the same student.
