@@ -5,13 +5,11 @@
       "evidence_refs": [
         "focal_price",
         "mean_price",
-        "selected_product_id",
-        "category",
-        "brand"
+        "selected_product_id"
       ]
     },
     {
-      "finding": "Product 10040 has a low satisfaction score of 1 out of 5, which is below the peer average satisfaction of 2.89, indicating relatively poor customer satisfaction.",
+      "finding": "The focal product has a low satisfaction score of 1, which is below the peer average satisfaction of 2.89, with several peers scoring as high as 5.",
       "evidence_refs": [
         "focal_satisfaction",
         "mean_satisfaction",
@@ -19,24 +17,29 @@
       ]
     },
     {
-      "finding": "The purchase intention for product 10040 is 0, meaning no positive purchase intention was recorded, whereas 66.67% of peers have positive purchase intention, suggesting weaker consumer interest.",
+      "finding": "The purchase intention for the focal product is 0, indicating no purchase intention, whereas 6 out of 9 peers (66.67%) have positive purchase intention.",
       "evidence_refs": [
         "focal_purchase_intention",
+        "positive_purchase_intention_count",
         "positive_purchase_intention_rate_pct",
         "selected_product_id"
       ]
     },
     {
-      "finding": "Among peers, products with higher satisfaction scores (5/5) such as 7073, 11978, 6092, and 9903 tend to have higher purchase intentions, contrasting with the focal product's low satisfaction and zero purchase intention.",
+      "finding": "Among peers, products with higher satisfaction scores (5) such as product 11978 and 6092 also show positive purchase intention, suggesting a possible association between satisfaction and purchase intention in this sample.",
       "evidence_refs": [
-        "peer_7073_satisfaction",
-        "peer_7073_purchase_intention",
         "peer_11978_satisfaction",
         "peer_11978_purchase_intention",
         "peer_6092_satisfaction",
-        "peer_6092_purchase_intention",
-        "peer_9903_satisfaction",
-        "peer_9903_purchase_intention",
+        "peer_6092_purchase_intention"
+      ]
+    },
+    {
+      "finding": "The focal product's price is within the range of peer prices (201.55 to 235.21), but its satisfaction and purchase intention are notably lower than many peers, indicating potential issues beyond pricing.",
+      "evidence_refs": [
+        "focal_price",
+        "peer_12916_price",
+        "peer_9903_price",
         "focal_satisfaction",
         "focal_purchase_intention"
       ]
@@ -46,30 +49,30 @@
     "selected_product_id": "10040",
     "category": "Laptops",
     "brand": "Samsung",
+    "record_count": 10,
     "focal_price": 222.44,
     "mean_price": 215.77,
     "focal_satisfaction": 1,
     "mean_satisfaction": 2.89,
     "focal_purchase_intention": 0,
+    "positive_purchase_intention_count": 6,
     "positive_purchase_intention_rate_pct": 66.67,
-    "peer_7073_satisfaction": 5,
-    "peer_7073_purchase_intention": 0,
     "peer_11978_satisfaction": 5,
     "peer_11978_purchase_intention": 1,
     "peer_6092_satisfaction": 5,
     "peer_6092_purchase_intention": 1,
-    "peer_9903_satisfaction": 5,
-    "peer_9903_purchase_intention": 1
+    "peer_12916_price": 235.21,
+    "peer_9903_price": 201.55
   },
   "recommended_action": {
-    "action": "Conduct a detailed investigation into the factors contributing to the low satisfaction and zero purchase intention of product 10040 compared to its peers, including product features, quality, and customer feedback.",
-    "rationale": "The focal product is priced slightly above average but has significantly lower satisfaction and purchase intention than most peers, indicating potential issues that need to be identified and addressed to improve market performance.",
+    "action": "Conduct a detailed investigation into the factors contributing to the low satisfaction and purchase intention of product 10040 despite its competitive pricing.",
+    "rationale": "The focal product has lower satisfaction and purchase intention compared to peers with similar or higher prices, indicating potential quality or feature issues that need to be identified and addressed.",
     "evidence_refs": [
       "focal_price",
-      "mean_price",
       "focal_satisfaction",
-      "mean_satisfaction",
       "focal_purchase_intention",
+      "mean_price",
+      "mean_satisfaction",
       "positive_purchase_intention_rate_pct"
     ]
   }

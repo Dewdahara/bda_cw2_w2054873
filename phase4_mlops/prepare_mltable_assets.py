@@ -1,6 +1,6 @@
 
-from pathlib import Path
 import shutil
+from pathlib import Path
 
 import pandas as pd
 
@@ -48,7 +48,7 @@ for split, expected_rows in EXPECTED_ROWS.items():
         encoding="utf-8",
     )
 
-    assert set(p.name for p in folder.iterdir()) == {
+    assert {p.name for p in folder.iterdir()} == {
         filename,
         "MLTable",
     }

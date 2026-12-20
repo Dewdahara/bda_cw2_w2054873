@@ -1,0 +1,10 @@
+# GlobalMart automated evaluation dependencies
+# Phase 4 - LLM inference and content safety
+
+requests==2.34.2
+jsonschema==4.26.0
+azure-ai-contentsafety==1.0.0
+
+# Automated testing and linting
+pytest==9.2.0
+ruff==0.17.7

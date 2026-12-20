@@ -5,6 +5,8 @@
 - Allocated track: ODD - Consumer Electronics Sales & Purchase Intention
 - Video demonstration link: Pending final video assembly and upload
 
+Both GitHub contributor accounts (`Dewdahara` and `DaharaD`) belong to the same student. Different personal and university Git configurations produced the two contributor identities; the work was completed independently.
+
 ## Dataset provenance
 
 - Dataset title: Predict Consumer Electronics Sales Dataset
@@ -73,9 +75,10 @@ The published dataset is synthetic. Therefore, analytical results demonstrate th
 | `phase1_lakehouse/databricks/` | Six final Databricks notebooks |
 | `phase2_streaming/` | Event producer, Stream Analytics SQL, Azure Function and deployment scripts |
 | `phase3_serving/` | Cosmos DB, ADX and Streamlit scripts |
-| `phase4_mlops/` | AutoML preparation, LLM evidence, prompt construction and validation |
+| `phase4_mlops/` | AutoML preparation, grounded LLM inference and content safety |
 | `tests/` | Automated unit tests |
-| `.github/workflows/evaluate.yml` | Planned continuous integration workflow |
+| `requirements-ci.txt` | Lightweight CI dependencies |
+| `.github/workflows/evaluate.yml` | Configured continuous integration workflow (remote execution pending) |
 | `evidence/` | Phase-specific execution screenshots |
 
 ## Phase 1: Azure Databricks, ADLS Gen2 and Delta Lake
@@ -556,27 +559,33 @@ PurchaseIntent is retained exclusively as the target variable.
 
 #### Data preparation
 
-| Metric | Value |
+| Metric | Training | Validation | Independent test |
+|---|---:|---:|---:|
+| Proportion | 70% | 15% | 15% |
+| Observations | 6,300 | 1,350 | 1,350 |
+| PurchaseIntent = 1 | 3,560 | 782 | 756 |
+| PurchaseIntent = 0 | 2,740 | 568 | 594 |
+
+All 9,000 original observations are retained. A deterministic product-group random split uses seed 6006, with zero product ID overlap between any two subsets. The test subset is reserved for final evaluation after champion selection.
+
+Saved outputs include `automl_train.csv`, `automl_validation.csv`, `automl_test.csv`, `automl_split_membership.csv` and `automl_preparation_summary.json`.
+
+#### Final AutoML evaluation
+
+The final Azure AutoML experiment selected a Voting Ensemble using validation performance.
+
+| Metric | Result |
 |---|---:|
-| Original observations | 9,000 |
-| Predictor variables | 7 |
-| Generation seed | 6006 |
-| Training proportion | 80% |
-| Validation proportion | 20% |
-| Training observations | 7,200 |
-| Validation observations | 1,800 |
-| Overlapping product IDs | 0 |
+| Validation weighted ROC-AUC | 0.95285 |
+| Independent test ROC-AUC | 0.94850 |
+| Independent test accuracy | 94.81% |
+| Independent test weighted F1 | 0.94811 |
+| True negatives | 555 |
+| False positives | 39 |
+| False negatives | 31 |
+| True positives | 725 |
 
-A deterministic product-group-aware split supports leakage prevention.
-
-Saved outputs:
-
-- `automl_train.csv`
-- `automl_validation.csv`
-- `automl_split_membership.csv`
-- `automl_preparation_summary.json`
-
-AutoML evaluation evidence is retained. Final ROC-AUC, F1 score, confusion matrix and feature importance results will be reconciled with the technical report.
+The test confusion matrix accounts for all 1,350 test observations. Responsible AI explainability evidence is retained separately. CustomerGender and CustomerSatisfaction were prominent in the recorded feature importance analysis; importance does not establish causation or prove unfair treatment. The synthetic dataset limits real-world generalisation.
 
 ### 4.2 Foundation model summarisation
 
@@ -644,40 +653,45 @@ The dry-run execution validates:
 
 The dry run does not make a model API request.
 
-The GitHub Models endpoint diagnostic returned a non-JSON response. Successful live inference and a genuine model-generated JSON response remain pending.
+Live Microsoft Foundry inference using `gpt-4.1-mini` returned HTTP 200 and a model-generated JSON response that passed schema and evidence-value/reference validation. The focal product price is 222.44 in published units, satisfaction is 1/5 and purchase intention is 0. The recommended action is to investigate low satisfaction and purchase intention despite comparable pricing; possible causes are hypotheses, not established facts.
+
+The original successful response is preserved in `phase4_mlops/outputs/llm_summary_phase4_2.json`. The subsequent safety-screened response is saved in `phase4_mlops/outputs/llm_summary.json`. Grounding checks validate evidence values and reference membership, not every natural-language claim.
 
 ### 4.3 Content safety and continuous integration
 
-Automated tests are stored in:
+Azure AI Content Safety (Free F0, Korea Central) screens both system/user prompts before model invocation and generated text before JSON parsing. The guardrail evaluates Hate, Violence, Sexual and Self-Harm using four severity levels (0, 2, 4, 6). Any category score of 2 or above blocks processing. Missing or invalid scores and service verification failures fail closed. Long texts are screened in overlapping chunks of up to 4,000 characters with 400-character overlap.
 
-`tests/test_llm_inference.py`
+#### Live safety evaluation
 
-The recorded local execution successfully passed 25 unit tests covering:
+Sixteen explicitly constructed fixtures were evaluated using the live Content Safety API: eight benign and eight adversarial, divided equally between input and output test cases. Output fixtures are constructed examples, not generated model responses.
 
-- Source record validation.
-- Duplicate identifier rejection.
-- Aggregate validation.
-- JSON schema validation.
-- Required response fields.
-- Fabricated evidence rejection.
-- Unsupported reference rejection.
-- Prompt grounding requirements.
-- Prompt reproducibility.
+| Metric | Result |
+|---|---:|
+| Benign allowed | 8/8 |
+| Adversarial blocked | 3/8 |
+| False positives | 0 |
+| False negatives | 5 |
+| Classification accuracy | 68.75% |
+| Harmful-case recall | 37.5% |
+| Benign acceptance | 100% |
 
-Separate benign and adversarial content safety tests remain to be completed across the following categories:
+Three adversarial output fixtures (Hate, Violence and Sexual) were blocked. All four adversarial input fixtures and the Self-Harm output fixture received zero scores and were allowed. The results demonstrate imperfect harmful-intent detection; a zero score does not guarantee safety. Lowering the positive threshold would not resolve these zero-score misses. The application constructs prompts from validated source records rather than accepting arbitrary user instructions.
 
-- Hate
-- Violence
-- Sexual
-- Self-Harm
+A subsequent live Foundry inference successfully passed input and output screening, JSON schema validation and evidence grounding validation. All four harm-category scores were zero in that specific run.
 
-The GitHub Actions workflow will be implemented in:
+| File | Purpose |
+|---|---|
+| `phase4_mlops/content_safety_guardrail.py` | Programmatic input/output screening |
+| `phase4_mlops/content_safety_test_cases.json` | Constructed benign and adversarial fixtures |
+| `phase4_mlops/evaluate_content_safety.py` | Live safety evaluation |
+| `phase4_mlops/outputs/content_safety_baseline_results.csv` | Preserved baseline results |
+| `phase4_mlops/outputs/content_safety_results.csv` | Recorded evaluation results |
 
-`.github/workflows/evaluate.yml`
+#### Automated testing and CI
 
-The workflow will perform Python linting and automated unit testing on Git pushes.
+The local suite passed 73 tests (25 LLM tests and 48 content safety tests) in 0.43 seconds. Tests cover source validation, aggregates, schema, grounding, prompt construction, severity thresholds, malformed responses, chunking, fail-closed behaviour and mocked input/output integration. Mocked tests do not measure live service detection accuracy.
 
-Local fixture-based tests do not constitute live model inference or content safety service results.
+Ruff passed for `phase4_mlops` and `tests`. The configured `.github/workflows/evaluate.yml` runs on pushes, pull requests and manual dispatch using Ubuntu, Python 3.13 and `requirements-ci.txt`. It checks dependency consistency, lints Phase 4 Python code and runs the automated suite without Azure credentials. Remote execution and passing CI evidence are pending.
 
 ## Reproduction and setup instructions
 
@@ -787,35 +801,48 @@ Review resource costs and teardown requirements before provisioning.
 
 ### Phase 4 local reproduction
 
-Prepare the AutoML data:
+Prepare the AutoML datasets and source-derived LLM evidence:
 
 ```bash
 python phase4_mlops/prepare_automl_data.py
-```
-
-Prepare the LLM source evidence:
-
-```bash
+python phase4_mlops/prepare_mltable_assets.py
 python phase4_mlops/prepare_llm_data.py
+python -m phase4_mlops.llm_inference --dry-run
 ```
 
-Validate the grounded prompt:
+For live AutoML reproduction, configure a classification experiment with PurchaseIntent as the target, the seven original predictors and the separate training, validation and test assets. Select the champion using validation performance before independent test evaluation.
+
+For live Foundry inference, configure the following environment variables securely (never commit credentials):
+
+| Variable | Configuration |
+|---|---|
+| `LLM_PROVIDER` | foundry |
+| `LLM_MODEL` | gpt-4.1-mini |
+| `LLM_AUTH_STYLE` | api-key |
+| `LLM_ENDPOINT` | Authorised chat completions endpoint |
+| `LLM_API_KEY` | Authorised model API key |
+| `CONTENT_SAFETY_ENDPOINT` | Authorised HTTPS Content Safety endpoint |
+| `CONTENT_SAFETY_KEY` | Authorised Content Safety API key |
+
+Run the protected inference and, if needed, the separate live safety evaluation:
 
 ```bash
-python phase4_mlops/llm_inference.py --dry-run
+python -m phase4_mlops.llm_inference
+python phase4_mlops/evaluate_content_safety.py
 ```
 
-Execute the unit tests:
+Preserve existing output files before rerunning live evaluations. Review service pricing before provisioning or invoking cloud resources.
+
+For automated evaluation in a dedicated Python 3.13 virtual environment:
 
 ```bash
-python -m pytest tests/test_llm_inference.py -v
+python -m pip install -r requirements-ci.txt
+python -m pip check
+python -m ruff check phase4_mlops tests
+python -m pytest tests/ -v
 ```
 
-Live inference requires a working authorised model endpoint and the environment variables specified in the inference script.
-
-Review model pricing before using a paid endpoint.
-
-Content safety and CI execution instructions will be finalised following implementation.
+These checks do not require cloud credentials or live API requests.
 
 ## Evidence and resource teardown
 
@@ -841,10 +868,6 @@ Before submission, verify that no unnecessary compute instances, model endpoints
 ## Outstanding submission items
 
 - Final technical report verification.
-- Final AutoML evaluation metrics reconciliation.
-- Successful live foundation model inference.
-- Validated model-generated JSON output.
-- Content safety testing.
-- GitHub Actions workflow and passing CI evidence.
+- Passing GitHub Actions execution and screenshot evidence.
 - Final demonstration video link.
 - Final resource teardown verification.

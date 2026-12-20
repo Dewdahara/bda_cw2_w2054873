@@ -1,4 +1,3 @@
-
 """Evidence-grounded foundation model inference for GlobalMart."""
 
 import argparse
@@ -10,6 +9,11 @@ from urllib.parse import urlparse
 
 import requests
 from jsonschema import Draft202012Validator
+
+from phase4_mlops.content_safety_guardrail import (
+    create_client,
+    require_safe_long_text,
+)
 
 BASE_DIR = Path(__file__).resolve().parent
 SOURCE_PATH = BASE_DIR / "outputs" / "llm_source_records.json"
@@ -262,6 +266,15 @@ def call_model(messages):
     print(f"Provider: {provider}")
     print(f"Model: {model}")
 
+    safety_client = create_client()
+
+    for message in messages:
+        require_safe_long_text(
+            message["content"],
+            f"INPUT {message['role'].upper()}",
+            safety_client,
+        )
+
     response = requests.post(
         endpoint,
         headers=headers,
@@ -273,7 +286,6 @@ def call_model(messages):
     print(f"HTTP status: {response.status_code}")
 
     if response.status_code != 200:
-        print("Azure error details:", response.text)
         raise RuntimeError(
             f"Model request failed: HTTP {response.status_code}"
         )
@@ -294,6 +306,12 @@ def call_model(messages):
             raise ValueError("Model response was incomplete or filtered.")
 
         content = choice["message"]["content"]
+
+        require_safe_long_text(
+            content,
+            "OUTPUT",
+            safety_client,
+        )
 
         return json.loads(content)
 
