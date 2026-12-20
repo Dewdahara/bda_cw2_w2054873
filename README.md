@@ -78,7 +78,7 @@ The published dataset is synthetic. Therefore, analytical results demonstrate th
 | `phase4_mlops/` | AutoML preparation, grounded LLM inference and content safety |
 | `tests/` | Automated unit tests |
 | `requirements-ci.txt` | Lightweight CI dependencies |
-| `.github/workflows/evaluate.yml` | Configured continuous integration workflow (remote execution pending) |
+| `.github/workflows/evaluate.yml` | Successfully executed continuous integration workflow for dependency validation, linting and automated testing |
 | `evidence/` | Phase-specific execution screenshots |
 
 ## Phase 1: Azure Databricks, ADLS Gen2 and Delta Lake
@@ -689,9 +689,38 @@ A subsequent live Foundry inference successfully passed input and output screeni
 
 #### Automated testing and CI
 
-The local suite passed 73 tests (25 LLM tests and 48 content safety tests) in 0.43 seconds. Tests cover source validation, aggregates, schema, grounding, prompt construction, severity thresholds, malformed responses, chunking, fail-closed behaviour and mocked input/output integration. Mocked tests do not measure live service detection accuracy.
 
-Ruff passed for `phase4_mlops` and `tests`. The configured `.github/workflows/evaluate.yml` runs on pushes, pull requests and manual dispatch using Ubuntu, Python 3.13 and `requirements-ci.txt`. It checks dependency consistency, lints Phase 4 Python code and runs the automated suite without Azure credentials. Remote execution and passing CI evidence are pending.
+The local automated suite passed all 73 tests, comprising 25 LLM validation tests and 48 content safety tests. Tests cover source validation, aggregates, JSON schema, evidence grounding, prompt reproducibility, severity thresholds, malformed responses, text chunking, fail-closed behaviour and mocked input/output integration.
+
+The continuous integration workflow in `.github/workflows/evaluate.yml` runs automatically on pushes and pull requests and supports manual dispatch. It uses Ubuntu Linux, Python 3.13 and lightweight dependencies defined in `requirements-ci.txt`. No Azure credentials or live cloud API calls are required for automated evaluation.
+
+| Evaluation metric | Verified result |
+|---|---|
+| Workflow | Automated MLOps Evaluation |
+| Successful workflow run | #1 |
+| Validated commit | `9820ae2` |
+| Branch | main |
+| Trigger | Git push |
+| Execution environment | Ubuntu Linux |
+| Python version | 3.13.18 |
+| Dependency consistency | No broken requirements found |
+| Ruff linting scope | `phase4_mlops` and `tests` |
+| Ruff result | All checks passed |
+| Content safety tests | 48/48 passed |
+| LLM validation tests | 25/25 passed |
+| Total automated tests | 73/73 passed |
+| Automated test pass rate | 100% |
+| Test execution time | 0.43 seconds |
+| Lint and Unit Tests job duration | 15 seconds |
+| Total workflow duration | 23 seconds |
+| Overall workflow status | Success |
+
+Successful execution in both Windows and Linux environments demonstrates reproducibility beyond the local development environment.
+
+The 100% automated test pass rate validates the implemented application logic against the defined test cases. It does not represent live content classification accuracy. The separate live Content Safety evaluation achieved 68.75% accuracy, 100% benign acceptance and 37.5% harmful-content recall.
+
+The initial successful workflow produced a non-blocking Node.js 20 deprecation warning. The workflow configuration was subsequently updated to `actions/checkout@v5` and `actions/setup-python@v6` to address this warning.
+
 
 ## Reproduction and setup instructions
 
@@ -868,6 +897,6 @@ Before submission, verify that no unnecessary compute instances, model endpoints
 ## Outstanding submission items
 
 - Final technical report verification.
-- Passing GitHub Actions execution and screenshot evidence.
+- Verify the updated GitHub Actions workflow and archive the successful CI execution evidence.
 - Final demonstration video link.
 - Final resource teardown verification.
