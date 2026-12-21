@@ -30,4 +30,4 @@ echo "=== Delete resource group $RG (Event Hubs, Stream Analytics, Function App,
 az group delete --name "$RG" --yes --no-wait && echo "  deletion started (takes a few minutes)"
 
 echo
-echo "Check in a few minutes: Resource groups should list rg-bda-cw2 only (plus any Synapse groups)."
+echo "Check in a few minutes: Confirm the targeted streaming resource groups have been deleted and retained resources remain available."
