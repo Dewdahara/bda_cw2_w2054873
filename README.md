@@ -295,7 +295,7 @@ The implementation validates one current version per product and matching histor
 | Selected products | 500 |
 | Expired versions | 500 |
 | Inserted versions | 500 |
-| Final historical versions | 9,500 |
+| Final total versions | 9,500 |
 | Current versions | 9,000 |
 
 This enables GlobalMart to preserve historical price changes and analyse product states over time without overwriting previous values.
@@ -320,7 +320,7 @@ Task:
 
 Both implementations return identical analytical results.
 
-The DataFrame implementation achieved approximately 18% lower median elapsed time in the recorded benchmark.
+The DataFrame implementation achieved approximately 18% lower median elapsed time in the reported benchmark. Execution times vary between runs, but both implementations returned identical analytical results.
 
 #### RDD execution
 
@@ -422,7 +422,7 @@ Calculated metrics:
 
 Results are written as line-separated JSON to the ADLS Gen2 `streaming-sink` container, partitioned by date and hour.
 
-The configured target was one Streaming Unit. Historical allocation remains subject to final evidence verification.
+The verification job was configured with one Streaming Unit, as shown in the technical report evidence.
 
 ### 2.3 Azure Functions
 
@@ -513,7 +513,7 @@ The Streamlit dashboard supports historical analytics and individual product ret
 - Searchable product selection.
 - Manual product ID entry.
 - Invalid product ID handling.
-- Cached data retrieval.
+- Cached data retrieval using `@st.cache_data`.
 
 #### Data sources
 
@@ -572,13 +572,13 @@ Saved outputs include `automl_train.csv`, `automl_validation.csv`, `automl_test.
 
 #### Final AutoML evaluation
 
-The final Azure AutoML experiment selected a Voting Ensemble using validation performance.
+The final Azure AutoML experiment selected a Voting Ensemble using validation performance. The experiment completed in approximately 11 minutes, within the 15-minute limit.
 
 | Metric | Result |
 |---|---:|
 | Validation weighted ROC-AUC | 0.95285 |
 | Independent test ROC-AUC | 0.94850 |
-| Independent test accuracy | 94.81% |
+| Independent test accuracy | 94.815% |
 | Independent test weighted F1 | 0.94811 |
 | True negatives | 555 |
 | False positives | 39 |
@@ -723,6 +723,8 @@ The 100% automated test pass rate validates the implemented application logic ag
 The initial successful workflow produced a non-blocking Node.js 20 deprecation warning. Updating the workflow to `actions/checkout@v5` and `actions/setup-python@v6` addressed this warning. The second workflow execution, triggered by commit `bb7daaa`, successfully passed all 73 automated tests in 0.69 seconds, with a total job duration of 20 seconds. Dependency consistency and Ruff linting also passed, and the previous deprecation warning was no longer displayed.
 
 
+
+A subsequent successful GitHub Actions run (#6, commit `35be77d`) provides additional verification. The final workflow history screenshot is preserved in `evidence/phase4_mlops/`.
 
 ## Reproduction and setup instructions
 
@@ -879,7 +881,7 @@ These checks do not require cloud credentials or live API requests.
 
 Phase-specific screenshots are retained in the `evidence/` directory.
 
-The final Databricks notebooks, Silver and Gold exports, execution screenshots and demonstration recordings have been preserved.
+The final Databricks notebooks, Silver and Gold exports and execution screenshots have been preserved. Phase 1 and Phase 2 demonstration recordings are complete. Phase 3 and Phase 4 recordings and final video assembly remain pending.
 
 Historical streaming and Cosmos DB resources have been removed following execution and evidence collection.
 
