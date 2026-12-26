@@ -888,25 +888,3 @@ These checks do not require cloud credentials or live API requests.
 
 Phase-specific screenshots are retained in the `evidence/` directory.
 
-The final Databricks notebooks, Silver and Gold exports and execution screenshots have been preserved. Phase 1 and Phase 2 demonstration recordings are complete. Phase 3 and Phase 4 recordings and final video assembly remain pending.
-
-Historical streaming and Cosmos DB resources have been removed following execution and evidence collection.
-
-Databricks workspace teardown remains pending final verification of:
-
-- Technical report completeness.
-- Notebook backups.
-- Exported datasets.
-- Execution screenshots.
-- Demonstration recordings.
-- Independent ADLS storage.
-
-The independent ADLS storage account must be retained.
-
-Before submission, verify that no unnecessary compute instances, model endpoints or managed networking resources remain active.
-
-## Outstanding submission items
-
-- Final technical report verification.
-- Final demonstration video link.
-- Final resource teardown verification.
