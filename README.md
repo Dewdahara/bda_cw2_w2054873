@@ -46,9 +46,13 @@ The nine original attributes are:
 
 ### 3.1 Raw-to-Silver Mapping
 
-The raw-to-Silver transformation is implemented in:
+The raw-to-Silver process is implemented using:
 
-`phase1_lakehouse/databricks/02_silver_transformation.ipynb`
+- `phase1_lakehouse/databricks/01_bronze_ingestion.ipynb` – Raw CSV ingestion into Bronze.
+- `phase1_lakehouse/databricks/02_silver_transformation.ipynb` – Silver transformation.
+- `phase1_lakehouse/databricks/02_silver_transformation.py` – Exported PySpark mapping script.
+
+The Python script is exported from the final Databricks notebook and requires a configured Databricks environment with authorised ADLS Gen2 access. Bronze ingestion must be completed first. Adjust the storage account and output paths when reproducing the implementation.
 
 | Silver field | Source or generation rule |
 |---|---|
@@ -68,7 +72,7 @@ All nine original attributes are retained. Bronze ingestion additionally records
 
 | Data element | Generation method |
 |---|---|
-| Silver timestamps | Generated from ProductID using seed 6006 and a fixed starting date of 1 January 2026 |
+| Silver timestamps | 1 January 2026, 00:00:00 UTC + ((ProductID - 5874) × 300 + 6006) seconds |
 | Summary context | Generated from original brand, category, price and satisfaction attributes |
 | SCD Type 2 changes | 500 deterministically selected products receive a simulated 10% price increase |
 | Streaming events | Simulated view, cart and purchase events |
@@ -169,6 +173,16 @@ Azure Databricks, ADLS Gen2 and Delta Lake are used for Bronze, Silver and Gold 
 | 4 | 04_scd_type2.ipynb |
 | 5 | 05_spark_performance.ipynb |
 | 6 | 06_data_exports.ipynb |
+
+The exported raw-to-Silver PySpark mapping script is available at:
+
+`phase1_lakehouse/databricks/02_silver_transformation.py`
+
+Alternatively, import this Python script into Databricks as a source notebook and execute it after completing Bronze ingestion. It contains the same transformation logic as `02_silver_transformation.ipynb`.
+
+Execute either the Silver notebook or the exported Python version, not both against the same output path.
+
+The script requires an active Spark session, Delta Lake and authorised ADLS Gen2 access. Update the storage account name and paths to match the reproduction environment.
 
 Download the final exports into `data/databricks_exports/`:
 
@@ -326,22 +340,20 @@ The GitHub Actions workflow is located at:
 
 Automated evaluation does not require Azure credentials or live cloud API requests.
 
-## 8. Cloud Resources and Security
 
-- Never commit API keys, connection strings, Kaggle credentials or other secrets.
-- Review Azure pricing before provisioning resources.
-- Remove unnecessary chargeable resources after execution and evidence collection.
-- Preserve the independent ADLS storage and required data exports.
-- Review teardown scripts before execution.
+## 8. Execution Environment and Reproducibility
 
-Historical cloud execution evidence is retained in `evidence/`. Earlier Phase 2 and Phase 3 cloud executions used historical lakehouse exports. Integration with the final Databricks exports was subsequently validated locally.
+Cloud authentication is managed through environment variables. Credentials are excluded from the repository.
 
-The preserved exports support offline reproduction without requiring active Azure services.
+Phase-specific execution evidence is available in `evidence/`.
+
+Earlier Phase 2 and Phase 3 cloud executions used historical lakehouse exports. Integration with the final Databricks exports was subsequently validated locally.
+
+The preserved data exports support offline reproduction without requiring active Azure services.
+
 
 ## 9. Video Demonstration
 
 The demonstration covers all four implementation phases of the GlobalMart Omnichannel Intelligence Platform.
 
 [Watch the demonstration video – University OneDrive](https://universityofwestminster-my.sharepoint.com/:v:/r/personal/w2054873_westminster_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fw2054873_westminster_ac_uk%2FDocuments%2FBig%20Data%20Analytics%20CW2%2F6DATA006W_CW2_w2054873_Demonstration.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqFb47cyqsrSqGeNABGmc6JEgUD4vqePml4QFDlOTNwd1edHg)
-
-University of Westminster authentication may be required to access the recording.
