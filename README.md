@@ -3,8 +3,15 @@
 - Student ID: 20231474 | w2054873
 - Terminal digit (D0): 3
 - Allocated track: ODD - Consumer Electronics Sales & Purchase Intention
-- Video demonstration link: Pending final video assembly and upload
+- ## Video Demonstration
 
+The demonstration covers all four implementation
+phases of the GlobalMart Omnichannel Intelligence
+Platform.
+
+[Watch the demonstration video] https://universityofwestminster-my.sharepoint.com/:v:/r/personal/w2054873_westminster_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fw2054873_westminster_ac_uk%2FDocuments%2FBig%20Data%20Analytics%20CW2%2F6DATA006W_CW2_w2054873_Demonstration.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqFb47cyqsrSqGeNABGmc6JEgUD4vqePml4QFDlOTNwd1edHg
+
+  
 Both GitHub contributor accounts (`Dewdahara` and `DaharaD`) belong to the same student. Different personal and university Git configurations produced the two contributor identities; the work was completed independently.
 
 ## Dataset provenance
