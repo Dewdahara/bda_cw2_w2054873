@@ -102,7 +102,7 @@ The original PurchaseIntent classification label is preserved.
 | `.streamlit/config.toml` | Streamlit theme and server configuration |
 | `.github/workflows/evaluate.yml` | Automated continuous integration workflow |
 | `tests/` | Automated unit tests |
-| `evidence/` | Implementation screenshots and execution evidence |
+| `Implementation_screenshots_and_evidence_Phase_01_to_04/` | Implementation screenshots and execution evidence |
 | `requirements.txt` | Project dependencies |
 | `requirements-ci.txt` | Automated evaluation dependencies |
 
@@ -345,7 +345,7 @@ Automated evaluation does not require Azure credentials or live cloud API reques
 
 Cloud authentication is managed through environment variables. Credentials are excluded from the repository.
 
-Phase-specific execution evidence is available in `evidence/`.
+Phase-specific execution evidence is available in `Implementation_screenshots_and_evidence_Phase_01_to_04/`.
 
 Earlier Phase 2 and Phase 3 cloud executions used historical lakehouse exports. Integration with the final Databricks exports was subsequently validated locally.
 
