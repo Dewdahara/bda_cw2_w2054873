@@ -93,9 +93,11 @@ The original PurchaseIntent classification label is preserved.
 | Directory / File | Purpose |
 |---|---|
 | `data/raw/` | Original Kaggle dataset |
-| `data/databricks_exports/` | Final Silver and Gold exports |
-| `data/exports/` | Historical lakehouse exports |
-| `phase1_lakehouse/` | Lakehouse implementation and Databricks notebooks |
+| `data/databricks_exports/` | Final Databricks Silver and Gold exports |
+| `data/initial_synapse_exports/` | Data exports from the initial Azure Synapse implementation |
+| `phase1_lakehouse/` | Lakehouse implementation and raw dataset inspection |
+| `phase1_lakehouse/databricks/` | Final Azure Databricks lakehouse implementation |
+| `phase1_lakehouse/initial_synapse_implementation/` | Initial Azure Synapse notebooks and Python scripts |
 | `phase2_streaming/` | Event producer, Stream Analytics SQL and Azure Functions |
 | `phase3_serving/` | Cosmos DB, ADX, KQL and Streamlit dashboard |
 | `phase4_mlops/` | AutoML, LLM inference and Content Safety |
@@ -156,7 +158,9 @@ Original file SHA-256:
 
 ### 6.1 Phase 1 – Lakehouse
 
-Azure Databricks, ADLS Gen2 and Delta Lake are used for Bronze, Silver and Gold processing.
+Azure Databricks, ADLS Gen2 and Delta Lake are used for the final Bronze, Silver and Gold processing implementation.
+
+The lakehouse was initially implemented using Azure Synapse Analytics before migrating to Azure Databricks. The initial Synapse implementation is retained separately and is not required to execute the final Databricks pipeline.
 
 1. Create or reuse an ADLS Gen2 storage account with hierarchical namespace enabled.
 2. Create `bronze`, `silver` and `gold` containers.
@@ -340,20 +344,40 @@ The GitHub Actions workflow is located at:
 
 Automated evaluation does not require Azure credentials or live cloud API requests.
 
-
 ## 8. Execution Environment and Reproducibility
 
 Cloud authentication is managed through environment variables. Credentials are excluded from the repository.
 
 Phase-specific execution evidence is available in `Implementation_screenshots_and_evidence_Phase_01_to_04/`.
 
-Earlier Phase 2 and Phase 3 cloud executions used historical lakehouse exports. Integration with the final Databricks exports was subsequently validated locally.
+### 8.1 Migration from Azure Synapse to Azure Databricks
 
-The preserved data exports support offline reproduction without requiring active Azure services.
+The lakehouse was initially implemented using Azure Synapse Analytics and was later migrated to Azure Databricks.
 
+The initial implementation is retained in the following directories:
+
+- `phase1_lakehouse/initial_synapse_implementation/` – Original Azure Synapse notebooks and Python scripts.
+- `data/initial_synapse_exports/` – Original data exports generated using Azure Synapse.
+
+Earlier Phase 2 and Phase 3 live cloud executions used the initial Synapse exports. Integration with the final Databricks exports was subsequently validated locally.
+
+The original streaming run manifests retain the input paths recorded during execution. The original `data/exports/` directory has since been renamed to `data/initial_synapse_exports/`.
+
+### 8.2 Final Implementation
+
+Azure Databricks is the final lakehouse implementation. The final notebooks and data exports are available in:
+
+- `phase1_lakehouse/databricks/`
+- `data/databricks_exports/`
+
+The current event producer, Cosmos DB and ADX data preparation scripts, and Streamlit dashboard Gold data source use the final Databricks exports.
+
+The initial Synapse implementation is retained for reproducibility and implementation traceability and is not required to execute the final Databricks pipeline.
+
+The preserved Databricks data exports support offline reproduction without requiring active Azure services.
 
 ## 9. Video Demonstration
 
 The demonstration covers all four implementation phases of the GlobalMart Omnichannel Intelligence Platform.
 
-[Watch the demonstration video – University OneDrive](https://universityofwestminster-my.sharepoint.com/:v:/r/personal/w2054873_westminster_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fw2054873_westminster_ac_uk%2FDocuments%2FBig%20Data%20Analytics%20CW2%2F6DATA006W_CW2_w2054873_Demonstration.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqFb47cyqsrSqGeNABGmc6JEgUD4vqePml4QFDlOTNwd1edHg)
+[Watch the demonstration video – University OneDrive](https://universityofwestminster-my.sharepoint.com/:v:/r/personal/w2054873_westminster_ac_uk/_layouts/15/stream.aspx?id=%2Fpersonal%2Fw2054873_westminster_ac_uk%2FDocuments%2FBig%20Data%20Analytics%20CW2%2F6DATA006W_CW2_w2054873_Demonstration.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&share=cQqFb47cyqsrSqGeNABGmc6JEgUD4vqePml4QFDlOTNwd1edHg)
